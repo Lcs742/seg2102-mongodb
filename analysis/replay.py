@@ -54,10 +54,13 @@ def main():
         comparison = Path(tmp) / "selection_evaluation.json"
         run("experiment/evaluate_selection.py",freeze_file.relative_to(ROOT),
             evaluation.relative_to(ROOT),"--out",comparison.relative_to(ROOT))
-        require(comparison.read_bytes()==(ARCHIVE / comparison.name).read_bytes(),
+        # The archived scripts use the host's newline convention when writing JSON.
+        archived_bytes = (ARCHIVE / comparison.name).read_bytes()
+        replayed_bytes = comparison.read_bytes().replace(b"\r\n", b"\n")
+        require(replayed_bytes == archived_bytes,
                 "Recalculated evaluation differs from the recorded output")
-        comparison.replace(OUT / comparison.name)
-    print("PASS  Held-out evaluation matches the archived JSON byte for byte.")
+        (OUT / comparison.name).write_bytes(replayed_bytes)
+    print("PASS  Held-out evaluation matches the archived JSON after newline normalisation.")
 
 if __name__ == "__main__":
     main()
