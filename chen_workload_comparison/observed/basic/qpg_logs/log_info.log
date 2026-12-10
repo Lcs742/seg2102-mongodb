@@ -1,0 +1,330 @@
+ERROR 0 [2026-12-04 23:27:36,354] [main] com.qpg.model.qpg.QPGGraph  - No node delivers in QPG!
+INFO  4 [2026-12-04 23:27:36,358] [main] com.qpg.core.QPGGenerator  - QPG node: Order of class Order[ EA: [1-> {id,}, 2-> {id,}, ],PA: [1-> {totalPrice,id,saleDate,}, 2-> {totalPrice,id,saleDate,}, 3-> {totalPrice,id,saleDate,}, 4-> {totalPrice,id,saleDate,}, 5-> {totalPrice,id,saleDate,}, ]
+
+QPG node: Item of class Item[ PA: [1-> {quantity,id,}, 5-> {quantity,id,}, ]
+
+QPG node: Payment of class Payment[ PA: [2-> {id,date,}, 4-> {id,date,}, ]
+
+QPG node: Category of class Category[ PA: [6-> {id,description,}, ]
+
+QPG node: Customer of class Customer[ EA: [3-> {id,}, 4-> {id,}, ],PA: [1-> {name,contacts,id,}, 2-> {name,contacts,id,}, 3-> {name,contacts,id,}, 4-> {name,contacts,id,}, ]
+
+QPG node: Bill of class Bill[ PA: [2-> {id,}, 4-> {id,}, ]
+
+QPG node: Product of class Product[ EA: [5-> {id,}, ],PA: [1-> {price,description,id,}, 5-> {price,description,id,}, 6-> {price,description,id,}, ]
+
+QPG node: Supplier of class Supplier[ EA: [6-> {id,}, ],PA: [6-> {id,contacts,name,}, ]
+
+QPG node: Carrier of class Carrier[ PA: [3-> {contacts,name,id,}, ]
+
+QPG node: CreditCard of class CreditCard[ PA: [2-> {id,cardNum,}, 4-> {id,cardNum,}, ]
+
+QPG edge: Order->Item(consists_of) {1, }
+
+QPG edge: Item->Product(references) {1, }
+
+QPG edge: Order->Customer(requests) {1, 2, }
+
+QPG edge: Order->Payment(commits) {2, 4, }
+
+QPG edge: Payment->CreditCard(union_type) {2, 4, }
+
+QPG edge: Payment->Bill(union_type) {2, 4, }
+
+QPG edge: Customer->Order(requests) {3, 4, }
+
+QPG edge: Order->Carrier(delivers) {3, }PA: [3-> {deliveryDate,}, ]
+
+QPG edge: Product->Item(references) {5, }
+
+QPG edge: Item->Order(consists_of) {5, }
+
+QPG edge: Supplier->Product(furnishes) {6, }
+
+QPG edge: Product->Category(catalogues) {6, }
+
+
+INFO  5 [2026-12-04 23:27:36,359] [main] com.qpg.core.QPGGenerator  - Execution Plan: 
+Item->{[1, 5]}
+Product->{[1, 5, 6]}
+catalogues->{[6]}
+delivers->{[3]}
+Customer->{[1, 2, 3, 4]}
+Q4->{[4]}
+union_type->{[2, 4]}
+Q1->{[1]}
+union_type->{[2, 4]}
+CreditCard->{[2, 4]}
+Category->{[6]}
+Q2->{[2]}
+Carrier->{[3]}
+Order->{[1, 2, 3, 4, 5]}
+commits->{[2, 4]}
+Q3->{[3]}
+Q6->{[6]}
+Bill->{[]}
+requests->{[1, 2, 3, 4]}
+Q5->{[5]}
+references->{[1, 5]}
+Supplier->{[6]}
+Payment->{[2, 4]}
+furnishes->{[6]}
+consists_of->{[1, 5]}
+
+INFO  7 [2026-12-04 23:27:36,361] [main] com.qpg.core.QPGGenerator  - Write cost:
+consists_of:{(5,1.0),}
+catalogues:{(6,1.0),}
+Customer:{(1,34.0),(2,34.0),(3,1.0),(4,1.0),}
+references:{(5,1.0),}
+requests:{(1,1.0),(2,1.0),}
+Item:{(1,1.0),(5,1.0),}
+Category:{(6,14.0),}
+union_type:{(2,1.0),(4,1.0),}
+requests:{(3,1.0),(4,1.0),}
+Payment:{(2,1.0),(4,1.0),}
+Product:{(1,1988.0),(5,1.0),(6,1.0),}
+CreditCard:{(2,1.0),(4,1.0),}
+furnishes:{(6,1.0),}
+consists_of:{(1,1.0),}
+Supplier:{(6,1.0),}
+delivers:{(3,1.0),}
+Order:{(1,1.0),(2,1.0),(3,1.0),(4,1.0),(5,6.0),}
+union_type:{(2,1.0),(4,1.0),}
+commits:{(2,1.0),(4,1.0),}
+references:{(1,1.0),}
+Carrier:{(3,69622.0),}
+Query cost:
+Customer:{(1,1.0),(2,1.0),(3,1.0),(4,1.0),}
+Item:{(1,6.0),(5,1988.0),}
+Category:{(6,5.0),}
+Q3:{(3,1.0),}
+Q4:{(4,1.0),}
+Payment:{(2,1.0),(4,34.0),}
+Q6:{(6,1.0),}
+Product:{(1,6.0),(5,1.0),(6,5.0),}
+CreditCard:{(2,1.0),(4,34.0),}
+Q5:{(5,1.0),}
+Q1:{(1,1.0),}
+Supplier:{(6,1.0),}
+Order:{(1,1.0),(2,1.0),(3,34.0),(4,34.0),(5,1988.0),}
+Q2:{(2,1.0),}
+Carrier:{(3,34.0),}
+total cost: 71744.5
+
+INFO  9 [2026-12-04 23:27:36,363] [main] com.qpg.cost_model.NormalizePattern  - Normalize Product from 1.
+INFO  9 [2026-12-04 23:27:36,363] [main] com.qpg.cost_model.NormalizePattern  - Normalize Customer from 1.
+INFO  10 [2026-12-04 23:27:36,364] [main] com.qpg.cost_model.NormalizePattern  - Normalize Customer from 2.
+INFO  10 [2026-12-04 23:27:36,364] [main] com.qpg.cost_model.NormalizePattern  - Normalize Carrier from 3.
+INFO  11 [2026-12-04 23:27:36,365] [main] com.qpg.cost_model.NormalizePattern  - Normalize Category from 6.
+INFO  12 [2026-12-04 23:27:36,366] [main] com.qpg.core.QPGGenerator  - QPG node: Order of class Order[ EA: [1-> {id,}, 2-> {id,}, ],PA: [1-> {totalPrice,id,saleDate,}, 2-> {totalPrice,id,saleDate,}, 3-> {totalPrice,id,saleDate,}, 4-> {totalPrice,id,saleDate,}, 5-> {totalPrice,id,saleDate,}, ]
+
+QPG node: Item of class Item[ PA: [1-> {quantity,id,}, 5-> {quantity,id,}, ]
+
+QPG node: Payment of class Payment[ PA: [2-> {id,date,}, 4-> {id,date,}, ]
+
+QPG node: Category of class Category[ EA: [6_1-> {id,}, ],PA: [6-> {id,}, 6_1-> {id,description,}, ]
+
+QPG node: Customer of class Customer[ EA: [3-> {id,}, 4-> {id,}, 1_2-> {id,}, 2_1-> {id,}, ],PA: [1-> {id,}, 2-> {id,}, 3-> {name,contacts,id,}, 4-> {name,contacts,id,}, 1_2-> {name,contacts,id,}, 2_1-> {name,contacts,id,}, ]
+
+QPG node: Bill of class Bill[ PA: [2-> {id,}, 4-> {id,}, ]
+
+QPG node: Product of class Product[ EA: [1_1-> {id,}, 5-> {id,}, ],PA: [1-> {id,}, 1_1-> {price,description,id,}, 5-> {price,description,id,}, 6-> {price,description,id,}, ]
+
+QPG node: Supplier of class Supplier[ EA: [6-> {id,}, ],PA: [6-> {id,contacts,name,}, ]
+
+QPG node: Carrier of class Carrier[ EA: [3_1-> {id,}, ],PA: [3-> {id,}, 3_1-> {contacts,name,id,}, ]
+
+QPG node: CreditCard of class CreditCard[ PA: [2-> {id,cardNum,}, 4-> {id,cardNum,}, ]
+
+QPG edge: Order->Item(consists_of) {1, }
+
+QPG edge: Item->Product(references) {1, }
+
+QPG edge: Order->Customer(requests) {1, 2, }
+
+QPG edge: Order->Payment(commits) {2, 4, }
+
+QPG edge: Payment->CreditCard(union_type) {2, 4, }
+
+QPG edge: Payment->Bill(union_type) {2, 4, }
+
+QPG edge: Customer->Order(requests) {3, 4, }
+
+QPG edge: Order->Carrier(delivers) {3, }PA: [3-> {deliveryDate,}, ]
+
+QPG edge: Product->Item(references) {5, }
+
+QPG edge: Item->Order(consists_of) {5, }
+
+QPG edge: Supplier->Product(furnishes) {6, }
+
+QPG edge: Product->Category(catalogues) {6, }
+
+
+INFO  13 [2026-12-04 23:27:36,367] [main] com.qpg.core.QPGGenerator  - Execution Plan: 
+Item->{[1, 5]}
+Product->{[1_1, 5, 6]}
+catalogues->{[6]}
+delivers->{[3]}
+Customer->{[3, 4, 1_2, 2_1]}
+Q4->{[4]}
+union_type->{[2, 4]}
+Q1->{[1, 1_1, 1_2]}
+union_type->{[2, 4]}
+CreditCard->{[2, 4]}
+Category->{[6_1]}
+Q2->{[2, 2_1]}
+Carrier->{[3_1]}
+Order->{[1, 2, 3, 4, 5]}
+commits->{[2, 4]}
+Q3->{[3, 3_1]}
+Q6->{[6, 6_1]}
+Bill->{[]}
+requests->{[1, 2, 3, 4]}
+Q5->{[5]}
+references->{[1, 5]}
+Supplier->{[6]}
+Payment->{[2, 4]}
+furnishes->{[6]}
+consists_of->{[1, 5]}
+
+INFO  14 [2026-12-04 23:27:36,368] [main] com.qpg.core.QPGGenerator  - Write cost:
+consists_of:{(5,1.0),}
+catalogues:{(6,1.0),}
+Customer:{(3,1.0),(4,1.0),(1_2,1.0),(2_1,1.0),}
+references:{(5,1.0),}
+requests:{(1,1.0),(2,1.0),}
+Item:{(1,1.0),(5,1.0),}
+Category:{(6_1,1.0),}
+union_type:{(2,1.0),(4,1.0),}
+requests:{(3,1.0),(4,1.0),}
+Payment:{(2,1.0),(4,1.0),}
+Product:{(1_1,1.0),(5,1.0),(6,1.0),}
+CreditCard:{(2,1.0),(4,1.0),}
+furnishes:{(6,1.0),}
+consists_of:{(1,1.0),}
+Supplier:{(6,1.0),}
+delivers:{(3,1.0),}
+Order:{(1,1.0),(2,1.0),(3,1.0),(4,1.0),(5,6.0),}
+union_type:{(2,1.0),(4,1.0),}
+commits:{(2,1.0),(4,1.0),}
+references:{(1,1.0),}
+Carrier:{(3_1,1.0),}
+Query cost:
+Customer:{(1,1.0),(2,1.0),(3,1.0),(4,1.0),}
+Item:{(1,6.0),(5,1988.0),}
+Category:{(6,5.0),}
+Q3:{(3,1.0),(3_1,34.0),}
+Q4:{(4,1.0),}
+Payment:{(2,1.0),(4,34.0),}
+Q6:{(6,1.0),(6_1,5.0),}
+Product:{(1,6.0),(5,1.0),(6,5.0),}
+CreditCard:{(2,1.0),(4,34.0),}
+Q5:{(5,1.0),}
+Q1:{(1,1.0),(1_1,6.0),(1_2,1.0),}
+Supplier:{(6,1.0),}
+Order:{(1,1.0),(2,1.0),(3,34.0),(4,34.0),(5,1988.0),}
+Q2:{(2,1.0),(2_1,1.0),}
+Carrier:{(3,34.0),}
+total cost: 329.5
+
+INFO  17 [2026-12-04 23:27:36,371] [main] com.qpg.core.DatabaseGenerator  - Collection:Customer{Customer_id:int;
+Customer_name:text;
+Customer_contacts:[text];
+Order:{Order_totalPrice:float;
+Order_id:int;
+Order_saleDate:datetime;
+Payment_id:int;
+Payment_date:datetime;
+CreditCard_id:int;
+CreditCard_cardNum:int;
+Bill_id:int;
+Carrier_id:int;
+delivers_deliveryDate:datetime;
+};
+}
+keys:{Customer_id,}
+Collection:Supplier{Supplier_id:int;
+Supplier_contacts:[text];
+Supplier_name:text;
+Product:{Product_price:float;
+Product_description:text;
+Product_id:int;
+Category_id:int;
+};
+}
+keys:{Supplier_id,}
+Collection:Category{Category_id:int;
+Category_description:text;
+}
+keys:{Category_id,}
+Collection:Order{Order_id:int;
+Order_totalPrice:float;
+Order_saleDate:datetime;
+Item:{Item_quantity:int;
+Item_id:int;
+Product_id:int;
+};
+Customer_id:int;
+Payment_id:int;
+Payment_date:datetime;
+CreditCard_id:int;
+CreditCard_cardNum:int;
+Bill_id:int;
+}
+keys:{Order_id,}
+Collection:Product{Product_id:int;
+Product_price:float;
+Product_description:text;
+Item:{Item_quantity:int;
+Item_id:int;
+Order_totalPrice:float;
+Order_id:int;
+Order_saleDate:datetime;
+};
+}
+keys:{Product_id,}
+Collection:Carrier{Carrier_id:int;
+Carrier_contacts:[text];
+Carrier_name:text;
+}
+keys:{Carrier_id,}
+
+INFO  19 [2026-12-04 23:27:36,373] [main] com.qpg.QPGRunner  - Execution Plan on NoSQL schemas: 
+EXEC UPDATE Item {Order,Product}
+EXEC UPDATE Product {Product,Supplier}
+EXEC UPDATE catalogues {Supplier}
+EXEC UPDATE delivers {Customer}
+EXEC UPDATE Customer {Customer}
+EXEC QUERY Q4 {
+Customer[customer_id][][][customer_name,customer_contacts,customer_id,order_totalPrice,order_id,order_saleDate,payment_id,payment_date,creditcard_id,creditcard_cardNum,bill_id]}
+EXEC UPDATE union_type {Order,Customer}
+EXEC QUERY Q1 {
+Order[order_id][][][order_totalPrice,order_id,order_saleDate,item_quantity,item_id,product_id,customer_id],
+Product[product_id][][][product_price,product_description,product_id],
+Customer[customer_id][][][customer_name,customer_contacts,customer_id]}
+EXEC UPDATE union_type {Order,Customer}
+EXEC UPDATE CreditCard {Order,Customer}
+EXEC UPDATE Category {Category}
+EXEC QUERY Q2 {
+Order[order_id][][][order_totalPrice,order_id,order_saleDate,customer_id,payment_id,payment_date,creditcard_id,creditcard_cardNum,bill_id],
+Customer[customer_id][][][customer_name,customer_contacts,customer_id]}
+EXEC UPDATE Carrier {Carrier}
+EXEC UPDATE Order {Order,Customer,Product}
+EXEC UPDATE commits {Order,Customer}
+EXEC QUERY Q3 {
+Customer[customer_id][][][customer_name,customer_contacts,customer_id,order_totalPrice,order_id,order_saleDate,carrier_id,delivers_deliveryDate],
+Carrier[carrier_id][][][carrier_contacts,carrier_name,carrier_id]}
+EXEC QUERY Q6 {
+Supplier[supplier_id][][][supplier_id,supplier_contacts,supplier_name,product_price,product_description,product_id,category_id],
+Category[category_id][][][category_id,category_description]}
+EXEC UPDATE Bill {}
+EXEC UPDATE requests {Order,Customer}
+EXEC QUERY Q5 {
+Product[product_id][][][product_price,product_description,product_id,item_quantity,item_id,order_totalPrice,order_id,order_saleDate]}
+EXEC UPDATE references {Order,Product}
+EXEC UPDATE Supplier {Supplier}
+EXEC UPDATE Payment {Order,Customer}
+EXEC UPDATE furnishes {Supplier}
+EXEC UPDATE consists_of {Order,Product}
+

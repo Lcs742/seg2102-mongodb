@@ -1,0 +1,280 @@
+[
+  {
+    "test": "all_loaded_orders_equivalent_to_source",
+    "model": "embedded",
+    "passed": true,
+    "orders": 10000
+  },
+  {
+    "test": "retrieval_functions_equivalent",
+    "model": "embedded",
+    "passed": true,
+    "query_checks": 40
+  },
+  {
+    "test": "duplicate_order_id",
+    "model": "embedded",
+    "passed": true,
+    "observed_error_code": 11000
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "embedded",
+    "item_count": 2,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "embedded",
+    "item_count": 2,
+    "passed": true
+  },
+  {
+    "test": "read_role_insert_denied",
+    "model": "embedded",
+    "passed": true,
+    "observed_error_code": 13
+  },
+  {
+    "test": "readWrite_valid_create_allowed",
+    "model": "embedded",
+    "passed": true
+  },
+  {
+    "test": "all_loaded_orders_equivalent_to_source",
+    "model": "referenced",
+    "passed": true,
+    "orders": 10000
+  },
+  {
+    "test": "retrieval_functions_equivalent",
+    "model": "referenced",
+    "passed": true,
+    "query_checks": 40
+  },
+  {
+    "test": "duplicate_order_id",
+    "model": "referenced",
+    "passed": true,
+    "observed_error_code": 11000
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "referenced",
+    "item_count": 2,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "referenced",
+    "item_count": 2,
+    "passed": true
+  },
+  {
+    "test": "orphan_detected_by_explicit_audit",
+    "model": "referenced",
+    "passed": true,
+    "database_rejected_orphan_automatically": false
+  },
+  {
+    "test": "read_role_insert_denied",
+    "model": "referenced",
+    "passed": true,
+    "observed_error_code": 13
+  },
+  {
+    "test": "readWrite_valid_create_allowed",
+    "model": "referenced",
+    "passed": true
+  },
+  {
+    "test": "all_loaded_orders_equivalent_to_source",
+    "model": "hybrid_5",
+    "passed": true,
+    "orders": 10000
+  },
+  {
+    "test": "retrieval_functions_equivalent",
+    "model": "hybrid_5",
+    "passed": true,
+    "query_checks": 40
+  },
+  {
+    "test": "duplicate_order_id",
+    "model": "hybrid_5",
+    "passed": true,
+    "observed_error_code": 11000
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "hybrid_5",
+    "item_count": 2,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "hybrid_5",
+    "item_count": 2,
+    "passed": true
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "hybrid_5",
+    "item_count": 6,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "hybrid_5",
+    "item_count": 6,
+    "passed": true
+  },
+  {
+    "test": "orphan_detected_by_explicit_audit",
+    "model": "hybrid_5",
+    "passed": true,
+    "database_rejected_orphan_automatically": false
+  },
+  {
+    "test": "read_role_insert_denied",
+    "model": "hybrid_5",
+    "passed": true,
+    "observed_error_code": 13
+  },
+  {
+    "test": "readWrite_valid_create_allowed",
+    "model": "hybrid_5",
+    "passed": true
+  },
+  {
+    "test": "all_loaded_orders_equivalent_to_source",
+    "model": "hybrid_20",
+    "passed": true,
+    "orders": 10000
+  },
+  {
+    "test": "retrieval_functions_equivalent",
+    "model": "hybrid_20",
+    "passed": true,
+    "query_checks": 40
+  },
+  {
+    "test": "duplicate_order_id",
+    "model": "hybrid_20",
+    "passed": true,
+    "observed_error_code": 11000
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "hybrid_20",
+    "item_count": 2,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "hybrid_20",
+    "item_count": 2,
+    "passed": true
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "hybrid_20",
+    "item_count": 21,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "hybrid_20",
+    "item_count": 21,
+    "passed": true
+  },
+  {
+    "test": "orphan_detected_by_explicit_audit",
+    "model": "hybrid_20",
+    "passed": true,
+    "database_rejected_orphan_automatically": false
+  },
+  {
+    "test": "read_role_insert_denied",
+    "model": "hybrid_20",
+    "passed": true,
+    "observed_error_code": 13
+  },
+  {
+    "test": "readWrite_valid_create_allowed",
+    "model": "hybrid_20",
+    "passed": true
+  },
+  {
+    "test": "all_loaded_orders_equivalent_to_source",
+    "model": "hybrid_100",
+    "passed": true,
+    "orders": 10000
+  },
+  {
+    "test": "retrieval_functions_equivalent",
+    "model": "hybrid_100",
+    "passed": true,
+    "query_checks": 40
+  },
+  {
+    "test": "duplicate_order_id",
+    "model": "hybrid_100",
+    "passed": true,
+    "observed_error_code": 11000
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "hybrid_100",
+    "item_count": 2,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "hybrid_100",
+    "item_count": 2,
+    "passed": true
+  },
+  {
+    "test": "invalid_quantity_and_atomic_creation",
+    "model": "hybrid_100",
+    "item_count": 101,
+    "passed": true,
+    "observed_error_code": 121
+  },
+  {
+    "test": "valid_create_and_item_update",
+    "model": "hybrid_100",
+    "item_count": 101,
+    "passed": true
+  },
+  {
+    "test": "orphan_detected_by_explicit_audit",
+    "model": "hybrid_100",
+    "passed": true,
+    "database_rejected_orphan_automatically": false
+  },
+  {
+    "test": "read_role_insert_denied",
+    "model": "hybrid_100",
+    "passed": true,
+    "observed_error_code": 13
+  },
+  {
+    "test": "readWrite_valid_create_allowed",
+    "model": "hybrid_100",
+    "passed": true
+  },
+  {
+    "test": "unauthenticated_read_denied",
+    "passed": true,
+    "observed_error_code": 13
+  }
+]

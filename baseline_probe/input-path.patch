@@ -1,0 +1,11 @@
+--- a/qpg-core/src/main/java/com/qpg/QPGRunner.java
++++ b/qpg-core/src/main/java/com/qpg/QPGRunner.java
+@@ -16,7 +16,7 @@
+ 
+   public static void main(String[] args) {
+     try{
+-      String file = "qpg-core/src/main/resources/casestudy/Rubis_bidding.info";
++      String file = "qpg-core/src/main/resources/casestudy/onlineStore.info";
+       nosql_type = Keyword.TARGET_NOSQL_TYPE_DOC;
+       run(file);
+     }

@@ -1,0 +1,27 @@
++ date -u
+Thu Dec 10 15:58:06 UTC 2026
++ java -version
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
++ python baseline_probe/reproduce.py --output reruns/java2
+Retrieving the pinned author source...
+Retrieving and verifying the three compiler/runtime jars...
+Compiling the unchanged algorithm with Java 8 target...
+Running the author online-store schema generator...
+Succeeded: six collection schemas and six query plans.
+This is algorithm output. No MongoDB timing results were produced.
++ python chen_workload_comparison/compare_author_workloads.py reruns/java2 reruns/compare2
+Compared all three original inputs. Identical printed schema definitions: True
++ python analysis/check_chen.py reruns/compare2
+CHEN ET AL.    Online-store schema generation, section 5.2.2
+Input        Collections   Plans   Model cost   Same as Basic   Error messages
+basic               6          6        329.5            yes               1
+update10x           6          6        545.5            yes               1
+update100x          6          6       2705.5            yes               1
+Exact schema text across the three inputs agrees.
+Exact schema text matches 4 December archive: False
+PASS  Field types, nesting, keys, query names and model costs match the archive.
+The generator logs the delivers diagnostic. See chen_workload_comparison/README.md.
++ grep ERROR reruns/compare2/basic/stdout.txt
+ERROR 0 [2026-12-10 15:58:31,574] [main] com.qpg.model.qpg.QPGGraph  - No node delivers in QPG!

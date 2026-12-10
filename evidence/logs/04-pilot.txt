@@ -1,0 +1,18 @@
++ date -u
+Thu Dec 10 15:57:26 UTC 2026
++ python analysis/show_pilot.py experiment/results/20261210T155459_056480Z_pilot
+MONGODB PILOT    100 orders    Separate from the report measurements
+Run directory    20261210T155459_056480Z_pilot
+Completed UTC    2026-12-10T15:55:08.904834+00:00
+MongoDB 7.0.16   PyMongo 4.10.1   seg2102 @ localhost:27018
+Verified 5 source hashes and 46 database checks.
+70 cases x 30 requests = 2,100 timed requests across all workloads.
+
+Balanced workload, two runs of 30 requests per layout
+Layout             Run 1 mean   Run 2 mean   Overall mean   Median run p95
+embedded              1.029 ms     1.193 ms       1.111 ms        2.561 ms
+referenced            1.957 ms     1.498 ms       1.728 ms        3.590 ms
+hybrid_5              1.608 ms     2.277 ms       1.942 ms        4.583 ms
+hybrid_20             1.300 ms     1.161 ms       1.230 ms        2.698 ms
+hybrid_100            1.360 ms     1.182 ms       1.271 ms        3.068 ms
+PASS  Pilot timings agree with the recorded summaries.

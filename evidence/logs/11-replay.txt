@@ -1,0 +1,19 @@
++ date -u
+Thu Dec 10 15:57:24 UTC 2026
++ python analysis/replay.py
+REPORT REPLAY    December 2026 measurements    No database writes
+  SHA-256  bootstrap.py             6a853b4a542e99b9...  matches all three runs
+  SHA-256  evaluate_selection.py    a311d4f444ff4d35...  matches all three runs
+  SHA-256  freeze_selection.py      80824192ca25af9c...  matches all three runs
+  SHA-256  model.py                 536776eeb539a07b...  matches all three runs
+  SHA-256  study.py                 97e21524e131b805...  matches all three runs
+Calibration completed 2026-12-04T15:57:43.484762+00:00
+Original freeze       2026-12-04T15:57:45.896445+00:00
+Evaluation started    2026-12-04T15:57:48.636735+00:00
+Frozen choices saved to reruns/tmpiom0q4ze/recalculated.json. Run evaluation now with a different seed.
+PASS  Recalculation matches all frozen choices and thresholds.
+Held-out selection evaluation saved to reruns/tmpiom0q4ze/selection_evaluation.json
+PASS  Held-out evaluation matches the archived JSON byte for byte.
++ sha256sum recorded_runs/selection_evaluation.json reruns/selection_evaluation.json
+175420535cd9b65875cdc4abd0180d6fb1954ac1108c1505a7777c4fe9f5153e  recorded_runs/selection_evaluation.json
+175420535cd9b65875cdc4abd0180d6fb1954ac1108c1505a7777c4fe9f5153e  reruns/selection_evaluation.json

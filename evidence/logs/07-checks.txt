@@ -1,0 +1,19 @@
++ date -u
+Thu Dec 10 15:55:38 UTC 2026
++ python analysis/verify_report.py --section checks
+ARCHIVED DATABASE EVIDENCE  |  Tables V-VI
+Phase            Timed requests     Passed checks
+pilot                     2,100                46
+calibration             700,000                92
+evaluation              700,000                92
+Total                 1,402,100               230
+
+10,000 evaluation orders  |  medians of five post-load snapshots
+Layout   Embedded   Separate   Logical MiB   Collection KiB   Index KiB
+E          10,000          0         19.62                4           8
+R               0     10,000         23.56            3,784       7,748
+H5          5,926      4,074         23.45            2,876       7,744
+H20         9,500        500         22.87            3,352       5,456
+H100        9,646        354         22.60            1,300       3,644
+164,439 starting items. Separate counts refer to orders.
+PASS  230 recorded checks, regenerated placements and storage totals verified.

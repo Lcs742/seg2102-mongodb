@@ -1,0 +1,16 @@
++ date -u
+Thu Dec 10 15:55:47 UTC 2026
++ python analysis/verify_choices.py
+1000 read_heavy tail_guarded_choice: embedded; best=embedded; gap=0.000%; vs H20=-30.365%; over frozen=[]; over holdout H20=[]
+1000 read_heavy mean_only_choice: embedded; best=embedded; gap=0.000%; vs H20=-30.365%; over frozen=[]; over holdout H20=[]
+1000 balanced tail_guarded_choice: embedded; best=hybrid_20; gap=8.550%; vs H20=+8.550%; over frozen=[]; over holdout H20=[]
+1000 balanced mean_only_choice: embedded; best=hybrid_20; gap=8.550%; vs H20=+8.550%; over frozen=[]; over holdout H20=[]
+1000 write_heavy tail_guarded_choice: embedded; best=hybrid_20; gap=5.620%; vs H20=+5.620%; over frozen=[]; over holdout H20=[]
+1000 write_heavy mean_only_choice: embedded; best=hybrid_20; gap=5.620%; vs H20=+5.620%; over frozen=[]; over holdout H20=[]
+10000 read_heavy tail_guarded_choice: embedded; best=embedded; gap=0.000%; vs H20=-17.521%; over frozen=[]; over holdout H20=[]
+10000 read_heavy mean_only_choice: embedded; best=embedded; gap=0.000%; vs H20=-17.521%; over frozen=[]; over holdout H20=[]
+10000 balanced tail_guarded_choice: hybrid_100; best=embedded; gap=5.425%; vs H20=+4.803%; over frozen=['get_order', 'history10']; over holdout H20=[]
+10000 balanced mean_only_choice: hybrid_100; best=embedded; gap=5.425%; vs H20=+4.803%; over frozen=['get_order', 'history10']; over holdout H20=[]
+10000 write_heavy tail_guarded_choice: hybrid_100; best=embedded; gap=14.074%; vs H20=+10.734%; over frozen=[]; over holdout H20=['get_order', 'history10']
+10000 write_heavy mean_only_choice: hybrid_100; best=embedded; gap=14.074%; vs H20=+10.734%; over frozen=[]; over holdout H20=['get_order', 'history10']
+Verified 300 mixed runs from 600,000 timed operations across both phases.

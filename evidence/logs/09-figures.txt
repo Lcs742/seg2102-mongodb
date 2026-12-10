@@ -1,0 +1,11 @@
++ date -u
+Thu Dec 10 15:55:53 UTC 2026
++ python analysis/analyse.py
+Verified raw sample counts: {'pilot': 2100, 'calibration': 700000, 'evaluation': 700000}
++ python analysis/plot_order_operations.py
++ identify -format '%f   %wx%h pixels\n' analysis/balanced_workload.png analysis/operation.png
+balanced_workload.png   1186x659 pixels
+operation.png   1368x860 pixels
++ sha256sum analysis/balanced_workload.png analysis/operation.png
+228ee07f37d80dee72506605eb7254b125a2157dddcd9e69537dce2e30f9b4cd  analysis/balanced_workload.png
+1a418ec53dc845e088c7f03cbd5be113aa574f5f156edb35dfca4475711ad43d  analysis/operation.png

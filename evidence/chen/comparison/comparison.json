@@ -1,0 +1,102 @@
+{
+  "paper": "https://doi.org/10.1016/j.datak.2022.102089",
+  "section": "5.2.2",
+  "commit": "314e1730175349176b40164086ecb3dc895e41b6",
+  "started_utc": "2026-12-10T15:58:31.393667+00:00",
+  "workloads": {
+    "basic": {
+      "upstream_input": "qpg-core/src/main/resources/casestudy/onlineStore.info",
+      "input_sha256": "c6ba7c331faef9c84d2d37d43fede9d119c623f9263b6d5ed23e946a589288ac",
+      "class_update_weight": 1,
+      "class_update_count": 8,
+      "exit_code": 0,
+      "collections": [
+        "Product",
+        "Carrier",
+        "Order",
+        "Customer",
+        "Category",
+        "Supplier"
+      ],
+      "schema_text_sha256": "31de3d94377cb07414ecdf0db67d9501764e67c4aadcc20d61ba97c5c6cd767d",
+      "matches_basic_schema_text": true,
+      "query_plan_names": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6"
+      ],
+      "upstream_error_messages": [
+        "No node delivers in QPG!"
+      ],
+      "q3_includes_delivery_date": true,
+      "final_reported_model_cost": 329.5
+    },
+    "update10x": {
+      "upstream_input": "qpg-core/src/main/resources/casestudy/onlineStore_W10.info",
+      "input_sha256": "f2d34a712488ff2b65c09ded9f32bf2b256b8036d804e2ccfe2fd30cce85e547",
+      "class_update_weight": 10,
+      "class_update_count": 8,
+      "exit_code": 0,
+      "collections": [
+        "Product",
+        "Carrier",
+        "Order",
+        "Customer",
+        "Category",
+        "Supplier"
+      ],
+      "schema_text_sha256": "31de3d94377cb07414ecdf0db67d9501764e67c4aadcc20d61ba97c5c6cd767d",
+      "matches_basic_schema_text": true,
+      "query_plan_names": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6"
+      ],
+      "upstream_error_messages": [
+        "No node delivers in QPG!"
+      ],
+      "q3_includes_delivery_date": true,
+      "final_reported_model_cost": 545.5
+    },
+    "update100x": {
+      "upstream_input": "qpg-core/src/main/resources/casestudy/onlineStore_W100.info",
+      "input_sha256": "508c198f9f080c0ebeb79bab1f5c03a2a46092334d59bfb69ffcf4e841a5f195",
+      "class_update_weight": 100,
+      "class_update_count": 8,
+      "exit_code": 0,
+      "collections": [
+        "Product",
+        "Carrier",
+        "Order",
+        "Customer",
+        "Category",
+        "Supplier"
+      ],
+      "schema_text_sha256": "31de3d94377cb07414ecdf0db67d9501764e67c4aadcc20d61ba97c5c6cd767d",
+      "matches_basic_schema_text": true,
+      "query_plan_names": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6"
+      ],
+      "upstream_error_messages": [
+        "No node delivers in QPG!"
+      ],
+      "q3_includes_delivery_date": true,
+      "final_reported_model_cost": 2705.5
+    }
+  },
+  "comparison": "Exact trimmed text of the complete Collection: ... keys:{...} blocks; no reordering or field deletion.",
+  "database_benchmark_executed": false,
+  "all_three_schema_texts_identical": true,
+  "completed_utc": "2026-12-10T15:58:32.052973+00:00"
+}

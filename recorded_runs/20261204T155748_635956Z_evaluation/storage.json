@@ -1,0 +1,1402 @@
+[
+  {
+    "dataset_orders": 1000,
+    "run": 1,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 2264811,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2264811,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 1,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 309176,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 16430,
+        "size": 2386278,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2695454,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 1,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 69000,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 18164,
+        "size": 2635794,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2704794,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 1,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 681071,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13340,
+        "size": 1941237,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2622308,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 1,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 619271,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13855,
+        "size": 2015764,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2635035,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 2,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 681071,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13340,
+        "size": 1941237,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2622308,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 2,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 309176,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 16430,
+        "size": 2386278,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2695454,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 2,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 2264811,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2264811,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 2,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 619271,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13855,
+        "size": 2015764,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2635035,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 2,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 69000,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 18164,
+        "size": 2635794,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2704794,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 3,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 69000,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 18164,
+        "size": 2635794,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2704794,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 3,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 619271,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13855,
+        "size": 2015764,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2635035,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 3,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 309176,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 16430,
+        "size": 2386278,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2695454,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 3,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 2264811,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2264811,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 3,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 681071,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13340,
+        "size": 1941237,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2622308,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 4,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 69000,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 18164,
+        "size": 2635794,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2704794,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 4,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 309176,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 16430,
+        "size": 2386278,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2695454,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 4,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 619271,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13855,
+        "size": 2015764,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2635035,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 4,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 2264811,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2264811,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 4,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 681071,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13340,
+        "size": 1941237,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2622308,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 5,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 619271,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13855,
+        "size": 2015764,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2635035,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 5,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 2264811,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2264811,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 5,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 681071,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 13340,
+        "size": 1941237,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2622308,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 5,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 69000,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 18164,
+        "size": 2635794,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2704794,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 1000,
+    "run": 5,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 1000,
+        "size": 309176,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 16430,
+        "size": 2386278,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "order_line_unique": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 2695454,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 16384
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 1,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 20570365,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 20570365,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 1,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 3126159,
+        "storageSize": 561152,
+        "totalIndexSize": 499712,
+        "indexSizes": {
+          "_id_": 225280,
+          "customer_recent": 274432
+        }
+      },
+      "order_items": {
+        "count": 146818,
+        "size": 21466365,
+        "storageSize": 3571712,
+        "totalIndexSize": 8314880,
+        "indexSizes": {
+          "_id_": 2355200,
+          "order_line_unique": 5959680
+        }
+      }
+    },
+    "logical_data_bytes": 24592524,
+    "allocated_collection_bytes": 4132864,
+    "index_bytes": 8814592
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 1,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 690000,
+        "storageSize": 282624,
+        "totalIndexSize": 618496,
+        "indexSizes": {
+          "_id_": 282624,
+          "customer_recent": 335872
+        }
+      },
+      "order_items": {
+        "count": 164439,
+        "size": 24019497,
+        "storageSize": 3907584,
+        "totalIndexSize": 8257536,
+        "indexSizes": {
+          "_id_": 3100672,
+          "order_line_unique": 5156864
+        }
+      }
+    },
+    "logical_data_bytes": 24709497,
+    "allocated_collection_bytes": 4190208,
+    "index_bytes": 8876032
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 1,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 7463563,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 110762,
+        "size": 16232438,
+        "storageSize": 4096,
+        "totalIndexSize": 2379776,
+        "indexSizes": {
+          "_id_": 1523712,
+          "order_line_unique": 856064
+        }
+      }
+    },
+    "logical_data_bytes": 23696001,
+    "allocated_collection_bytes": 8192,
+    "index_bytes": 2387968
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 1,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 6143563,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 121762,
+        "size": 17835994,
+        "storageSize": 3510272,
+        "totalIndexSize": 6586368,
+        "indexSizes": {
+          "_id_": 2326528,
+          "order_line_unique": 4259840
+        }
+      }
+    },
+    "logical_data_bytes": 23979557,
+    "allocated_collection_bytes": 3514368,
+    "index_bytes": 6594560
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 2,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 7463563,
+        "storageSize": 1069056,
+        "totalIndexSize": 499712,
+        "indexSizes": {
+          "_id_": 225280,
+          "customer_recent": 274432
+        }
+      },
+      "order_items": {
+        "count": 110762,
+        "size": 16232438,
+        "storageSize": 1179648,
+        "totalIndexSize": 3231744,
+        "indexSizes": {
+          "_id_": 1527808,
+          "order_line_unique": 1703936
+        }
+      }
+    },
+    "logical_data_bytes": 23696001,
+    "allocated_collection_bytes": 2248704,
+    "index_bytes": 3731456
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 2,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 3126159,
+        "storageSize": 577536,
+        "totalIndexSize": 540672,
+        "indexSizes": {
+          "_id_": 237568,
+          "customer_recent": 303104
+        }
+      },
+      "order_items": {
+        "count": 146818,
+        "size": 21466365,
+        "storageSize": 3960832,
+        "totalIndexSize": 9400320,
+        "indexSizes": {
+          "_id_": 3411968,
+          "order_line_unique": 5988352
+        }
+      }
+    },
+    "logical_data_bytes": 24592524,
+    "allocated_collection_bytes": 4538368,
+    "index_bytes": 9940992
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 2,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 20570365,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 20570365,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 2,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 6143563,
+        "storageSize": 1122304,
+        "totalIndexSize": 679936,
+        "indexSizes": {
+          "_id_": 294912,
+          "customer_recent": 385024
+        }
+      },
+      "order_items": {
+        "count": 121762,
+        "size": 17835994,
+        "storageSize": 3211264,
+        "totalIndexSize": 4964352,
+        "indexSizes": {
+          "_id_": 1552384,
+          "order_line_unique": 3411968
+        }
+      }
+    },
+    "logical_data_bytes": 23979557,
+    "allocated_collection_bytes": 4333568,
+    "index_bytes": 5644288
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 2,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 690000,
+        "storageSize": 294912,
+        "totalIndexSize": 757760,
+        "indexSizes": {
+          "_id_": 331776,
+          "customer_recent": 425984
+        }
+      },
+      "order_items": {
+        "count": 164439,
+        "size": 24019497,
+        "storageSize": 5443584,
+        "totalIndexSize": 9986048,
+        "indexSizes": {
+          "_id_": 2617344,
+          "order_line_unique": 7368704
+        }
+      }
+    },
+    "logical_data_bytes": 24709497,
+    "allocated_collection_bytes": 5738496,
+    "index_bytes": 10743808
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 3,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 690000,
+        "storageSize": 262144,
+        "totalIndexSize": 540672,
+        "indexSizes": {
+          "_id_": 237568,
+          "customer_recent": 303104
+        }
+      },
+      "order_items": {
+        "count": 164439,
+        "size": 24019497,
+        "storageSize": 3612672,
+        "totalIndexSize": 5459968,
+        "indexSizes": {
+          "_id_": 2052096,
+          "order_line_unique": 3407872
+        }
+      }
+    },
+    "logical_data_bytes": 24709497,
+    "allocated_collection_bytes": 3874816,
+    "index_bytes": 6000640
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 3,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 6143563,
+        "storageSize": 884736,
+        "totalIndexSize": 499712,
+        "indexSizes": {
+          "_id_": 225280,
+          "customer_recent": 274432
+        }
+      },
+      "order_items": {
+        "count": 121762,
+        "size": 17835994,
+        "storageSize": 2347008,
+        "totalIndexSize": 5087232,
+        "indexSizes": {
+          "_id_": 1679360,
+          "order_line_unique": 3407872
+        }
+      }
+    },
+    "logical_data_bytes": 23979557,
+    "allocated_collection_bytes": 3231744,
+    "index_bytes": 5586944
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 3,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 3126159,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 146818,
+        "size": 21466365,
+        "storageSize": 2383872,
+        "totalIndexSize": 7921664,
+        "indexSizes": {
+          "_id_": 3063808,
+          "order_line_unique": 4857856
+        }
+      }
+    },
+    "logical_data_bytes": 24592524,
+    "allocated_collection_bytes": 2387968,
+    "index_bytes": 7929856
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 3,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 20570365,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 20570365,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 3,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 7463563,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      },
+      "order_items": {
+        "count": 110762,
+        "size": 16232438,
+        "storageSize": 1167360,
+        "totalIndexSize": 3080192,
+        "indexSizes": {
+          "_id_": 1372160,
+          "order_line_unique": 1708032
+        }
+      }
+    },
+    "logical_data_bytes": 23696001,
+    "allocated_collection_bytes": 1171456,
+    "index_bytes": 3088384
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 4,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 690000,
+        "storageSize": 200704,
+        "totalIndexSize": 438272,
+        "indexSizes": {
+          "_id_": 196608,
+          "customer_recent": 241664
+        }
+      },
+      "order_items": {
+        "count": 164439,
+        "size": 24019497,
+        "storageSize": 2416640,
+        "totalIndexSize": 7495680,
+        "indexSizes": {
+          "_id_": 2392064,
+          "order_line_unique": 5103616
+        }
+      }
+    },
+    "logical_data_bytes": 24709497,
+    "allocated_collection_bytes": 2617344,
+    "index_bytes": 7933952
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 4,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 3126159,
+        "storageSize": 561152,
+        "totalIndexSize": 499712,
+        "indexSizes": {
+          "_id_": 225280,
+          "customer_recent": 274432
+        }
+      },
+      "order_items": {
+        "count": 146818,
+        "size": 21466365,
+        "storageSize": 2383872,
+        "totalIndexSize": 5238784,
+        "indexSizes": {
+          "_id_": 1835008,
+          "order_line_unique": 3403776
+        }
+      }
+    },
+    "logical_data_bytes": 24592524,
+    "allocated_collection_bytes": 2945024,
+    "index_bytes": 5738496
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 4,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 6143563,
+        "storageSize": 774144,
+        "totalIndexSize": 438272,
+        "indexSizes": {
+          "_id_": 196608,
+          "customer_recent": 241664
+        }
+      },
+      "order_items": {
+        "count": 121762,
+        "size": 17835994,
+        "storageSize": 1183744,
+        "totalIndexSize": 3227648,
+        "indexSizes": {
+          "_id_": 1519616,
+          "order_line_unique": 1708032
+        }
+      }
+    },
+    "logical_data_bytes": 23979557,
+    "allocated_collection_bytes": 1957888,
+    "index_bytes": 3665920
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 4,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 20570365,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 20570365,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 4,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 7463563,
+        "storageSize": 401408,
+        "totalIndexSize": 303104,
+        "indexSizes": {
+          "_id_": 86016,
+          "customer_recent": 217088
+        }
+      },
+      "order_items": {
+        "count": 110762,
+        "size": 16232438,
+        "storageSize": 929792,
+        "totalIndexSize": 3829760,
+        "indexSizes": {
+          "_id_": 1589248,
+          "order_line_unique": 2240512
+        }
+      }
+    },
+    "logical_data_bytes": 23696001,
+    "allocated_collection_bytes": 1331200,
+    "index_bytes": 4132864
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 5,
+    "model": "hybrid_20",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 6143563,
+        "storageSize": 774144,
+        "totalIndexSize": 258048,
+        "indexSizes": {
+          "_id_": 114688,
+          "customer_recent": 143360
+        }
+      },
+      "order_items": {
+        "count": 121762,
+        "size": 17835994,
+        "storageSize": 2658304,
+        "totalIndexSize": 4517888,
+        "indexSizes": {
+          "_id_": 1515520,
+          "order_line_unique": 3002368
+        }
+      }
+    },
+    "logical_data_bytes": 23979557,
+    "allocated_collection_bytes": 3432448,
+    "index_bytes": 4775936
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 5,
+    "model": "embedded",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 20570365,
+        "storageSize": 4096,
+        "totalIndexSize": 8192,
+        "indexSizes": {
+          "_id_": 4096,
+          "customer_recent": 4096
+        }
+      }
+    },
+    "logical_data_bytes": 20570365,
+    "allocated_collection_bytes": 4096,
+    "index_bytes": 8192
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 5,
+    "model": "hybrid_100",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 7463563,
+        "storageSize": 1097728,
+        "totalIndexSize": 610304,
+        "indexSizes": {
+          "_id_": 249856,
+          "customer_recent": 360448
+        }
+      },
+      "order_items": {
+        "count": 110762,
+        "size": 16232438,
+        "storageSize": 1622016,
+        "totalIndexSize": 6148096,
+        "indexSizes": {
+          "_id_": 2076672,
+          "order_line_unique": 4071424
+        }
+      }
+    },
+    "logical_data_bytes": 23696001,
+    "allocated_collection_bytes": 2719744,
+    "index_bytes": 6758400
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 5,
+    "model": "referenced",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 690000,
+        "storageSize": 253952,
+        "totalIndexSize": 561152,
+        "indexSizes": {
+          "_id_": 253952,
+          "customer_recent": 307200
+        }
+      },
+      "order_items": {
+        "count": 164439,
+        "size": 24019497,
+        "storageSize": 2416640,
+        "totalIndexSize": 5156864,
+        "indexSizes": {
+          "_id_": 1634304,
+          "order_line_unique": 3522560
+        }
+      }
+    },
+    "logical_data_bytes": 24709497,
+    "allocated_collection_bytes": 2670592,
+    "index_bytes": 5718016
+  },
+  {
+    "dataset_orders": 10000,
+    "run": 5,
+    "model": "hybrid_5",
+    "collections": {
+      "orders": {
+        "count": 10000,
+        "size": 3126159,
+        "storageSize": 495616,
+        "totalIndexSize": 438272,
+        "indexSizes": {
+          "_id_": 196608,
+          "customer_recent": 241664
+        }
+      },
+      "order_items": {
+        "count": 146818,
+        "size": 21466365,
+        "storageSize": 2383872,
+        "totalIndexSize": 4952064,
+        "indexSizes": {
+          "_id_": 1544192,
+          "order_line_unique": 3407872
+        }
+      }
+    },
+    "logical_data_bytes": 24592524,
+    "allocated_collection_bytes": 2879488,
+    "index_bytes": 5390336
+  }
+]

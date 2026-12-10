@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "java",
+    "-cp",
+    "<RUN_DIR>/classes:<RUN_DIR>/dependencies/antlr4-runtime-4.9.jar:<RUN_DIR>/dependencies/log4j-1.2.14.jar:<RUN_DIR>/source-run/qpg-core/src/main/resources",
+    "com.qpg.QPGRunner"
+  ],
+  "cwd": "<RUN_DIR>/source-run",
+  "exit_code": 0
+}

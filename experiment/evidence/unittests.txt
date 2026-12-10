@@ -1,0 +1,13 @@
+test_actual_profile_schedule_is_reproducible (test_model.ModelTests.test_actual_profile_schedule_is_reproducible) ... ok
+test_generator_reproducible_and_two_layouts_lossless (test_model.ModelTests.test_generator_reproducible_and_two_layouts_lossless) ... ok
+test_percentile_uses_defined_interpolation (test_model.ModelTests.test_percentile_uses_defined_interpolation) ... ok
+test_standard_and_drift_strata_have_declared_counts (test_model.ModelTests.test_standard_and_drift_strata_have_declared_counts) ... ok
+test_tail_guard_can_change_choice (test_model.ModelTests.test_tail_guard_can_change_choice) ... ok
+test_threshold_boundary_whole_order_routing_is_lossless (test_model.ModelTests.test_threshold_boundary_whole_order_routing_is_lossless) ... ok
+test_freeze_then_evaluate_and_reject_sparse_holdout (test_selection_pipeline.SelectionPipelineTests.test_freeze_then_evaluate_and_reject_sparse_holdout) ... ok
+test_reject_short_calibration_and_reused_seed (test_selection_pipeline.SelectionPipelineTests.test_reject_short_calibration_and_reused_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.343s
+
+OK

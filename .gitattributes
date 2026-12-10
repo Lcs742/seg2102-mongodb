@@ -1,0 +1,5 @@
+# Preserve exact bytes of measured files and the Python source hashes on every OS.
+* -text
+*.gz binary
+*.png binary
+*.zip binary

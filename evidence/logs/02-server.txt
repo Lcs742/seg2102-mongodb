@@ -1,0 +1,16 @@
++ date -u
+Thu Dec 10 15:54:45 UTC 2026
++ python linux/linux_lab.py prepare
+Verified and installed MongoDB Community 7.0.16. SHA-256 376c258ae9b104b88814214bc3214a2e0d1300d8192d24d8c46259f364866422
++ head -n 6
++ experiment/.local/linux-server/mongod --version
+db version v7.0.16
+Build Info: {
+    "version": "7.0.16",
+    "gitVersion": "18b949444cfdaa88e30b0e10243bc18268251c1f",
+    "openSSLVersion": "OpenSSL 3.5.10 1 Dec 2026",
+    "modules": [],
++ python linux/linux_lab.py bootstrap.py
+Replica set initialized.
+Authenticated lab ready. Credentials stay in ignored .local/credentials.json.
+Next: python study.py pilot

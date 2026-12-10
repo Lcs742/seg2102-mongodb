@@ -1,0 +1,240 @@
+{
+  "get_order_header": {
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "seg2102_embedded.orders",
+      "indexFilterSet": false,
+      "parsedQuery": {
+        "_id": {
+          "$eq": 1
+        }
+      },
+      "queryHash": "58F0F49D",
+      "planCacheKey": "0028A5F4",
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "winningPlan": {
+        "stage": "IDHACK"
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 1,
+      "executionTimeMillis": 0,
+      "totalKeysExamined": 1,
+      "totalDocsExamined": 1,
+      "executionStages": {
+        "stage": "IDHACK",
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 0,
+        "works": 2,
+        "advanced": 1,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keysExamined": 1,
+        "docsExamined": 1
+      }
+    },
+    "command": {
+      "find": "orders",
+      "filter": {
+        "_id": 1
+      },
+      "limit": 1,
+      "$db": "seg2102_embedded"
+    },
+    "serverInfo": {
+      "port": 27018,
+      "version": "7.0.16",
+      "gitVersion": "18b949444cfdaa88e30b0e10243bc18268251c1f"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted"
+    },
+    "ok": 1.0,
+    "$clusterTime": {
+      "clusterTime": "Timestamp(1796397960, 413)"
+    },
+    "operationTime": "Timestamp(1796397960, 413)"
+  },
+  "history_headers": {
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "seg2102_embedded.orders",
+      "indexFilterSet": false,
+      "parsedQuery": {
+        "customerId": {
+          "$eq": 94
+        }
+      },
+      "queryHash": "9129C26A",
+      "planCacheKey": "D57077EC",
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "winningPlan": {
+        "stage": "LIMIT",
+        "limitAmount": 10,
+        "inputStage": {
+          "stage": "FETCH",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "keyPattern": {
+              "customerId": 1,
+              "createdAt": -1,
+              "_id": -1
+            },
+            "indexName": "customer_recent",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "customerId": [],
+              "createdAt": [],
+              "_id": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "customerId": [
+                "[94, 94]"
+              ],
+              "createdAt": [
+                "[MaxKey, MinKey]"
+              ],
+              "_id": [
+                "[MaxKey, MinKey]"
+              ]
+            }
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": 10,
+      "executionTimeMillis": 0,
+      "totalKeysExamined": 10,
+      "totalDocsExamined": 10,
+      "executionStages": {
+        "stage": "LIMIT",
+        "nReturned": 10,
+        "executionTimeMillisEstimate": 0,
+        "works": 11,
+        "advanced": 10,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "limitAmount": 10,
+        "inputStage": {
+          "stage": "FETCH",
+          "nReturned": 10,
+          "executionTimeMillisEstimate": 0,
+          "works": 10,
+          "advanced": 10,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 0,
+          "docsExamined": 10,
+          "alreadyHasObj": 0,
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nReturned": 10,
+            "executionTimeMillisEstimate": 0,
+            "works": 10,
+            "advanced": 10,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 0,
+            "restoreState": 0,
+            "isEOF": 0,
+            "keyPattern": {
+              "customerId": 1,
+              "createdAt": -1,
+              "_id": -1
+            },
+            "indexName": "customer_recent",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "customerId": [],
+              "createdAt": [],
+              "_id": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "customerId": [
+                "[94, 94]"
+              ],
+              "createdAt": [
+                "[MaxKey, MinKey]"
+              ],
+              "_id": [
+                "[MaxKey, MinKey]"
+              ]
+            },
+            "keysExamined": 10,
+            "seeks": 1,
+            "dupsTested": 0,
+            "dupsDropped": 0
+          }
+        }
+      }
+    },
+    "command": {
+      "find": "orders",
+      "filter": {
+        "customerId": 94
+      },
+      "sort": {
+        "createdAt": -1,
+        "_id": -1
+      },
+      "limit": 10,
+      "$db": "seg2102_embedded"
+    },
+    "serverInfo": {
+      "port": 27018,
+      "version": "7.0.16",
+      "gitVersion": "18b949444cfdaa88e30b0e10243bc18268251c1f"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": 104857600,
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+      "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryMaxAddToSetBytes": 104857600,
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+      "internalQueryFrameworkControl": "trySbeRestricted"
+    },
+    "ok": 1.0,
+    "$clusterTime": {
+      "clusterTime": "Timestamp(1796397960, 413)"
+    },
+    "operationTime": "Timestamp(1796397960, 413)"
+  }
+}

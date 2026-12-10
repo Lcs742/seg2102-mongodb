@@ -1,0 +1,23 @@
+# Local databases and generated accounts
+.local/
+.venv/
+.env
+*.key
+*.pem
+credentials.json
+__pycache__/
+*.py[cod]
+experiment/results/*
+!experiment/results/README.md
+windows/downloads/
+windows/licenses/
+/reruns/
+**/base-run-*/
+**/fresh-comparison-*/
+/recorded_runs/*_calibration/samples.csv
+/recorded_runs/*_evaluation/samples.csv
+/recorded_runs/*/.samples-*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "java",
+    "-jar",
+    "<RUN_DIR>/dependencies/ecj-3.38.0.jar",
+    "-1.8",
+    "-warn:none",
+    "-classpath",
+    "<RUN_DIR>/dependencies/antlr4-runtime-4.9.jar:<RUN_DIR>/dependencies/log4j-1.2.14.jar",
+    "-d",
+    "<RUN_DIR>/classes",
+    "@<RUN_DIR>/sources.txt"
+  ],
+  "cwd": "<RUN_DIR>/source-run",
+  "exit_code": 0
+}

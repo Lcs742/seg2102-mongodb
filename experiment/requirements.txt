@@ -1,0 +1,2 @@
+# Stable pinned baseline; compatible with MongoDB 8.0 and Python 3.12.
+pymongo==4.10.1

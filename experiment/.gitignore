@@ -1,0 +1,6 @@
+.venv/
+.local/
+__pycache__/
+*.pyc
+results/*/
+!results/README.md

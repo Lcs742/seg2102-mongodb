@@ -1,0 +1,21 @@
++ date -u
+Thu Dec 10 15:55:31 UTC 2026
++ python analysis/verify_report.py --section mixed
+MIXED REQUESTS  |  Tables II-IV  |  evaluation means (ms)
+Orders  Mix               E       R      H5     H20    H100   Pick  Best
+ 1,000  read-heavy     0.699   1.351   1.355   1.004   0.985      E     E
+ 1,000  balanced       1.505   1.913   1.785   1.387   1.512      E   H20
+ 1,000  write-heavy    1.982   2.143   2.184   1.877   2.068      E   H20
+10,000  read-heavy     0.876   1.522   1.218   1.062   1.122      E     E
+10,000  balanced       1.504   1.910   1.853   1.513   1.585   H100     E
+10,000  write-heavy    1.819   2.207   2.130   1.874   2.075   H100     E
+
+Selected read p95 / fresh H20 limit (ms)  |  median of five run p95s
+Orders  Mix          Full order       Latest ten      Limits
+ 1,000  read-heavy  0.749 / 1.413   1.160 / 4.225    met
+ 1,000  balanced    1.135 / 1.359   1.636 / 4.146    met
+ 1,000  write-heavy 0.911 / 1.517   1.665 / 4.956    met
+10,000  read-heavy  0.820 / 1.266   1.301 / 3.838    met
+10,000  balanced    1.219 / 1.304   3.807 / 3.955    met
+10,000  write-heavy 1.301 / 1.147   3.851 / 3.822    OVER
+PASS  30 means, six choices and 12 read p95 comparisons verified.

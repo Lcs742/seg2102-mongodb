@@ -1,0 +1,22 @@
++ date -u
+Thu Dec 10 15:54:58 UTC 2026
++ python linux/linux_lab.py study.py pilot --mixed
++ tee ../work/pilot-raw.txt
++ grep -E 'passed|run 2 . (embedded|referenced) '
+Correctness, integrity and permissions passed for 100 orders.
+100 orders | run 2 | referenced | get_order: mean 0.721 ms
+100 orders | run 2 | referenced | update_item: mean 1.791 ms
+100 orders | run 2 | referenced | history10: mean 1.334 ms
+100 orders | run 2 | referenced | balanced: mean 1.498 ms
+100 orders | run 2 | referenced | read_heavy: mean 1.142 ms
+100 orders | run 2 | referenced | create_order: mean 1.995 ms
+100 orders | run 2 | referenced | write_heavy: mean 1.776 ms
+100 orders | run 2 | embedded | get_order: mean 0.341 ms
+100 orders | run 2 | embedded | update_item: mean 1.916 ms
+100 orders | run 2 | embedded | history10: mean 0.499 ms
+100 orders | run 2 | embedded | balanced: mean 1.193 ms
+100 orders | run 2 | embedded | read_heavy: mean 0.539 ms
+100 orders | run 2 | embedded | create_order: mean 1.246 ms
+100 orders | run 2 | embedded | write_heavy: mean 1.616 ms
++ ls -d experiment/results/20261210T155459_056480Z_pilot
+experiment/results/20261210T155459_056480Z_pilot
