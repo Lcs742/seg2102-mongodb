@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><style>body{margin:54px;font:25px Segoe UI;color:#162c43}small{color:#346977}pre{background:#eef4f5;padding:22px;font:22px Consolas}#result{font:bold 32px Consolas;color:#124e52}</style><small>SEG2102 · Browser calculation on archived Linux data</small><h1>Open a full order</h1><p>10,000 evaluation orders · Five run means per layout</p><pre>for (const layout of [&#x27;embedded&#x27;,&#x27;referenced&#x27;]) {
+  const runs = rows.filter(row =&gt; row.layout === layout);
+  if (runs.length !== 5) throw Error(&#x27;Expected five runs&#x27;);
+  const mean = runs.reduce((sum, row) =&gt; sum + row.mean, 0) / runs.length;
+  result.textContent += layout.padEnd(13) + mean.toFixed(3) + &#x27; ms\n&#x27;;
+}</pre><pre id="result"></pre><p>Source: recorded_runs/20261204T155748_635956Z_evaluation/summary.csv</p><script>const rows=[{"layout": "embedded", "run": 1, "mean": 0.3133318055}, {"layout": "referenced", "run": 1, "mean": 0.6770091325}, {"layout": "embedded", "run": 2, "mean": 0.262830221}, {"layout": "referenced", "run": 2, "mean": 0.7513642095}, {"layout": "referenced", "run": 3, "mean": 0.808852089}, {"layout": "embedded", "run": 3, "mean": 0.2659492175}, {"layout": "referenced", "run": 4, "mean": 0.61851067}, {"layout": "embedded", "run": 4, "mean": 0.378105533}, {"layout": "embedded", "run": 5, "mean": 0.3644568665}, {"layout": "referenced", "run": 5, "mean": 0.734338652}]; const result=document.querySelector('#result'); for (const layout of ['embedded','referenced']) {
+  const runs = rows.filter(row => row.layout === layout);
+  if (runs.length !== 5) throw Error('Expected five runs');
+  const mean = runs.reduce((sum, row) => sum + row.mean, 0) / runs.length;
+  result.textContent += layout.padEnd(13) + mean.toFixed(3) + ' ms\n';
+}</script>
