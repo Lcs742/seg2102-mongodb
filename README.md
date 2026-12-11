@@ -121,3 +121,9 @@ The three inputs gave identical schema text within the captured run. The print o
 - [Benchmark source](experiment/) includes data generation, MongoDB setup, workload execution, selection, evaluation and unit tests. The unit tests use small controlled fixtures. Their values are excluded from the measured results.
 - [Analysis](analysis/) includes the chart programs, verification code, output CSVs and original figures. [Source register](source_register.csv) and [research notes](sources/) support the report.
 - [Publication record](recorded_runs/PROVENANCE.md) lists removed local identifiers. The [release checksums](CHECKSUMS.sha256) cover the distributed files except the checksum list itself. Run `sha256sum -c CHECKSUMS.sha256` from a clean Linux checkout before regenerating outputs.
+
+## Presentation and verification on Windows
+
+[Captioned walkthrough (MP4)](evidence/walkthrough/SEG2102-Walkthrough.mp4) · [Presenter notes](evidence/walkthrough/Presenter-notes.md) · [Windows unit tests](evidence/walkthrough/windows-unit-tests.png) · [Windows verification of the archived Linux pilot](evidence/walkthrough/windows-pilot-verification.png) · [Research paper DOI audit](sources/doi-audit.csv)
+
+The Windows images capture a local results viewer immediately after Python completed each command. The adjacent text files contain its output. The video is silent so a presenter can speak over it. All database timings shown come from the Linux runs.

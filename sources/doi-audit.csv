@@ -1,0 +1,21 @@
+Reference,DOI,Title returned by registry,Registered authors (family names),Title matches source register,Year in source register,Online or issued year in registry,DOI link
+2,10.1016/j.datak.2022.102089,A workload-driven method for designing aggregate-oriented NoSQL databases,"Chen, Davoudian, Liu",True,2022,2022,https://doi.org/10.1016/j.datak.2022.102089
+3,10.1007/s10115-023-01828-3,Automated database design for document stores with multicriteria optimization,"Hewasinghage, Nadal, Abelló, Zimányi",True,2023,2023,https://doi.org/10.1007/s10115-023-01828-3
+4,10.1016/j.datak.2024.102360,SRank: Guiding schema selection in NoSQL document stores,"Sachdeva, Bansal, Bansal",True,2024,2024,https://doi.org/10.1016/j.datak.2024.102360
+6,10.1007/s11227-023-05613-5,Schema generation for document stores using workload-driven approach,"Bansal, Sachdeva, Awasthi",True,2024,2023,https://doi.org/10.1007/s11227-023-05613-5
+7,10.1007/s10115-026-02759-5,A workload-driven and SLA-aware model for relational to document store schema transformation,"Soni, Sachdeva",True,2026,2026,https://doi.org/10.1007/s10115-026-02759-5
+8,10.1109/TENCON.2017.8228332,New cardinality notations and styles for modeling NoSQL document-store databases,"Imam, Basri, Ahmad, Aziz, Gonzalez-Aparicio",True,2017,2017,https://doi.org/10.1109/TENCON.2017.8228332
+9,10.1186/s40537-018-0156-1,Automatic schema suggestion model for NoSQL document-stores databases,"Imam, Basri, Ahmad, Watada, González-Aparicio",True,2018,2018,https://doi.org/10.1186/s40537-018-0156-1
+10,10.1016/j.is.2021.101941,Exploring data structure alternatives in the RDB to NoSQL document store conversion process,"Kuszera, Peres, Didonet Del Fabro",True,2022,2022,https://doi.org/10.1016/j.is.2021.101941
+11,10.1016/j.datak.2023.102149,Designing NoSQL databases based on multiple requirement views,"Roy-Hubara, Sturm, Shoval",True,2023,2023,https://doi.org/10.1016/j.datak.2023.102149
+12,10.1016/j.is.2023.102165,Enabling schema-independent data retrieval queries in MongoDB,"Cabral, Noguera, Ciferri, Lucrédio",True,2023,2023,https://doi.org/10.1016/j.is.2023.102165
+13,10.1109/TKDE.2024.3362273,A Generic Schema Evolution Approach for NoSQL and Relational Databases,"Chillón, Klettke, Ruiz, Molina",True,2024,2024,https://doi.org/10.1109/TKDE.2024.3362273
+14,10.1007/978-981-96-1242-0_8,First Past the Post: Evaluating Query Optimization in MongoDB,"Tao, Liu, Randeni Kadupitige, Cahill, Fekete, Röhm",True,2025,2024,https://doi.org/10.1007/978-981-96-1242-0_8
+15,10.1007/s00778-021-00660-x,A cost model for random access queries in document stores,"Hewasinghage, Abelló, Varga, Zimányi",True,2021,2021,https://doi.org/10.1007/s00778-021-00660-x
+16,10.3390/a16020078,"Performance Evaluation of NoSQL Document Databases: Couchbase, CouchDB, and MongoDB","Carvalho, Sá, Bernardino",True,2023,2023,https://doi.org/10.3390/a16020078
+17,10.3390/bdcc10020066,Comparative Read Performance Analysis of PostgreSQL and MongoDB in E-Commerce: An Empirical Study of Filtering and Analytical Queries,"Urnikienė, Steponavičienė, Atanasov",True,2026,2026,https://doi.org/10.3390/bdcc10020066
+18,10.14778/3352063.3352140,Adapting TPC-C benchmark to measure performance of multi-document transactions in MongoDB,Kamsky,True,2019,2019,https://doi.org/10.14778/3352063.3352140
+19,10.14778/3750601.3750626,Design and Modular Verification of Distributed Transactions in MongoDB,"Schultz, Demirbas",True,2025,2025,https://doi.org/10.14778/3750601.3750626
+20,10.1109/TETC.2022.3193577,Enabling Attribute-Based Access Control in NoSQL Databases,"Gupta, Sural, Vaidya, Atluri",True,2023,2023,https://doi.org/10.1109/TETC.2022.3193577
+21,10.1007/s10115-021-01589-x,Improving security in NoSQL document databases through model-driven modernization,"Maté, Peral, Trujillo, Blanco, García-Saiz, Fernández-Medina",True,2021,2021,https://doi.org/10.1007/s10115-021-01589-x
+22,10.1108/IJWIS-04-2023-0072,A systematic literature review of authorization and access control requirements and current state of the art for different database models,"Mohamed, Auer, Hofer, Küng",True,2024,2023,https://doi.org/10.1108/IJWIS-04-2023-0072
