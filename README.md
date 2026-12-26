@@ -124,6 +124,6 @@ The three inputs gave identical schema text within the captured run. The print o
 
 ## Presentation and verification on Windows
 
-[Captioned walkthrough (MP4)](evidence/walkthrough/SEG2102-Walkthrough.mp4) · [Presenter notes](evidence/walkthrough/Presenter-notes.md) · [Windows unit tests](evidence/walkthrough/windows-unit-tests.png) · [Windows verification of the archived Linux pilot](evidence/walkthrough/windows-pilot-verification.png) · [Research paper DOI audit](sources/doi-audit.csv)
+[Narrated PowerShell walkthrough (MP4)](evidence/walkthrough/SEG2102-Walkthrough.mp4) · [Presenter notes](evidence/walkthrough/Presenter-notes.md) · [Windows unit tests](evidence/walkthrough/windows-unit-tests.png) · [Windows verification of the archived Linux pilot](evidence/walkthrough/windows-pilot-verification.png) · [Research paper DOI audit](sources/doi-audit.csv)
 
-The Windows images capture a local results viewer immediately after Python completed each command. The adjacent text files contain its output. The video is silent so a presenter can speak over it. All database timings shown come from the Linux runs.
+The Windows images capture a local results viewer immediately after Python completed each command. The adjacent text files contain its output. Lee Chee Sean narrates the PowerShell verification of the archived 10 December pilot and shows the 16-client read-heavy result from Ching Kai Yuan's separate 20 December experiment.
