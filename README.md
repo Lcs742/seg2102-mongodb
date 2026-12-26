@@ -26,7 +26,7 @@ The choice made during calibration had the lowest measured mean in **two of six*
 
 **Report dataset, 4 December 2026 UTC.** The [recorded runs](recorded_runs/) contain the original 2,100 pilot requests, 700,000 calibration requests and 700,000 evaluation requests. The recorded checks passed 46, 92 and 92 times respectively. Calibration used seed 7101 and evaluation used seed 9203. The [saved choice](recorded_runs/frozen_selection.json) predates the evaluation.
 
-**Verification session, 10 December 2026 UTC.** The screenshots were taken in an AI-assisted Linux session. The benchmark ran again on a 100-order pilot, with its [own raw results](evidence/live-pilot/). The report figures below come from reprocessing the original measurements. The two full benchmark phases were recorded on 4 December. Their original terminal screens are unavailable.
+**Verification session, 10 December 2026 UTC.** The screenshots show the verification commands running in a managed Linux environment. The benchmark ran again on a 100-order pilot, with its [own raw results](evidence/live-pilot/). The report figures below come from reprocessing the original measurements. The two full benchmark phases were recorded on 4 December. Their original terminal screens are unavailable.
 
 ### MongoDB running the pilot
 

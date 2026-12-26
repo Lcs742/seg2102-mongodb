@@ -2,7 +2,7 @@
 
 [Back to the project](../README.md) · [Screenshots](screenshots/) · [Terminal logs](logs/) · [Report dataset](../recorded_runs/) · [New pilot](live-pilot/)
 
-These are direct captures of a Linux terminal and desktop on **10 December 2026 UTC**. The commands ran in a managed environment with AI assistance. Bash command tracing shows the commands with a plus sign. The text files beside each image contain the command output. The screenshots have no reconstructed result text.
+These are direct captures of a Linux terminal and desktop on **10 December 2026 UTC**. The commands ran in a managed Linux environment. Bash command tracing shows the commands with a plus sign. The text files beside each image contain the command output. The screenshots have no reconstructed result text.
 
 - **01–04** show unit tests, actual MongoDB 7.0.16 startup, a new pilot and the checks on that pilot. The captures are grouped by purpose. Each timestamp records when the command ran.
 - **05–09 and 11** show code executing on the original **4 December 2026 UTC** data. The original main phases were measured on that date. The December 10 verification reads those recordings and reproduces the report calculations. The new pilot contributes zero requests to those tables.
