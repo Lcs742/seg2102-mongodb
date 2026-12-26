@@ -1,0 +1,30 @@
+{
+  "orders": 10000,
+  "total_items": 169467,
+  "size_class_counts": {
+    "small": 9500,
+    "medium": 400,
+    "large": 100
+  },
+  "maximum_logical_order_bson_bytes": 120971,
+  "models": {
+    "embedded": {
+      "embedded": 10000
+    },
+    "referenced": {
+      "referenced": 10000
+    },
+    "hybrid_5": {
+      "referenced": 4118,
+      "embedded": 5882
+    },
+    "hybrid_20": {
+      "embedded": 9500,
+      "referenced": 500
+    },
+    "hybrid_100": {
+      "embedded": 9638,
+      "referenced": 362
+    }
+  }
+}

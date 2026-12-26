@@ -1,0 +1,7 @@
+Machine: Model name: AMD Ryzen 7 4800H with Radeon Graphics
+CPUs: 16
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       460Mi        10Gi       4.0Mi       332Mi        10Gi
+Linux laptop 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"

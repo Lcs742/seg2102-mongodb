@@ -1,0 +1,381 @@
+=== SEG2102 setup started 2026-12-19T19:52:19+08:00
+--- Installing Python 3.12 (asks for your Ubuntu password)
+Hit:1 http://archive.ubuntu.com/ubuntu jammy InRelease
+Hit:2 http://security.ubuntu.com/ubuntu jammy-security InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu jammy-backports InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+software-properties-common is already the newest version (0.99.22.9).
+software-properties-common set to manually installed.
+unzip is already the newest version (6.0-26ubuntu3.2).
+The following NEW packages will be installed:
+  zip
+0 upgraded, 1 newly installed, 0 to remove and 205 not upgraded.
+Need to get 177 kB of archives.
+After this operation, 544 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 zip amd64 3.0-12ubuntu0.1 [177 kB]
+Fetched 177 kB in 2s (105 kB/s)
+Selecting previously unselected package zip.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 42640 files and directories currently installed.)
+Preparing to unpack .../zip_3.0-12ubuntu0.1_amd64.deb ...
+Unpacking zip (3.0-12ubuntu0.1) ...
+Setting up zip (3.0-12ubuntu0.1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Hit:1 http://archive.ubuntu.com/ubuntu jammy InRelease
+Hit:2 http://security.ubuntu.com/ubuntu jammy-security InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu jammy-backports InRelease
+Get:5 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu jammy InRelease [18.1 kB]
+Get:6 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu jammy/main amd64 Packages [42.7 kB]
+Get:7 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu jammy/main Translation-en [5680 B]
+Fetched 66.5 kB in 2s (31.3 kB/s)
+Reading package lists...
+Repository: 'deb https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu/ jammy main'
+Description:
+This PPA contains more recent Python versions packaged for Ubuntu.
+
+Disclaimer: there's no guarantee of timely updates in case of security problems or other issues. If you want to use them in a security-or-otherwise-critical environment (say, on a production server), you do so at your own risk.
+
+Update Note
+===========
+Please use this repository instead of ppa:fkrull/deadsnakes.
+
+Reporting Issues
+================
+
+Issues can be reported in the master issue tracker at:
+https://github.com/deadsnakes/issues/issues
+
+Supported Ubuntu and Python Versions
+====================================
+
+- Ubuntu 22.04 (jammy) Python3.7+ (NOT Python3.10)
+- Ubuntu 24.04 (noble) Python3.7+ (NOT Python3.12)
+- Ubuntu 26.04 (resolute) Python3.7+ (NOT Python3.14)
+- Note: Python 3.10 (jammy), Python3.12 (noble), Python3.14 (resolute) are not provided by deadsnakes as upstream ubuntu provides those packages.
+
+Why some packages aren't built:
+- Note: for 22.04+, older python versions requre libssl<3 so they are not currently built
+- If you need these, reach out to asottile to set up a private ppa
+
+The packages may also work on other versions of Ubuntu or Debian, but that is not tested or supported.
+
+Packages
+========
+
+The packages provided here are loosely based on the debian upstream packages with some modifications to make them more usable as non-default pythons and on ubuntu.  As such, the packages follow debian's patterns and often do not include a full python distribution with just `apt install python#.#`.  Here is a list of packages that may be useful along with the default install:
+
+- `python#.#-dev`: includes development headers for building C extensions
+- `python#.#-venv`: provides the standard library `venv` module
+- `python#.#-distutils`: provides the standard library `distutils` module
+- `python#.#-lib2to3`: provides the `2to3-#.#` utility as well as the standard library `lib2to3` module
+- `python#.#-gdbm`: provides the standard library `dbm.gnu` module
+- `python#.#-tk`: provides the standard library `tkinter` module
+
+Third-Party Python Modules
+==========================
+
+Python modules in the official Ubuntu repositories are packaged to work with the Python interpreters from the official repositories. Accordingly, they generally won't work with the Python interpreters from this PPA. As an exception, pure-Python modules for Python 3 will work, but any compiled extension modules won't.
+
+To install 3rd-party Python modules, you should use the common Python packaging tools.  For an introduction into the Python packaging ecosystem and its tools, refer to the Python Packaging User Guide:
+https://packaging.python.org/installing/
+
+Sources
+=======
+The package sources are available at:
+https://github.com/deadsnakes/
+
+Nightly Builds
+==============
+
+For nightly builds, see ppa:deadsnakes/nightly https://launchpad.net/~deadsnakes/+archive/ubuntu/nightly
+More info: https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa
+Adding repository.
+Adding deb entry to /etc/apt/sources.list.d/deadsnakes-ubuntu-ppa-jammy.list
+Adding disabled deb-src entry to /etc/apt/sources.list.d/deadsnakes-ubuntu-ppa-jammy.list
+Adding key to /etc/apt/trusted.gpg.d/deadsnakes-ubuntu-ppa.gpg with fingerprint F23C5A6CF475977595C89F51BA6932366A755776
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  bzip2 libbz2-1.0 libpython3.12-stdlib mailcap mime-support
+Suggested packages:
+  bzip2-doc
+The following NEW packages will be installed:
+  bzip2 libpython3.12-stdlib mailcap mime-support python3.12 python3.12-venv
+The following packages will be upgraded:
+  libbz2-1.0
+1 upgraded, 6 newly installed, 0 to remove and 204 not upgraded.
+Need to get 7285 kB of archives.
+After this operation, 24.4 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libbz2-1.0 amd64 1.0.8-5ubuntu0.1 [34.5 kB]
+Get:2 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 bzip2 amd64 1.0.8-5ubuntu0.1 [34.8 kB]
+Get:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 mailcap all 3.70+nmu1ubuntu1.22.04.1 [23.9 kB]
+Get:4 http://archive.ubuntu.com/ubuntu jammy/main amd64 mime-support all 3.66 [3696 B]
+Get:5 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu jammy/main amd64 libpython3.12-stdlib amd64 3.12.16-1+jammy1 [2873 kB]
+Get:6 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu jammy/main amd64 python3.12 amd64 3.12.16-1+jammy1 [2519 kB]
+Get:7 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu jammy/main amd64 python3.12-venv amd64 3.12.16-1+jammy1 [1796 kB]
+Fetched 7285 kB in 4s (1953 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 42654 files and directories currently installed.)
+Preparing to unpack .../libbz2-1.0_1.0.8-5ubuntu0.1_amd64.deb ...
+Unpacking libbz2-1.0:amd64 (1.0.8-5ubuntu0.1) over (1.0.8-5build1) ...
+Setting up libbz2-1.0:amd64 (1.0.8-5ubuntu0.1) ...
+Selecting previously unselected package bzip2.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 42654 files and directories currently installed.)
+Preparing to unpack .../0-bzip2_1.0.8-5ubuntu0.1_amd64.deb ...
+Unpacking bzip2 (1.0.8-5ubuntu0.1) ...
+Selecting previously unselected package mailcap.
+Preparing to unpack .../1-mailcap_3.70+nmu1ubuntu1.22.04.1_all.deb ...
+Unpacking mailcap (3.70+nmu1ubuntu1.22.04.1) ...
+Selecting previously unselected package mime-support.
+Preparing to unpack .../2-mime-support_3.66_all.deb ...
+Unpacking mime-support (3.66) ...
+Selecting previously unselected package libpython3.12-stdlib:amd64.
+Preparing to unpack .../3-libpython3.12-stdlib_3.12.16-1+jammy1_amd64.deb ...
+Unpacking libpython3.12-stdlib:amd64 (3.12.16-1+jammy1) ...
+Selecting previously unselected package python3.12.
+Preparing to unpack .../4-python3.12_3.12.16-1+jammy1_amd64.deb ...
+Unpacking python3.12 (3.12.16-1+jammy1) ...
+Selecting previously unselected package python3.12-venv.
+Preparing to unpack .../5-python3.12-venv_3.12.16-1+jammy1_amd64.deb ...
+Unpacking python3.12-venv (3.12.16-1+jammy1) ...
+Setting up bzip2 (1.0.8-5ubuntu0.1) ...
+Setting up mailcap (3.70+nmu1ubuntu1.22.04.1) ...
+Setting up mime-support (3.66) ...
+Setting up libpython3.12-stdlib:amd64 (3.12.16-1+jammy1) ...
+Setting up python3.12 (3.12.16-1+jammy1) ...
+Setting up python3.12-venv (3.12.16-1+jammy1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.13) ...
+Python 3.12.16
+Collecting pymongo==4.10.1 (from -r linux/linux-requirements.txt (line 2))
+  Downloading pymongo-4.10.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 9.4 MB/s eta 0:00:00
+Collecting dnspython==2.9.2 (from -r linux/linux-requirements.txt (line 3))
+  Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+Installing collected packages: dnspython, pymongo
+Successfully installed dnspython-2.9.2 pymongo-4.10.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+--- Unit tests (expect: Ran 8 tests ... OK)
+test_actual_profile_schedule_is_reproducible (test_model.ModelTests.test_actual_profile_schedule_is_reproducible) ... ok
+test_generator_reproducible_and_two_layouts_lossless (test_model.ModelTests.test_generator_reproducible_and_two_layouts_lossless) ... ok
+test_percentile_uses_defined_interpolation (test_model.ModelTests.test_percentile_uses_defined_interpolation) ... ok
+test_standard_and_drift_strata_have_declared_counts (test_model.ModelTests.test_standard_and_drift_strata_have_declared_counts) ... ok
+test_tail_guard_can_change_choice (test_model.ModelTests.test_tail_guard_can_change_choice) ... ok
+test_threshold_boundary_whole_order_routing_is_lossless (test_model.ModelTests.test_threshold_boundary_whole_order_routing_is_lossless) ... ok
+test_freeze_then_evaluate_and_reject_sparse_holdout (test_selection_pipeline.SelectionPipelineTests.test_freeze_then_evaluate_and_reject_sparse_holdout) ... ok
+test_reject_short_calibration_and_reused_seed (test_selection_pipeline.SelectionPipelineTests.test_reject_short_calibration_and_reused_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.228s
+
+OK
+--- Download and check MongoDB 7.0.16
+Verified and installed MongoDB Community 7.0.16. SHA-256 376c258ae9b104b88814214bc3214a2e0d1300d8192d24d8c46259f364866422
+--- Create the private local database and accounts
+Replica set initialized.
+Authenticated lab ready. Credentials stay in ignored .local/credentials.json.
+Next: python study.py pilot
+--- Pilot check (expect 46 database checks to pass)
+Correctness, integrity and permissions passed for 100 orders.
+100 orders | run 1 | referenced | read_heavy: mean 1.272 ms
+100 orders | run 1 | referenced | get_order: mean 0.926 ms
+100 orders | run 1 | referenced | balanced: mean 2.357 ms
+100 orders | run 1 | referenced | write_heavy: mean 3.067 ms
+100 orders | run 1 | referenced | create_order: mean 3.359 ms
+100 orders | run 1 | referenced | update_item: mean 2.518 ms
+100 orders | run 1 | referenced | history10: mean 1.940 ms
+100 orders | run 1 | embedded | read_heavy: mean 0.723 ms
+100 orders | run 1 | embedded | get_order: mean 0.485 ms
+100 orders | run 1 | embedded | balanced: mean 2.048 ms
+100 orders | run 1 | embedded | write_heavy: mean 2.370 ms
+100 orders | run 1 | embedded | create_order: mean 2.642 ms
+100 orders | run 1 | embedded | update_item: mean 3.569 ms
+100 orders | run 1 | embedded | history10: mean 0.674 ms
+100 orders | run 1 | hybrid_5 | read_heavy: mean 1.422 ms
+100 orders | run 1 | hybrid_5 | get_order: mean 0.684 ms
+100 orders | run 1 | hybrid_5 | balanced: mean 2.346 ms
+100 orders | run 1 | hybrid_5 | write_heavy: mean 3.188 ms
+100 orders | run 1 | hybrid_5 | create_order: mean 3.564 ms
+100 orders | run 1 | hybrid_5 | update_item: mean 3.423 ms
+100 orders | run 1 | hybrid_5 | history10: mean 1.296 ms
+100 orders | run 1 | hybrid_20 | read_heavy: mean 1.016 ms
+100 orders | run 1 | hybrid_20 | get_order: mean 0.794 ms
+100 orders | run 1 | hybrid_20 | balanced: mean 1.986 ms
+100 orders | run 1 | hybrid_20 | write_heavy: mean 2.729 ms
+100 orders | run 1 | hybrid_20 | create_order: mean 2.834 ms
+100 orders | run 1 | hybrid_20 | update_item: mean 4.234 ms
+100 orders | run 1 | hybrid_20 | history10: mean 1.626 ms
+100 orders | run 1 | hybrid_100 | read_heavy: mean 1.155 ms
+100 orders | run 1 | hybrid_100 | get_order: mean 0.789 ms
+100 orders | run 1 | hybrid_100 | balanced: mean 2.348 ms
+100 orders | run 1 | hybrid_100 | write_heavy: mean 2.729 ms
+100 orders | run 1 | hybrid_100 | create_order: mean 2.215 ms
+100 orders | run 1 | hybrid_100 | update_item: mean 2.987 ms
+100 orders | run 1 | hybrid_100 | history10: mean 1.032 ms
+100 orders | run 2 | hybrid_100 | get_order: mean 0.536 ms
+100 orders | run 2 | hybrid_100 | update_item: mean 6.386 ms
+100 orders | run 2 | hybrid_100 | history10: mean 1.297 ms
+100 orders | run 2 | hybrid_100 | balanced: mean 3.056 ms
+100 orders | run 2 | hybrid_100 | read_heavy: mean 2.298 ms
+100 orders | run 2 | hybrid_100 | create_order: mean 4.228 ms
+100 orders | run 2 | hybrid_100 | write_heavy: mean 3.744 ms
+100 orders | run 2 | referenced | get_order: mean 1.052 ms
+100 orders | run 2 | referenced | update_item: mean 3.000 ms
+100 orders | run 2 | referenced | history10: mean 1.547 ms
+100 orders | run 2 | referenced | balanced: mean 2.819 ms
+100 orders | run 2 | referenced | read_heavy: mean 1.928 ms
+100 orders | run 2 | referenced | create_order: mean 4.426 ms
+100 orders | run 2 | referenced | write_heavy: mean 2.970 ms
+100 orders | run 2 | embedded | get_order: mean 0.373 ms
+100 orders | run 2 | embedded | update_item: mean 3.524 ms
+100 orders | run 2 | embedded | history10: mean 0.569 ms
+100 orders | run 2 | embedded | balanced: mean 1.844 ms
+100 orders | run 2 | embedded | read_heavy: mean 0.696 ms
+100 orders | run 2 | embedded | create_order: mean 2.884 ms
+100 orders | run 2 | embedded | write_heavy: mean 2.540 ms
+100 orders | run 2 | hybrid_5 | get_order: mean 0.589 ms
+100 orders | run 2 | hybrid_5 | update_item: mean 3.218 ms
+100 orders | run 2 | hybrid_5 | history10: mean 1.380 ms
+100 orders | run 2 | hybrid_5 | balanced: mean 2.543 ms
+100 orders | run 2 | hybrid_5 | read_heavy: mean 1.345 ms
+100 orders | run 2 | hybrid_5 | create_order: mean 3.396 ms
+100 orders | run 2 | hybrid_5 | write_heavy: mean 2.891 ms
+100 orders | run 2 | hybrid_20 | get_order: mean 0.570 ms
+100 orders | run 2 | hybrid_20 | update_item: mean 3.363 ms
+100 orders | run 2 | hybrid_20 | history10: mean 1.083 ms
+100 orders | run 2 | hybrid_20 | balanced: mean 2.194 ms
+100 orders | run 2 | hybrid_20 | read_heavy: mean 1.618 ms
+100 orders | run 2 | hybrid_20 | create_order: mean 2.612 ms
+100 orders | run 2 | hybrid_20 | write_heavy: mean 2.521 ms
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261219T115259_354673Z_pilot
+--- Test of the new concurrency code (tiny; NOT a result)
+run 1 | referenced | balanced | 2 clients: mean 2.381 ms, p95 4.948 ms, 817 ops/s
+run 1 | referenced | balanced | 1 clients: mean 2.327 ms, p95 3.802 ms, 429 ops/s
+run 1 | hybrid_20 | balanced | 2 clients: mean 1.919 ms, p95 3.763 ms, 1016 ops/s
+run 1 | hybrid_20 | balanced | 1 clients: mean 2.104 ms, p95 3.893 ms, 475 ops/s
+run 1 | embedded | balanced | 1 clients: mean 1.947 ms, p95 4.043 ms, 513 ops/s
+run 1 | embedded | balanced | 2 clients: mean 2.001 ms, p95 4.246 ms, 985 ops/s
+run 1 | hybrid_5 | balanced | 1 clients: mean 2.680 ms, p95 5.015 ms, 373 ops/s
+run 1 | hybrid_5 | balanced | 2 clients: mean 2.287 ms, p95 4.276 ms, 821 ops/s
+run 1 | hybrid_100 | balanced | 2 clients: mean 1.849 ms, p95 3.886 ms, 1002 ops/s
+run 1 | hybrid_100 | balanced | 1 clients: mean 2.146 ms, p95 4.171 ms, 465 ops/s
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261219T115317_716276Z_concurrency
+=== SETUP FINISHED OK 2026-12-19T19:53:20+08:00. Next: bash run_all.sh
+=== SEG2102 setup started 2026-12-20T15:00:35+08:00
+Python 3.12.16
+Requirement already satisfied: pymongo==4.10.1 in ./experiment/.venv/lib/python3.12/site-packages (from -r linux/linux-requirements.txt (line 2)) (4.10.1)
+Requirement already satisfied: dnspython==2.9.2 in ./experiment/.venv/lib/python3.12/site-packages (from -r linux/linux-requirements.txt (line 3)) (2.9.2)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+--- Unit tests (expect: Ran 8 tests ... OK)
+test_actual_profile_schedule_is_reproducible (test_model.ModelTests.test_actual_profile_schedule_is_reproducible) ... ok
+test_generator_reproducible_and_two_layouts_lossless (test_model.ModelTests.test_generator_reproducible_and_two_layouts_lossless) ... ok
+test_percentile_uses_defined_interpolation (test_model.ModelTests.test_percentile_uses_defined_interpolation) ... ok
+test_standard_and_drift_strata_have_declared_counts (test_model.ModelTests.test_standard_and_drift_strata_have_declared_counts) ... ok
+test_tail_guard_can_change_choice (test_model.ModelTests.test_tail_guard_can_change_choice) ... ok
+test_threshold_boundary_whole_order_routing_is_lossless (test_model.ModelTests.test_threshold_boundary_whole_order_routing_is_lossless) ... ok
+test_freeze_then_evaluate_and_reject_sparse_holdout (test_selection_pipeline.SelectionPipelineTests.test_freeze_then_evaluate_and_reject_sparse_holdout) ... ok
+test_reject_short_calibration_and_reused_seed (test_selection_pipeline.SelectionPipelineTests.test_reject_short_calibration_and_reused_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.255s
+
+OK
+--- Download and check MongoDB 7.0.16
+Verified and installed MongoDB Community 7.0.16. SHA-256 376c258ae9b104b88814214bc3214a2e0d1300d8192d24d8c46259f364866422
+--- Create the private local database and accounts
+Credentials already exist. Checking the existing lab; no users changed.
+Lab is reachable. Next: python study.py pilot
+--- Pilot check (expect 46 database checks to pass)
+Correctness, integrity and permissions passed for 100 orders.
+100 orders | run 1 | referenced | read_heavy: mean 1.897 ms
+100 orders | run 1 | referenced | get_order: mean 1.644 ms
+100 orders | run 1 | referenced | balanced: mean 2.896 ms
+100 orders | run 1 | referenced | write_heavy: mean 3.259 ms
+100 orders | run 1 | referenced | create_order: mean 3.626 ms
+100 orders | run 1 | referenced | update_item: mean 2.949 ms
+100 orders | run 1 | referenced | history10: mean 1.679 ms
+100 orders | run 1 | embedded | read_heavy: mean 0.711 ms
+100 orders | run 1 | embedded | get_order: mean 0.733 ms
+100 orders | run 1 | embedded | balanced: mean 1.974 ms
+100 orders | run 1 | embedded | write_heavy: mean 2.776 ms
+100 orders | run 1 | embedded | create_order: mean 2.584 ms
+100 orders | run 1 | embedded | update_item: mean 4.245 ms
+100 orders | run 1 | embedded | history10: mean 0.973 ms
+100 orders | run 1 | hybrid_5 | read_heavy: mean 1.600 ms
+100 orders | run 1 | hybrid_5 | get_order: mean 1.271 ms
+100 orders | run 1 | hybrid_5 | balanced: mean 2.662 ms
+100 orders | run 1 | hybrid_5 | write_heavy: mean 3.344 ms
+100 orders | run 1 | hybrid_5 | create_order: mean 3.647 ms
+100 orders | run 1 | hybrid_5 | update_item: mean 4.183 ms
+100 orders | run 1 | hybrid_5 | history10: mean 1.968 ms
+100 orders | run 1 | hybrid_20 | read_heavy: mean 1.120 ms
+100 orders | run 1 | hybrid_20 | get_order: mean 0.620 ms
+100 orders | run 1 | hybrid_20 | balanced: mean 2.653 ms
+100 orders | run 1 | hybrid_20 | write_heavy: mean 2.786 ms
+100 orders | run 1 | hybrid_20 | create_order: mean 2.696 ms
+100 orders | run 1 | hybrid_20 | update_item: mean 4.245 ms
+100 orders | run 1 | hybrid_20 | history10: mean 1.264 ms
+100 orders | run 1 | hybrid_100 | read_heavy: mean 1.468 ms
+100 orders | run 1 | hybrid_100 | get_order: mean 0.696 ms
+100 orders | run 1 | hybrid_100 | balanced: mean 2.326 ms
+100 orders | run 1 | hybrid_100 | write_heavy: mean 3.067 ms
+100 orders | run 1 | hybrid_100 | create_order: mean 2.895 ms
+100 orders | run 1 | hybrid_100 | update_item: mean 4.010 ms
+100 orders | run 1 | hybrid_100 | history10: mean 1.089 ms
+100 orders | run 2 | hybrid_100 | get_order: mean 0.719 ms
+100 orders | run 2 | hybrid_100 | update_item: mean 3.981 ms
+100 orders | run 2 | hybrid_100 | history10: mean 1.287 ms
+100 orders | run 2 | hybrid_100 | balanced: mean 2.193 ms
+100 orders | run 2 | hybrid_100 | read_heavy: mean 1.463 ms
+100 orders | run 2 | hybrid_100 | create_order: mean 2.648 ms
+100 orders | run 2 | hybrid_100 | write_heavy: mean 2.868 ms
+100 orders | run 2 | referenced | get_order: mean 1.478 ms
+100 orders | run 2 | referenced | update_item: mean 3.160 ms
+100 orders | run 2 | referenced | history10: mean 2.166 ms
+100 orders | run 2 | referenced | balanced: mean 2.808 ms
+100 orders | run 2 | referenced | read_heavy: mean 2.159 ms
+100 orders | run 2 | referenced | create_order: mean 4.561 ms
+100 orders | run 2 | referenced | write_heavy: mean 3.391 ms
+100 orders | run 2 | embedded | get_order: mean 0.724 ms
+100 orders | run 2 | embedded | update_item: mean 3.928 ms
+100 orders | run 2 | embedded | history10: mean 0.990 ms
+100 orders | run 2 | embedded | balanced: mean 1.910 ms
+100 orders | run 2 | embedded | read_heavy: mean 0.960 ms
+100 orders | run 2 | embedded | create_order: mean 2.735 ms
+100 orders | run 2 | embedded | write_heavy: mean 2.834 ms
+100 orders | run 2 | hybrid_5 | get_order: mean 1.125 ms
+100 orders | run 2 | hybrid_5 | update_item: mean 4.071 ms
+100 orders | run 2 | hybrid_5 | history10: mean 2.331 ms
+100 orders | run 2 | hybrid_5 | balanced: mean 2.121 ms
+100 orders | run 2 | hybrid_5 | read_heavy: mean 1.442 ms
+100 orders | run 2 | hybrid_5 | create_order: mean 3.271 ms
+100 orders | run 2 | hybrid_5 | write_heavy: mean 2.991 ms
+100 orders | run 2 | hybrid_20 | get_order: mean 0.554 ms
+100 orders | run 2 | hybrid_20 | update_item: mean 3.724 ms
+100 orders | run 2 | hybrid_20 | history10: mean 1.246 ms
+100 orders | run 2 | hybrid_20 | balanced: mean 1.976 ms
+100 orders | run 2 | hybrid_20 | read_heavy: mean 1.427 ms
+100 orders | run 2 | hybrid_20 | create_order: mean 2.596 ms
+100 orders | run 2 | hybrid_20 | write_heavy: mean 2.573 ms
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261220T070043_272024Z_pilot
+--- Test of the new concurrency code (tiny; NOT a result)
+run 1 | referenced | balanced | 2 clients: mean 2.807 ms, p95 5.503 ms, 686 ops/s
+run 1 | referenced | balanced | 1 clients: mean 2.923 ms, p95 5.266 ms, 342 ops/s
+run 1 | hybrid_20 | balanced | 2 clients: mean 2.655 ms, p95 5.734 ms, 699 ops/s
+run 1 | hybrid_20 | balanced | 1 clients: mean 2.483 ms, p95 4.971 ms, 402 ops/s
+run 1 | embedded | balanced | 1 clients: mean 2.517 ms, p95 5.557 ms, 397 ops/s
+run 1 | embedded | balanced | 2 clients: mean 2.370 ms, p95 4.966 ms, 815 ops/s
+run 1 | hybrid_5 | balanced | 1 clients: mean 2.661 ms, p95 5.704 ms, 375 ops/s
+run 1 | hybrid_5 | balanced | 2 clients: mean 2.948 ms, p95 5.432 ms, 643 ops/s
+run 1 | hybrid_100 | balanced | 2 clients: mean 2.297 ms, p95 4.079 ms, 819 ops/s
+run 1 | hybrid_100 | balanced | 1 clients: mean 2.320 ms, p95 5.507 ms, 431 ops/s
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261220T070101_206683Z_concurrency
+=== SETUP FINISHED OK 2026-12-20T15:01:05+08:00. Next: bash run_all.sh

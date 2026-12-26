@@ -1,0 +1,379 @@
+{
+  "status": "frozen_before_holdout",
+  "frozen_utc": "2026-12-20T07:44:29.795604+00:00",
+  "calibration_seed": 7301,
+  "calibration_metadata": {
+    "status": "complete",
+    "created_utc": "2026-12-20T07:01:39.312720+00:00",
+    "phase": "calibration",
+    "seed": 7301,
+    "dataset_sizes": [
+      1000,
+      10000
+    ],
+    "runs": 5,
+    "samples_per_case": 2000,
+    "warmup_operations": 100,
+    "item_distribution": "standard",
+    "distribution_construction": "exact stratified counts with deterministic largest-remainder rounding, shuffled order; within-class uniform lengths",
+    "distribution_spec": {
+      "small": {
+        "range": [
+          1,
+          8
+        ],
+        "share": 0.95
+      },
+      "medium": {
+        "range": [
+          50,
+          200
+        ],
+        "share": 0.04
+      },
+      "large": {
+        "range": [
+          500,
+          1000
+        ],
+        "share": 0.01
+      }
+    },
+    "sampling": {
+      "get_order": "uniform original orders",
+      "history10": "uniform observed customers",
+      "update_item": "uniform original line items"
+    },
+    "update_sampling": "items",
+    "profiles": {
+      "read_heavy": {
+        "get_order": 0.45,
+        "history10": 0.45,
+        "create_order": 0.05,
+        "update_item": 0.05
+      },
+      "balanced": {
+        "get_order": 0.3,
+        "history10": 0.2,
+        "create_order": 0.25,
+        "update_item": 0.25
+      },
+      "write_heavy": {
+        "get_order": 0.1,
+        "history10": 0.1,
+        "create_order": 0.4,
+        "update_item": 0.4
+      }
+    },
+    "client_concurrency": 1,
+    "python": "3.12.16 (main, Oct 26 2026, 15:28:01) [GCC 11.4.0]",
+    "pymongo": "4.10.1",
+    "client_os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "client_cpu_reported": "x86_64",
+    "ram_gb": "record manually",
+    "storage_model": "record manually",
+    "database_host": "localhost:27018",
+    "hardware_relation": "client and database on same local PC",
+    "write_concern": {
+      "w": "majority",
+      "j": true,
+      "wtimeout_ms": 10000
+    },
+    "reference_create": "transaction with snapshot read concern, majority journaled commit",
+    "read_operations": "primary; fully materialized; no concurrent writers",
+    "cache": "warm-up only; no forced cold-cache or OS cache eviction",
+    "dataset_growth": "warmup and timed creates grow the case; each case starts from a rebuilt dataset",
+    "source_sha256": {
+      "model.py": "536776eeb539a07b55b9ca125fb285634ae4df21f904c8fcaa63fa05efc8f4aa",
+      "study.py": "97e21524e131b8054a59d564755506e574c9dc392f283ea487951ccc192c3bed",
+      "freeze_selection.py": "80824192ca25af9c78d4cbe59b315f7e44534b282d813c4fa50f314eabed3f4d",
+      "evaluate_selection.py": "a311d4f444ff4d35b22cf6760d428ba8a0462a72888e980834fefeda667d18c8",
+      "bootstrap.py": "6a853b4a542e99b92293a305350aa42ed649c7ba4a45f538424990ed29ff96a1",
+      "concurrency.py": "31671b922904aaef96fc88f78e407b2ddd47f9381c4ff25aadf31190925bb989"
+    },
+    "mongodb": "7.0.16",
+    "replica_set": "seg2102",
+    "topology": {
+      "members": [
+        "localhost:27018"
+      ],
+      "single_node_lab": true
+    },
+    "completed_utc": "2026-12-20T07:44:27.892690+00:00"
+  },
+  "calibration_summary_sha256": "2d07322edb0c3e8f553b8629c1148875c8c12cdd99e68bf8e43943c3459db0ce",
+  "method": "Minimize mean of measured mixed-run means; guarded choice constrains each read operation's median-of-run-p95 to <=110% of fixed H20 calibration value.",
+  "guard_is": "predeclared experimental tolerance, not a service-level agreement",
+  "minimum_read_samples_per_operation_per_run": 200,
+  "choices": [
+    {
+      "dataset_orders": 1000,
+      "profile": "read_heavy",
+      "tail_guarded_choice": "embedded",
+      "mean_only_choice": "embedded",
+      "eligible_candidates": [
+        "embedded",
+        "hybrid_20",
+        "hybrid_100"
+      ],
+      "tail_guard_feasible": true,
+      "fixed_H20_baseline_feasible": true,
+      "fallback_used": false,
+      "read_p95_limits_ms": {
+        "get_order_p95_ms": 1.312125649999998,
+        "history10_p95_ms": 5.041259245
+      },
+      "calibration_estimates": {
+        "embedded": {
+          "mean_ms": 1.1095918971,
+          "get_order_p95_ms": 0.9367634499999999,
+          "history10_p95_ms": 1.4626452499999998
+        },
+        "referenced": {
+          "mean_ms": 4.9610721802,
+          "get_order_p95_ms": 1.91174815,
+          "history10_p95_ms": 4.6865561499999995
+        },
+        "hybrid_5": {
+          "mean_ms": 1.7891996218,
+          "get_order_p95_ms": 1.6380364999999992,
+          "history10_p95_ms": 4.371703650000001
+        },
+        "hybrid_20": {
+          "mean_ms": 1.5055606546,
+          "get_order_p95_ms": 1.1928414999999981,
+          "history10_p95_ms": 4.58296295
+        },
+        "hybrid_100": {
+          "mean_ms": 1.4382980054,
+          "get_order_p95_ms": 1.0398655499999998,
+          "history10_p95_ms": 4.680380899999999
+        }
+      }
+    },
+    {
+      "dataset_orders": 1000,
+      "profile": "balanced",
+      "tail_guarded_choice": "embedded",
+      "mean_only_choice": "embedded",
+      "eligible_candidates": [
+        "embedded",
+        "hybrid_20",
+        "hybrid_100"
+      ],
+      "tail_guard_feasible": true,
+      "fixed_H20_baseline_feasible": true,
+      "fallback_used": false,
+      "read_p95_limits_ms": {
+        "get_order_p95_ms": 1.4082571799999997,
+        "history10_p95_ms": 4.9224970849999865
+      },
+      "calibration_estimates": {
+        "embedded": {
+          "mean_ms": 2.3419531633,
+          "get_order_p95_ms": 0.9422550999999998,
+          "history10_p95_ms": 1.5438634
+        },
+        "referenced": {
+          "mean_ms": 3.2363785645,
+          "get_order_p95_ms": 2.2847776499999988,
+          "history10_p95_ms": 4.8860332
+        },
+        "hybrid_5": {
+          "mean_ms": 3.1498086035,
+          "get_order_p95_ms": 1.8886206999999993,
+          "history10_p95_ms": 4.573288449999998
+        },
+        "hybrid_20": {
+          "mean_ms": 2.8523572909,
+          "get_order_p95_ms": 1.2802337999999995,
+          "history10_p95_ms": 4.474997349999987
+        },
+        "hybrid_100": {
+          "mean_ms": 2.923001742,
+          "get_order_p95_ms": 1.0408104999999999,
+          "history10_p95_ms": 4.584889049999999
+        }
+      }
+    },
+    {
+      "dataset_orders": 1000,
+      "profile": "write_heavy",
+      "tail_guarded_choice": "hybrid_20",
+      "mean_only_choice": "hybrid_20",
+      "eligible_candidates": [
+        "embedded",
+        "hybrid_20",
+        "hybrid_100"
+      ],
+      "tail_guard_feasible": true,
+      "fixed_H20_baseline_feasible": true,
+      "fallback_used": false,
+      "read_p95_limits_ms": {
+        "get_order_p95_ms": 1.146226454999998,
+        "history10_p95_ms": 5.0016972499999985
+      },
+      "calibration_estimates": {
+        "embedded": {
+          "mean_ms": 3.4816328100000002,
+          "get_order_p95_ms": 0.9892549999999999,
+          "history10_p95_ms": 1.6919310999999997
+        },
+        "referenced": {
+          "mean_ms": 4.680523066,
+          "get_order_p95_ms": 2.1870097,
+          "history10_p95_ms": 5.24577425
+        },
+        "hybrid_5": {
+          "mean_ms": 3.9309639187,
+          "get_order_p95_ms": 2.0574947999999984,
+          "history10_p95_ms": 5.190385049999999
+        },
+        "hybrid_20": {
+          "mean_ms": 3.2542736147999998,
+          "get_order_p95_ms": 1.0420240499999982,
+          "history10_p95_ms": 4.546997499999998
+        },
+        "hybrid_100": {
+          "mean_ms": 3.9289449687999998,
+          "get_order_p95_ms": 1.1445165,
+          "history10_p95_ms": 4.657023249999999
+        }
+      }
+    },
+    {
+      "dataset_orders": 10000,
+      "profile": "read_heavy",
+      "tail_guarded_choice": "embedded",
+      "mean_only_choice": "embedded",
+      "eligible_candidates": [
+        "embedded",
+        "hybrid_20"
+      ],
+      "tail_guard_feasible": true,
+      "fixed_H20_baseline_feasible": true,
+      "fallback_used": false,
+      "read_p95_limits_ms": {
+        "get_order_p95_ms": 1.236491135,
+        "history10_p95_ms": 4.648050055
+      },
+      "calibration_estimates": {
+        "embedded": {
+          "mean_ms": 0.9785781687,
+          "get_order_p95_ms": 0.8403803499999993,
+          "history10_p95_ms": 1.44405485
+        },
+        "referenced": {
+          "mean_ms": 1.9973321844,
+          "get_order_p95_ms": 1.89582895,
+          "history10_p95_ms": 4.871116899999999
+        },
+        "hybrid_5": {
+          "mean_ms": 1.6614198499,
+          "get_order_p95_ms": 1.6382400499999992,
+          "history10_p95_ms": 4.864221149999999
+        },
+        "hybrid_20": {
+          "mean_ms": 1.2762515312,
+          "get_order_p95_ms": 1.12408285,
+          "history10_p95_ms": 4.225500049999999
+        },
+        "hybrid_100": {
+          "mean_ms": 1.2944213135,
+          "get_order_p95_ms": 0.8965500499999999,
+          "history10_p95_ms": 4.6819432
+        }
+      }
+    },
+    {
+      "dataset_orders": 10000,
+      "profile": "balanced",
+      "tail_guarded_choice": "embedded",
+      "mean_only_choice": "embedded",
+      "eligible_candidates": [
+        "embedded",
+        "hybrid_20",
+        "hybrid_100"
+      ],
+      "tail_guard_feasible": true,
+      "fixed_H20_baseline_feasible": true,
+      "fallback_used": false,
+      "read_p95_limits_ms": {
+        "get_order_p95_ms": 1.3211746349999962,
+        "history10_p95_ms": 5.384860965
+      },
+      "calibration_estimates": {
+        "embedded": {
+          "mean_ms": 2.1414111888,
+          "get_order_p95_ms": 0.8460707,
+          "history10_p95_ms": 1.4936337
+        },
+        "referenced": {
+          "mean_ms": 3.2399800585,
+          "get_order_p95_ms": 1.9906380499999998,
+          "history10_p95_ms": 5.283847699999999
+        },
+        "hybrid_5": {
+          "mean_ms": 2.6002212436,
+          "get_order_p95_ms": 1.653685849999999,
+          "history10_p95_ms": 4.906487499999999
+        },
+        "hybrid_20": {
+          "mean_ms": 2.434983204,
+          "get_order_p95_ms": 1.2010678499999965,
+          "history10_p95_ms": 4.895328149999999
+        },
+        "hybrid_100": {
+          "mean_ms": 2.3624910129,
+          "get_order_p95_ms": 1.0226147999999997,
+          "history10_p95_ms": 5.014581349999994
+        }
+      }
+    },
+    {
+      "dataset_orders": 10000,
+      "profile": "write_heavy",
+      "tail_guarded_choice": "hybrid_100",
+      "mean_only_choice": "hybrid_100",
+      "eligible_candidates": [
+        "embedded",
+        "hybrid_20",
+        "hybrid_100"
+      ],
+      "tail_guard_feasible": true,
+      "fixed_H20_baseline_feasible": true,
+      "fallback_used": false,
+      "read_p95_limits_ms": {
+        "get_order_p95_ms": 1.3719991449999978,
+        "history10_p95_ms": 5.386419664999998
+      },
+      "calibration_estimates": {
+        "embedded": {
+          "mean_ms": 3.2217542397,
+          "get_order_p95_ms": 0.8833284999999997,
+          "history10_p95_ms": 1.6569406
+        },
+        "referenced": {
+          "mean_ms": 3.4952998211,
+          "get_order_p95_ms": 2.0214799999999995,
+          "history10_p95_ms": 5.267205399999995
+        },
+        "hybrid_5": {
+          "mean_ms": 3.5073368004,
+          "get_order_p95_ms": 1.9196593499999999,
+          "history10_p95_ms": 5.5844372999999985
+        },
+        "hybrid_20": {
+          "mean_ms": 3.4747668602,
+          "get_order_p95_ms": 1.2472719499999978,
+          "history10_p95_ms": 4.896745149999998
+        },
+        "hybrid_100": {
+          "mean_ms": 3.1797726263,
+          "get_order_p95_ms": 1.0123110499999997,
+          "history10_p95_ms": 5.028011149999998
+        }
+      }
+    }
+  ]
+}

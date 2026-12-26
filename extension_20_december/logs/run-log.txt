@@ -1,0 +1,1371 @@
+=== SEG2102 full run started 2026-12-20T15:01:38+08:00 on 16 CPUs, 11Gi RAM
+=== calibration started 2026-12-20T15:01:38+08:00
+Correctness, integrity and permissions passed for 1,000 orders.
+1,000 orders | run 1 | hybrid_5 | update_item: mean 5.106 ms
+1,000 orders | run 1 | hybrid_5 | history10: mean 2.083 ms
+1,000 orders | run 1 | hybrid_5 | create_order: mean 4.060 ms
+1,000 orders | run 1 | hybrid_5 | read_heavy: mean 2.279 ms
+1,000 orders | run 1 | hybrid_5 | get_order: mean 0.661 ms
+1,000 orders | run 1 | hybrid_5 | write_heavy: mean 3.284 ms
+1,000 orders | run 1 | hybrid_5 | balanced: mean 3.616 ms
+1,000 orders | run 1 | referenced | update_item: mean 3.678 ms
+1,000 orders | run 1 | referenced | history10: mean 2.669 ms
+1,000 orders | run 1 | referenced | create_order: mean 4.867 ms
+1,000 orders | run 1 | referenced | read_heavy: mean 1.976 ms
+1,000 orders | run 1 | referenced | get_order: mean 1.376 ms
+1,000 orders | run 1 | referenced | write_heavy: mean 4.019 ms
+1,000 orders | run 1 | referenced | balanced: mean 3.952 ms
+1,000 orders | run 1 | hybrid_20 | update_item: mean 5.097 ms
+1,000 orders | run 1 | hybrid_20 | history10: mean 1.593 ms
+1,000 orders | run 1 | hybrid_20 | create_order: mean 3.401 ms
+1,000 orders | run 1 | hybrid_20 | read_heavy: mean 1.505 ms
+1,000 orders | run 1 | hybrid_20 | get_order: mean 0.683 ms
+1,000 orders | run 1 | hybrid_20 | write_heavy: mean 3.248 ms
+1,000 orders | run 1 | hybrid_20 | balanced: mean 4.314 ms
+1,000 orders | run 1 | hybrid_100 | update_item: mean 4.472 ms
+1,000 orders | run 1 | hybrid_100 | history10: mean 1.486 ms
+1,000 orders | run 1 | hybrid_100 | create_order: mean 5.058 ms
+1,000 orders | run 1 | hybrid_100 | read_heavy: mean 1.241 ms
+1,000 orders | run 1 | hybrid_100 | get_order: mean 0.477 ms
+1,000 orders | run 1 | hybrid_100 | write_heavy: mean 3.404 ms
+1,000 orders | run 1 | hybrid_100 | balanced: mean 2.353 ms
+1,000 orders | run 1 | embedded | update_item: mean 4.431 ms
+1,000 orders | run 1 | embedded | history10: mean 0.956 ms
+1,000 orders | run 1 | embedded | create_order: mean 3.134 ms
+1,000 orders | run 1 | embedded | read_heavy: mean 1.249 ms
+1,000 orders | run 1 | embedded | get_order: mean 0.580 ms
+1,000 orders | run 1 | embedded | write_heavy: mean 3.107 ms
+1,000 orders | run 1 | embedded | balanced: mean 2.166 ms
+1,000 orders | run 2 | embedded | read_heavy: mean 1.020 ms
+1,000 orders | run 2 | embedded | balanced: mean 2.280 ms
+1,000 orders | run 2 | embedded | get_order: mean 0.459 ms
+1,000 orders | run 2 | embedded | write_heavy: mean 3.577 ms
+1,000 orders | run 2 | embedded | history10: mean 1.029 ms
+1,000 orders | run 2 | embedded | update_item: mean 4.510 ms
+1,000 orders | run 2 | embedded | create_order: mean 4.702 ms
+1,000 orders | run 2 | hybrid_5 | read_heavy: mean 1.689 ms
+1,000 orders | run 2 | hybrid_5 | balanced: mean 2.844 ms
+1,000 orders | run 2 | hybrid_5 | get_order: mean 0.812 ms
+1,000 orders | run 2 | hybrid_5 | write_heavy: mean 3.946 ms
+1,000 orders | run 2 | hybrid_5 | history10: mean 2.409 ms
+1,000 orders | run 2 | hybrid_5 | update_item: mean 4.427 ms
+1,000 orders | run 2 | hybrid_5 | create_order: mean 4.824 ms
+1,000 orders | run 2 | hybrid_20 | read_heavy: mean 1.565 ms
+1,000 orders | run 2 | hybrid_20 | balanced: mean 2.610 ms
+1,000 orders | run 2 | hybrid_20 | get_order: mean 0.633 ms
+1,000 orders | run 2 | hybrid_20 | write_heavy: mean 3.635 ms
+1,000 orders | run 2 | hybrid_20 | history10: mean 1.920 ms
+1,000 orders | run 2 | hybrid_20 | update_item: mean 6.490 ms
+1,000 orders | run 2 | hybrid_20 | create_order: mean 4.614 ms
+1,000 orders | run 2 | referenced | read_heavy: mean 16.628 ms
+1,000 orders | run 2 | referenced | balanced: mean 3.380 ms
+1,000 orders | run 2 | referenced | get_order: mean 1.718 ms
+1,000 orders | run 2 | referenced | write_heavy: mean 7.990 ms
+1,000 orders | run 2 | referenced | history10: mean 3.150 ms
+1,000 orders | run 2 | referenced | update_item: mean 5.055 ms
+1,000 orders | run 2 | referenced | create_order: mean 5.532 ms
+1,000 orders | run 2 | hybrid_100 | read_heavy: mean 1.678 ms
+1,000 orders | run 2 | hybrid_100 | balanced: mean 4.179 ms
+1,000 orders | run 2 | hybrid_100 | get_order: mean 0.809 ms
+1,000 orders | run 2 | hybrid_100 | write_heavy: mean 3.459 ms
+1,000 orders | run 2 | hybrid_100 | history10: mean 1.612 ms
+1,000 orders | run 2 | hybrid_100 | update_item: mean 5.492 ms
+1,000 orders | run 2 | hybrid_100 | create_order: mean 3.847 ms
+1,000 orders | run 3 | referenced | write_heavy: mean 4.036 ms
+1,000 orders | run 3 | referenced | get_order: mean 1.338 ms
+1,000 orders | run 3 | referenced | update_item: mean 3.480 ms
+1,000 orders | run 3 | referenced | history10: mean 2.039 ms
+1,000 orders | run 3 | referenced | read_heavy: mean 2.140 ms
+1,000 orders | run 3 | referenced | create_order: mean 5.178 ms
+1,000 orders | run 3 | referenced | balanced: mean 3.176 ms
+1,000 orders | run 3 | hybrid_20 | write_heavy: mean 3.304 ms
+1,000 orders | run 3 | hybrid_20 | get_order: mean 0.814 ms
+1,000 orders | run 3 | hybrid_20 | update_item: mean 4.587 ms
+1,000 orders | run 3 | hybrid_20 | history10: mean 2.042 ms
+1,000 orders | run 3 | hybrid_20 | read_heavy: mean 1.807 ms
+1,000 orders | run 3 | hybrid_20 | create_order: mean 3.719 ms
+1,000 orders | run 3 | hybrid_20 | balanced: mean 2.627 ms
+1,000 orders | run 3 | hybrid_5 | write_heavy: mean 5.335 ms
+1,000 orders | run 3 | hybrid_5 | get_order: mean 1.239 ms
+1,000 orders | run 3 | hybrid_5 | update_item: mean 4.754 ms
+1,000 orders | run 3 | hybrid_5 | history10: mean 2.390 ms
+1,000 orders | run 3 | hybrid_5 | read_heavy: mean 2.064 ms
+1,000 orders | run 3 | hybrid_5 | create_order: mean 4.395 ms
+1,000 orders | run 3 | hybrid_5 | balanced: mean 2.995 ms
+1,000 orders | run 3 | hybrid_100 | write_heavy: mean 3.427 ms
+1,000 orders | run 3 | hybrid_100 | get_order: mean 0.617 ms
+1,000 orders | run 3 | hybrid_100 | update_item: mean 4.323 ms
+1,000 orders | run 3 | hybrid_100 | history10: mean 1.544 ms
+1,000 orders | run 3 | hybrid_100 | read_heavy: mean 1.494 ms
+1,000 orders | run 3 | hybrid_100 | create_order: mean 3.222 ms
+1,000 orders | run 3 | hybrid_100 | balanced: mean 2.474 ms
+1,000 orders | run 3 | embedded | write_heavy: mean 3.276 ms
+1,000 orders | run 3 | embedded | get_order: mean 0.619 ms
+1,000 orders | run 3 | embedded | update_item: mean 4.878 ms
+1,000 orders | run 3 | embedded | history10: mean 1.049 ms
+1,000 orders | run 3 | embedded | read_heavy: mean 1.245 ms
+1,000 orders | run 3 | embedded | create_order: mean 3.265 ms
+1,000 orders | run 3 | embedded | balanced: mean 2.296 ms
+1,000 orders | run 4 | hybrid_100 | history10: mean 1.597 ms
+1,000 orders | run 4 | hybrid_100 | update_item: mean 4.279 ms
+1,000 orders | run 4 | hybrid_100 | create_order: mean 3.259 ms
+1,000 orders | run 4 | hybrid_100 | balanced: mean 2.483 ms
+1,000 orders | run 4 | hybrid_100 | read_heavy: mean 1.501 ms
+1,000 orders | run 4 | hybrid_100 | get_order: mean 0.736 ms
+1,000 orders | run 4 | hybrid_100 | write_heavy: mean 3.198 ms
+1,000 orders | run 4 | hybrid_5 | history10: mean 2.314 ms
+1,000 orders | run 4 | hybrid_5 | update_item: mean 4.096 ms
+1,000 orders | run 4 | hybrid_5 | create_order: mean 3.642 ms
+1,000 orders | run 4 | hybrid_5 | balanced: mean 3.595 ms
+1,000 orders | run 4 | hybrid_5 | read_heavy: mean 1.562 ms
+1,000 orders | run 4 | hybrid_5 | get_order: mean 1.023 ms
+1,000 orders | run 4 | hybrid_5 | write_heavy: mean 3.789 ms
+1,000 orders | run 4 | referenced | history10: mean 2.417 ms
+1,000 orders | run 4 | referenced | update_item: mean 3.312 ms
+1,000 orders | run 4 | referenced | create_order: mean 4.538 ms
+1,000 orders | run 4 | referenced | balanced: mean 2.914 ms
+1,000 orders | run 4 | referenced | read_heavy: mean 2.164 ms
+1,000 orders | run 4 | referenced | get_order: mean 1.504 ms
+1,000 orders | run 4 | referenced | write_heavy: mean 3.622 ms
+1,000 orders | run 4 | hybrid_20 | history10: mean 1.549 ms
+1,000 orders | run 4 | hybrid_20 | update_item: mean 3.947 ms
+1,000 orders | run 4 | hybrid_20 | create_order: mean 3.069 ms
+1,000 orders | run 4 | hybrid_20 | balanced: mean 2.442 ms
+1,000 orders | run 4 | hybrid_20 | read_heavy: mean 1.491 ms
+1,000 orders | run 4 | hybrid_20 | get_order: mean 0.790 ms
+1,000 orders | run 4 | hybrid_20 | write_heavy: mean 2.972 ms
+1,000 orders | run 4 | embedded | history10: mean 0.688 ms
+1,000 orders | run 4 | embedded | update_item: mean 4.141 ms
+1,000 orders | run 4 | embedded | create_order: mean 2.729 ms
+1,000 orders | run 4 | embedded | balanced: mean 2.186 ms
+1,000 orders | run 4 | embedded | read_heavy: mean 1.024 ms
+1,000 orders | run 4 | embedded | get_order: mean 0.362 ms
+1,000 orders | run 4 | embedded | write_heavy: mean 2.935 ms
+1,000 orders | run 5 | hybrid_5 | history10: mean 1.949 ms
+1,000 orders | run 5 | hybrid_5 | read_heavy: mean 1.352 ms
+1,000 orders | run 5 | hybrid_5 | write_heavy: mean 3.301 ms
+1,000 orders | run 5 | hybrid_5 | balanced: mean 2.699 ms
+1,000 orders | run 5 | hybrid_5 | update_item: mean 4.162 ms
+1,000 orders | run 5 | hybrid_5 | create_order: mean 3.744 ms
+1,000 orders | run 5 | hybrid_5 | get_order: mean 0.619 ms
+1,000 orders | run 5 | embedded | history10: mean 0.595 ms
+1,000 orders | run 5 | embedded | read_heavy: mean 1.009 ms
+1,000 orders | run 5 | embedded | write_heavy: mean 4.513 ms
+1,000 orders | run 5 | embedded | balanced: mean 2.783 ms
+1,000 orders | run 5 | embedded | update_item: mean 6.188 ms
+1,000 orders | run 5 | embedded | create_order: mean 6.355 ms
+1,000 orders | run 5 | embedded | get_order: mean 0.363 ms
+1,000 orders | run 5 | hybrid_100 | history10: mean 1.129 ms
+1,000 orders | run 5 | hybrid_100 | read_heavy: mean 1.278 ms
+1,000 orders | run 5 | hybrid_100 | write_heavy: mean 6.156 ms
+1,000 orders | run 5 | hybrid_100 | balanced: mean 3.126 ms
+1,000 orders | run 5 | hybrid_100 | update_item: mean 4.061 ms
+1,000 orders | run 5 | hybrid_100 | create_order: mean 2.929 ms
+1,000 orders | run 5 | hybrid_100 | get_order: mean 0.427 ms
+1,000 orders | run 5 | hybrid_20 | history10: mean 1.298 ms
+1,000 orders | run 5 | hybrid_20 | read_heavy: mean 1.160 ms
+1,000 orders | run 5 | hybrid_20 | write_heavy: mean 3.112 ms
+1,000 orders | run 5 | hybrid_20 | balanced: mean 2.269 ms
+1,000 orders | run 5 | hybrid_20 | update_item: mean 3.741 ms
+1,000 orders | run 5 | hybrid_20 | create_order: mean 3.135 ms
+1,000 orders | run 5 | hybrid_20 | get_order: mean 0.664 ms
+1,000 orders | run 5 | referenced | history10: mean 2.195 ms
+1,000 orders | run 5 | referenced | read_heavy: mean 1.899 ms
+1,000 orders | run 5 | referenced | write_heavy: mean 3.737 ms
+1,000 orders | run 5 | referenced | balanced: mean 2.760 ms
+1,000 orders | run 5 | referenced | update_item: mean 3.299 ms
+1,000 orders | run 5 | referenced | create_order: mean 4.447 ms
+1,000 orders | run 5 | referenced | get_order: mean 1.075 ms
+Correctness, integrity and permissions passed for 10,000 orders.
+10,000 orders | run 1 | hybrid_5 | update_item: mean 4.173 ms
+10,000 orders | run 1 | hybrid_5 | history10: mean 1.683 ms
+10,000 orders | run 1 | hybrid_5 | create_order: mean 3.758 ms
+10,000 orders | run 1 | hybrid_5 | read_heavy: mean 1.675 ms
+10,000 orders | run 1 | hybrid_5 | get_order: mean 0.699 ms
+10,000 orders | run 1 | hybrid_5 | write_heavy: mean 3.530 ms
+10,000 orders | run 1 | hybrid_5 | balanced: mean 2.627 ms
+10,000 orders | run 1 | referenced | update_item: mean 4.109 ms
+10,000 orders | run 1 | referenced | history10: mean 2.589 ms
+10,000 orders | run 1 | referenced | create_order: mean 4.644 ms
+10,000 orders | run 1 | referenced | read_heavy: mean 2.026 ms
+10,000 orders | run 1 | referenced | get_order: mean 1.020 ms
+10,000 orders | run 1 | referenced | write_heavy: mean 3.651 ms
+10,000 orders | run 1 | referenced | balanced: mean 3.016 ms
+10,000 orders | run 1 | hybrid_20 | update_item: mean 4.129 ms
+10,000 orders | run 1 | hybrid_20 | history10: mean 1.255 ms
+10,000 orders | run 1 | hybrid_20 | create_order: mean 3.001 ms
+10,000 orders | run 1 | hybrid_20 | read_heavy: mean 1.155 ms
+10,000 orders | run 1 | hybrid_20 | get_order: mean 0.484 ms
+10,000 orders | run 1 | hybrid_20 | write_heavy: mean 2.997 ms
+10,000 orders | run 1 | hybrid_20 | balanced: mean 2.320 ms
+10,000 orders | run 1 | hybrid_100 | update_item: mean 4.155 ms
+10,000 orders | run 1 | hybrid_100 | history10: mean 1.269 ms
+10,000 orders | run 1 | hybrid_100 | create_order: mean 2.928 ms
+10,000 orders | run 1 | hybrid_100 | read_heavy: mean 1.250 ms
+10,000 orders | run 1 | hybrid_100 | get_order: mean 0.405 ms
+10,000 orders | run 1 | hybrid_100 | write_heavy: mean 3.159 ms
+10,000 orders | run 1 | hybrid_100 | balanced: mean 2.370 ms
+10,000 orders | run 1 | embedded | update_item: mean 5.016 ms
+10,000 orders | run 1 | embedded | history10: mean 0.669 ms
+10,000 orders | run 1 | embedded | create_order: mean 2.622 ms
+10,000 orders | run 1 | embedded | read_heavy: mean 0.938 ms
+10,000 orders | run 1 | embedded | get_order: mean 0.369 ms
+10,000 orders | run 1 | embedded | write_heavy: mean 3.055 ms
+10,000 orders | run 1 | embedded | balanced: mean 2.029 ms
+10,000 orders | run 2 | embedded | read_heavy: mean 0.864 ms
+10,000 orders | run 2 | embedded | balanced: mean 2.063 ms
+10,000 orders | run 2 | embedded | get_order: mean 0.379 ms
+10,000 orders | run 2 | embedded | write_heavy: mean 3.796 ms
+10,000 orders | run 2 | embedded | history10: mean 0.940 ms
+10,000 orders | run 2 | embedded | update_item: mean 4.223 ms
+10,000 orders | run 2 | embedded | create_order: mean 2.877 ms
+10,000 orders | run 2 | hybrid_5 | read_heavy: mean 1.467 ms
+10,000 orders | run 2 | hybrid_5 | balanced: mean 2.550 ms
+10,000 orders | run 2 | hybrid_5 | get_order: mean 0.584 ms
+10,000 orders | run 2 | hybrid_5 | write_heavy: mean 3.235 ms
+10,000 orders | run 2 | hybrid_5 | history10: mean 1.736 ms
+10,000 orders | run 2 | hybrid_5 | update_item: mean 4.015 ms
+10,000 orders | run 2 | hybrid_5 | create_order: mean 3.518 ms
+10,000 orders | run 2 | hybrid_20 | read_heavy: mean 1.286 ms
+10,000 orders | run 2 | hybrid_20 | balanced: mean 2.250 ms
+10,000 orders | run 2 | hybrid_20 | get_order: mean 0.477 ms
+10,000 orders | run 2 | hybrid_20 | write_heavy: mean 2.902 ms
+10,000 orders | run 2 | hybrid_20 | history10: mean 1.257 ms
+10,000 orders | run 2 | hybrid_20 | update_item: mean 7.018 ms
+10,000 orders | run 2 | hybrid_20 | create_order: mean 7.781 ms
+10,000 orders | run 2 | referenced | read_heavy: mean 2.069 ms
+10,000 orders | run 2 | referenced | balanced: mean 4.300 ms
+10,000 orders | run 2 | referenced | get_order: mean 1.019 ms
+10,000 orders | run 2 | referenced | write_heavy: mean 3.368 ms
+10,000 orders | run 2 | referenced | history10: mean 2.360 ms
+10,000 orders | run 2 | referenced | update_item: mean 3.180 ms
+10,000 orders | run 2 | referenced | create_order: mean 4.259 ms
+10,000 orders | run 2 | hybrid_100 | read_heavy: mean 1.160 ms
+10,000 orders | run 2 | hybrid_100 | balanced: mean 2.444 ms
+10,000 orders | run 2 | hybrid_100 | get_order: mean 0.696 ms
+10,000 orders | run 2 | hybrid_100 | write_heavy: mean 2.965 ms
+10,000 orders | run 2 | hybrid_100 | history10: mean 1.188 ms
+10,000 orders | run 2 | hybrid_100 | update_item: mean 4.205 ms
+10,000 orders | run 2 | hybrid_100 | create_order: mean 3.308 ms
+10,000 orders | run 3 | referenced | write_heavy: mean 3.351 ms
+10,000 orders | run 3 | referenced | get_order: mean 1.458 ms
+10,000 orders | run 3 | referenced | update_item: mean 3.622 ms
+10,000 orders | run 3 | referenced | history10: mean 2.593 ms
+10,000 orders | run 3 | referenced | read_heavy: mean 2.164 ms
+10,000 orders | run 3 | referenced | create_order: mean 4.689 ms
+10,000 orders | run 3 | referenced | balanced: mean 2.902 ms
+10,000 orders | run 3 | hybrid_20 | write_heavy: mean 3.104 ms
+10,000 orders | run 3 | hybrid_20 | get_order: mean 0.647 ms
+10,000 orders | run 3 | hybrid_20 | update_item: mean 4.258 ms
+10,000 orders | run 3 | hybrid_20 | history10: mean 1.713 ms
+10,000 orders | run 3 | hybrid_20 | read_heavy: mean 1.193 ms
+10,000 orders | run 3 | hybrid_20 | create_order: mean 3.262 ms
+10,000 orders | run 3 | hybrid_20 | balanced: mean 2.235 ms
+10,000 orders | run 3 | hybrid_5 | write_heavy: mean 3.685 ms
+10,000 orders | run 3 | hybrid_5 | get_order: mean 1.032 ms
+10,000 orders | run 3 | hybrid_5 | update_item: mean 4.042 ms
+10,000 orders | run 3 | hybrid_5 | history10: mean 1.842 ms
+10,000 orders | run 3 | hybrid_5 | read_heavy: mean 1.636 ms
+10,000 orders | run 3 | hybrid_5 | create_order: mean 3.776 ms
+10,000 orders | run 3 | hybrid_5 | balanced: mean 2.548 ms
+10,000 orders | run 3 | hybrid_100 | write_heavy: mean 3.113 ms
+10,000 orders | run 3 | hybrid_100 | get_order: mean 0.490 ms
+10,000 orders | run 3 | hybrid_100 | update_item: mean 4.138 ms
+10,000 orders | run 3 | hybrid_100 | history10: mean 1.302 ms
+10,000 orders | run 3 | hybrid_100 | read_heavy: mean 1.259 ms
+10,000 orders | run 3 | hybrid_100 | create_order: mean 3.025 ms
+10,000 orders | run 3 | hybrid_100 | balanced: mean 2.232 ms
+10,000 orders | run 3 | embedded | write_heavy: mean 2.955 ms
+10,000 orders | run 3 | embedded | get_order: mean 0.396 ms
+10,000 orders | run 3 | embedded | update_item: mean 4.435 ms
+10,000 orders | run 3 | embedded | history10: mean 0.654 ms
+10,000 orders | run 3 | embedded | read_heavy: mean 0.924 ms
+10,000 orders | run 3 | embedded | create_order: mean 2.917 ms
+10,000 orders | run 3 | embedded | balanced: mean 2.287 ms
+10,000 orders | run 4 | hybrid_100 | history10: mean 1.479 ms
+10,000 orders | run 4 | hybrid_100 | update_item: mean 4.096 ms
+10,000 orders | run 4 | hybrid_100 | create_order: mean 3.141 ms
+10,000 orders | run 4 | hybrid_100 | balanced: mean 2.262 ms
+10,000 orders | run 4 | hybrid_100 | read_heavy: mean 1.240 ms
+10,000 orders | run 4 | hybrid_100 | get_order: mean 0.478 ms
+10,000 orders | run 4 | hybrid_100 | write_heavy: mean 3.251 ms
+10,000 orders | run 4 | hybrid_5 | history10: mean 1.939 ms
+10,000 orders | run 4 | hybrid_5 | update_item: mean 4.165 ms
+10,000 orders | run 4 | hybrid_5 | create_order: mean 3.763 ms
+10,000 orders | run 4 | hybrid_5 | balanced: mean 2.757 ms
+10,000 orders | run 4 | hybrid_5 | read_heavy: mean 1.622 ms
+10,000 orders | run 4 | hybrid_5 | get_order: mean 1.047 ms
+10,000 orders | run 4 | hybrid_5 | write_heavy: mean 3.629 ms
+10,000 orders | run 4 | referenced | history10: mean 1.781 ms
+10,000 orders | run 4 | referenced | update_item: mean 3.310 ms
+10,000 orders | run 4 | referenced | create_order: mean 4.405 ms
+10,000 orders | run 4 | referenced | balanced: mean 3.045 ms
+10,000 orders | run 4 | referenced | read_heavy: mean 1.721 ms
+10,000 orders | run 4 | referenced | get_order: mean 1.535 ms
+10,000 orders | run 4 | referenced | write_heavy: mean 3.445 ms
+10,000 orders | run 4 | hybrid_20 | history10: mean 1.712 ms
+10,000 orders | run 4 | hybrid_20 | update_item: mean 4.162 ms
+10,000 orders | run 4 | hybrid_20 | create_order: mean 3.131 ms
+10,000 orders | run 4 | hybrid_20 | balanced: mean 3.066 ms
+10,000 orders | run 4 | hybrid_20 | read_heavy: mean 1.234 ms
+10,000 orders | run 4 | hybrid_20 | get_order: mean 0.449 ms
+10,000 orders | run 4 | hybrid_20 | write_heavy: mean 5.129 ms
+10,000 orders | run 4 | embedded | history10: mean 0.762 ms
+10,000 orders | run 4 | embedded | update_item: mean 10.235 ms
+10,000 orders | run 4 | embedded | create_order: mean 3.493 ms
+10,000 orders | run 4 | embedded | balanced: mean 2.232 ms
+10,000 orders | run 4 | embedded | read_heavy: mean 1.082 ms
+10,000 orders | run 4 | embedded | get_order: mean 0.450 ms
+10,000 orders | run 4 | embedded | write_heavy: mean 2.953 ms
+10,000 orders | run 5 | hybrid_5 | history10: mean 1.962 ms
+10,000 orders | run 5 | hybrid_5 | read_heavy: mean 1.907 ms
+10,000 orders | run 5 | hybrid_5 | write_heavy: mean 3.458 ms
+10,000 orders | run 5 | hybrid_5 | balanced: mean 2.520 ms
+10,000 orders | run 5 | hybrid_5 | update_item: mean 4.806 ms
+10,000 orders | run 5 | hybrid_5 | create_order: mean 3.940 ms
+10,000 orders | run 5 | hybrid_5 | get_order: mean 0.795 ms
+10,000 orders | run 5 | embedded | history10: mean 0.943 ms
+10,000 orders | run 5 | embedded | read_heavy: mean 1.084 ms
+10,000 orders | run 5 | embedded | write_heavy: mean 3.350 ms
+10,000 orders | run 5 | embedded | balanced: mean 2.096 ms
+10,000 orders | run 5 | embedded | update_item: mean 4.183 ms
+10,000 orders | run 5 | embedded | create_order: mean 2.893 ms
+10,000 orders | run 5 | embedded | get_order: mean 0.555 ms
+10,000 orders | run 5 | hybrid_100 | history10: mean 1.571 ms
+10,000 orders | run 5 | hybrid_100 | read_heavy: mean 1.563 ms
+10,000 orders | run 5 | hybrid_100 | write_heavy: mean 3.412 ms
+10,000 orders | run 5 | hybrid_100 | balanced: mean 2.505 ms
+10,000 orders | run 5 | hybrid_100 | update_item: mean 4.168 ms
+10,000 orders | run 5 | hybrid_100 | create_order: mean 3.217 ms
+10,000 orders | run 5 | hybrid_100 | get_order: mean 0.665 ms
+10,000 orders | run 5 | hybrid_20 | history10: mean 1.654 ms
+10,000 orders | run 5 | hybrid_20 | read_heavy: mean 1.514 ms
+10,000 orders | run 5 | hybrid_20 | write_heavy: mean 3.241 ms
+10,000 orders | run 5 | hybrid_20 | balanced: mean 2.303 ms
+10,000 orders | run 5 | hybrid_20 | update_item: mean 4.267 ms
+10,000 orders | run 5 | hybrid_20 | create_order: mean 3.876 ms
+10,000 orders | run 5 | hybrid_20 | get_order: mean 0.459 ms
+10,000 orders | run 5 | referenced | history10: mean 2.359 ms
+10,000 orders | run 5 | referenced | read_heavy: mean 2.007 ms
+10,000 orders | run 5 | referenced | write_heavy: mean 3.661 ms
+10,000 orders | run 5 | referenced | balanced: mean 2.938 ms
+10,000 orders | run 5 | referenced | update_item: mean 3.359 ms
+10,000 orders | run 5 | referenced | create_order: mean 4.685 ms
+10,000 orders | run 5 | referenced | get_order: mean 1.223 ms
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261220T070139_311972Z_calibration
+=== calibration finished 2026-12-20T15:44:29+08:00: experiment/results/20261220T070139_311972Z_calibration
+Frozen choices saved to experiment/results/frozen_selection_wsl.json. Run evaluation now with a different seed.
+=== standard_holdout started 2026-12-20T15:44:29+08:00
+Correctness, integrity and permissions passed for 1,000 orders.
+1,000 orders | run 1 | hybrid_100 | update_item: mean 4.243 ms
+1,000 orders | run 1 | hybrid_100 | get_order: mean 0.643 ms
+1,000 orders | run 1 | hybrid_100 | history10: mean 1.822 ms
+1,000 orders | run 1 | hybrid_100 | write_heavy: mean 3.347 ms
+1,000 orders | run 1 | hybrid_100 | read_heavy: mean 1.535 ms
+1,000 orders | run 1 | hybrid_100 | balanced: mean 2.493 ms
+1,000 orders | run 1 | hybrid_100 | create_order: mean 3.222 ms
+1,000 orders | run 1 | referenced | update_item: mean 3.330 ms
+1,000 orders | run 1 | referenced | get_order: mean 1.432 ms
+1,000 orders | run 1 | referenced | history10: mean 2.387 ms
+1,000 orders | run 1 | referenced | write_heavy: mean 3.759 ms
+1,000 orders | run 1 | referenced | read_heavy: mean 2.174 ms
+1,000 orders | run 1 | referenced | balanced: mean 3.109 ms
+1,000 orders | run 1 | referenced | create_order: mean 4.948 ms
+1,000 orders | run 1 | embedded | update_item: mean 4.303 ms
+1,000 orders | run 1 | embedded | get_order: mean 0.621 ms
+1,000 orders | run 1 | embedded | history10: mean 1.006 ms
+1,000 orders | run 1 | embedded | write_heavy: mean 3.054 ms
+1,000 orders | run 1 | embedded | read_heavy: mean 1.154 ms
+1,000 orders | run 1 | embedded | balanced: mean 2.242 ms
+1,000 orders | run 1 | embedded | create_order: mean 3.064 ms
+1,000 orders | run 1 | hybrid_5 | update_item: mean 4.484 ms
+1,000 orders | run 1 | hybrid_5 | get_order: mean 1.300 ms
+1,000 orders | run 1 | hybrid_5 | history10: mean 2.749 ms
+1,000 orders | run 1 | hybrid_5 | write_heavy: mean 5.088 ms
+1,000 orders | run 1 | hybrid_5 | read_heavy: mean 2.266 ms
+1,000 orders | run 1 | hybrid_5 | balanced: mean 4.008 ms
+1,000 orders | run 1 | hybrid_5 | create_order: mean 7.626 ms
+1,000 orders | run 1 | hybrid_20 | update_item: mean 7.764 ms
+1,000 orders | run 1 | hybrid_20 | get_order: mean 0.710 ms
+1,000 orders | run 1 | hybrid_20 | history10: mean 1.848 ms
+1,000 orders | run 1 | hybrid_20 | write_heavy: mean 6.233 ms
+1,000 orders | run 1 | hybrid_20 | read_heavy: mean 1.579 ms
+1,000 orders | run 1 | hybrid_20 | balanced: mean 2.293 ms
+1,000 orders | run 1 | hybrid_20 | create_order: mean 3.349 ms
+1,000 orders | run 2 | hybrid_5 | create_order: mean 3.847 ms
+1,000 orders | run 2 | hybrid_5 | balanced: mean 2.782 ms
+1,000 orders | run 2 | hybrid_5 | read_heavy: mean 1.863 ms
+1,000 orders | run 2 | hybrid_5 | write_heavy: mean 3.475 ms
+1,000 orders | run 2 | hybrid_5 | update_item: mean 4.225 ms
+1,000 orders | run 2 | hybrid_5 | get_order: mean 1.128 ms
+1,000 orders | run 2 | hybrid_5 | history10: mean 1.756 ms
+1,000 orders | run 2 | hybrid_20 | create_order: mean 3.484 ms
+1,000 orders | run 2 | hybrid_20 | balanced: mean 2.608 ms
+1,000 orders | run 2 | hybrid_20 | read_heavy: mean 1.534 ms
+1,000 orders | run 2 | hybrid_20 | write_heavy: mean 3.154 ms
+1,000 orders | run 2 | hybrid_20 | update_item: mean 4.241 ms
+1,000 orders | run 2 | hybrid_20 | get_order: mean 0.731 ms
+1,000 orders | run 2 | hybrid_20 | history10: mean 1.886 ms
+1,000 orders | run 2 | referenced | create_order: mean 4.872 ms
+1,000 orders | run 2 | referenced | balanced: mean 3.075 ms
+1,000 orders | run 2 | referenced | read_heavy: mean 2.426 ms
+1,000 orders | run 2 | referenced | write_heavy: mean 3.774 ms
+1,000 orders | run 2 | referenced | update_item: mean 3.337 ms
+1,000 orders | run 2 | referenced | get_order: mean 0.873 ms
+1,000 orders | run 2 | referenced | history10: mean 1.906 ms
+1,000 orders | run 2 | hybrid_100 | create_order: mean 3.239 ms
+1,000 orders | run 2 | hybrid_100 | balanced: mean 2.356 ms
+1,000 orders | run 2 | hybrid_100 | read_heavy: mean 1.243 ms
+1,000 orders | run 2 | hybrid_100 | write_heavy: mean 3.044 ms
+1,000 orders | run 2 | hybrid_100 | update_item: mean 3.872 ms
+1,000 orders | run 2 | hybrid_100 | get_order: mean 0.462 ms
+1,000 orders | run 2 | hybrid_100 | history10: mean 1.243 ms
+1,000 orders | run 2 | embedded | create_order: mean 2.846 ms
+1,000 orders | run 2 | embedded | balanced: mean 1.989 ms
+1,000 orders | run 2 | embedded | read_heavy: mean 0.897 ms
+1,000 orders | run 2 | embedded | write_heavy: mean 2.911 ms
+1,000 orders | run 2 | embedded | update_item: mean 4.287 ms
+1,000 orders | run 2 | embedded | get_order: mean 0.424 ms
+1,000 orders | run 2 | embedded | history10: mean 0.662 ms
+1,000 orders | run 3 | hybrid_20 | get_order: mean 0.570 ms
+1,000 orders | run 3 | hybrid_20 | balanced: mean 2.307 ms
+1,000 orders | run 3 | hybrid_20 | read_heavy: mean 1.343 ms
+1,000 orders | run 3 | hybrid_20 | update_item: mean 4.055 ms
+1,000 orders | run 3 | hybrid_20 | create_order: mean 3.123 ms
+1,000 orders | run 3 | hybrid_20 | history10: mean 1.234 ms
+1,000 orders | run 3 | hybrid_20 | write_heavy: mean 3.249 ms
+1,000 orders | run 3 | embedded | get_order: mean 0.354 ms
+1,000 orders | run 3 | embedded | balanced: mean 2.198 ms
+1,000 orders | run 3 | embedded | read_heavy: mean 0.997 ms
+1,000 orders | run 3 | embedded | update_item: mean 4.093 ms
+1,000 orders | run 3 | embedded | create_order: mean 2.754 ms
+1,000 orders | run 3 | embedded | history10: mean 0.636 ms
+1,000 orders | run 3 | embedded | write_heavy: mean 2.820 ms
+1,000 orders | run 3 | referenced | get_order: mean 0.897 ms
+1,000 orders | run 3 | referenced | balanced: mean 2.548 ms
+1,000 orders | run 3 | referenced | read_heavy: mean 1.723 ms
+1,000 orders | run 3 | referenced | update_item: mean 3.240 ms
+1,000 orders | run 3 | referenced | create_order: mean 4.239 ms
+1,000 orders | run 3 | referenced | history10: mean 1.785 ms
+1,000 orders | run 3 | referenced | write_heavy: mean 3.419 ms
+1,000 orders | run 3 | hybrid_5 | get_order: mean 0.641 ms
+1,000 orders | run 3 | hybrid_5 | balanced: mean 2.428 ms
+1,000 orders | run 3 | hybrid_5 | read_heavy: mean 1.562 ms
+1,000 orders | run 3 | hybrid_5 | update_item: mean 3.915 ms
+1,000 orders | run 3 | hybrid_5 | create_order: mean 3.458 ms
+1,000 orders | run 3 | hybrid_5 | history10: mean 1.791 ms
+1,000 orders | run 3 | hybrid_5 | write_heavy: mean 3.402 ms
+1,000 orders | run 3 | hybrid_100 | get_order: mean 0.486 ms
+1,000 orders | run 3 | hybrid_100 | balanced: mean 2.366 ms
+1,000 orders | run 3 | hybrid_100 | read_heavy: mean 1.228 ms
+1,000 orders | run 3 | hybrid_100 | update_item: mean 3.946 ms
+1,000 orders | run 3 | hybrid_100 | create_order: mean 3.034 ms
+1,000 orders | run 3 | hybrid_100 | history10: mean 1.433 ms
+1,000 orders | run 3 | hybrid_100 | write_heavy: mean 2.969 ms
+1,000 orders | run 4 | referenced | write_heavy: mean 3.213 ms
+1,000 orders | run 4 | referenced | read_heavy: mean 1.775 ms
+1,000 orders | run 4 | referenced | history10: mean 1.704 ms
+1,000 orders | run 4 | referenced | create_order: mean 4.436 ms
+1,000 orders | run 4 | referenced | balanced: mean 2.629 ms
+1,000 orders | run 4 | referenced | get_order: mean 0.933 ms
+1,000 orders | run 4 | referenced | update_item: mean 3.247 ms
+1,000 orders | run 4 | embedded | write_heavy: mean 2.886 ms
+1,000 orders | run 4 | embedded | read_heavy: mean 0.830 ms
+1,000 orders | run 4 | embedded | history10: mean 0.695 ms
+1,000 orders | run 4 | embedded | create_order: mean 2.653 ms
+1,000 orders | run 4 | embedded | balanced: mean 2.097 ms
+1,000 orders | run 4 | embedded | get_order: mean 0.380 ms
+1,000 orders | run 4 | embedded | update_item: mean 4.114 ms
+1,000 orders | run 4 | hybrid_100 | write_heavy: mean 2.943 ms
+1,000 orders | run 4 | hybrid_100 | read_heavy: mean 1.261 ms
+1,000 orders | run 4 | hybrid_100 | history10: mean 1.208 ms
+1,000 orders | run 4 | hybrid_100 | create_order: mean 3.008 ms
+1,000 orders | run 4 | hybrid_100 | balanced: mean 2.309 ms
+1,000 orders | run 4 | hybrid_100 | get_order: mean 0.437 ms
+1,000 orders | run 4 | hybrid_100 | update_item: mean 4.336 ms
+1,000 orders | run 4 | hybrid_5 | write_heavy: mean 3.651 ms
+1,000 orders | run 4 | hybrid_5 | read_heavy: mean 2.085 ms
+1,000 orders | run 4 | hybrid_5 | history10: mean 2.314 ms
+1,000 orders | run 4 | hybrid_5 | create_order: mean 3.836 ms
+1,000 orders | run 4 | hybrid_5 | balanced: mean 2.893 ms
+1,000 orders | run 4 | hybrid_5 | get_order: mean 0.995 ms
+1,000 orders | run 4 | hybrid_5 | update_item: mean 4.320 ms
+1,000 orders | run 4 | hybrid_20 | write_heavy: mean 3.364 ms
+1,000 orders | run 4 | hybrid_20 | read_heavy: mean 1.604 ms
+1,000 orders | run 4 | hybrid_20 | history10: mean 1.830 ms
+1,000 orders | run 4 | hybrid_20 | create_order: mean 3.189 ms
+1,000 orders | run 4 | hybrid_20 | balanced: mean 2.544 ms
+1,000 orders | run 4 | hybrid_20 | get_order: mean 0.721 ms
+1,000 orders | run 4 | hybrid_20 | update_item: mean 4.230 ms
+1,000 orders | run 5 | referenced | create_order: mean 4.518 ms
+1,000 orders | run 5 | referenced | read_heavy: mean 2.283 ms
+1,000 orders | run 5 | referenced | write_heavy: mean 3.518 ms
+1,000 orders | run 5 | referenced | history10: mean 2.231 ms
+1,000 orders | run 5 | referenced | balanced: mean 2.996 ms
+1,000 orders | run 5 | referenced | update_item: mean 3.285 ms
+1,000 orders | run 5 | referenced | get_order: mean 0.946 ms
+1,000 orders | run 5 | hybrid_100 | create_order: mean 3.299 ms
+1,000 orders | run 5 | hybrid_100 | read_heavy: mean 1.575 ms
+1,000 orders | run 5 | hybrid_100 | write_heavy: mean 3.192 ms
+1,000 orders | run 5 | hybrid_100 | history10: mean 1.603 ms
+1,000 orders | run 5 | hybrid_100 | balanced: mean 2.570 ms
+1,000 orders | run 5 | hybrid_100 | update_item: mean 4.337 ms
+1,000 orders | run 5 | hybrid_100 | get_order: mean 0.635 ms
+1,000 orders | run 5 | hybrid_5 | create_order: mean 4.134 ms
+1,000 orders | run 5 | hybrid_5 | read_heavy: mean 2.030 ms
+1,000 orders | run 5 | hybrid_5 | write_heavy: mean 3.551 ms
+1,000 orders | run 5 | hybrid_5 | history10: mean 1.730 ms
+1,000 orders | run 5 | hybrid_5 | balanced: mean 2.528 ms
+1,000 orders | run 5 | hybrid_5 | update_item: mean 4.079 ms
+1,000 orders | run 5 | hybrid_5 | get_order: mean 0.621 ms
+1,000 orders | run 5 | hybrid_20 | create_order: mean 3.044 ms
+1,000 orders | run 5 | hybrid_20 | read_heavy: mean 1.279 ms
+1,000 orders | run 5 | hybrid_20 | write_heavy: mean 2.943 ms
+1,000 orders | run 5 | hybrid_20 | history10: mean 1.414 ms
+1,000 orders | run 5 | hybrid_20 | balanced: mean 2.242 ms
+1,000 orders | run 5 | hybrid_20 | update_item: mean 4.124 ms
+1,000 orders | run 5 | hybrid_20 | get_order: mean 0.442 ms
+1,000 orders | run 5 | embedded | create_order: mean 2.612 ms
+1,000 orders | run 5 | embedded | read_heavy: mean 0.937 ms
+1,000 orders | run 5 | embedded | write_heavy: mean 3.015 ms
+1,000 orders | run 5 | embedded | history10: mean 0.685 ms
+1,000 orders | run 5 | embedded | balanced: mean 2.098 ms
+1,000 orders | run 5 | embedded | update_item: mean 4.249 ms
+1,000 orders | run 5 | embedded | get_order: mean 0.378 ms
+Correctness, integrity and permissions passed for 10,000 orders.
+10,000 orders | run 1 | hybrid_100 | update_item: mean 4.212 ms
+10,000 orders | run 1 | hybrid_100 | get_order: mean 0.722 ms
+10,000 orders | run 1 | hybrid_100 | history10: mean 1.745 ms
+10,000 orders | run 1 | hybrid_100 | write_heavy: mean 3.267 ms
+10,000 orders | run 1 | hybrid_100 | read_heavy: mean 1.548 ms
+10,000 orders | run 1 | hybrid_100 | balanced: mean 2.628 ms
+10,000 orders | run 1 | hybrid_100 | create_order: mean 3.289 ms
+10,000 orders | run 1 | referenced | update_item: mean 3.294 ms
+10,000 orders | run 1 | referenced | get_order: mean 0.856 ms
+10,000 orders | run 1 | referenced | history10: mean 2.506 ms
+10,000 orders | run 1 | referenced | write_heavy: mean 3.747 ms
+10,000 orders | run 1 | referenced | read_heavy: mean 2.410 ms
+10,000 orders | run 1 | referenced | balanced: mean 2.849 ms
+10,000 orders | run 1 | referenced | create_order: mean 4.767 ms
+10,000 orders | run 1 | embedded | update_item: mean 4.587 ms
+10,000 orders | run 1 | embedded | get_order: mean 0.574 ms
+10,000 orders | run 1 | embedded | history10: mean 0.947 ms
+10,000 orders | run 1 | embedded | write_heavy: mean 3.083 ms
+10,000 orders | run 1 | embedded | read_heavy: mean 1.221 ms
+10,000 orders | run 1 | embedded | balanced: mean 2.253 ms
+10,000 orders | run 1 | embedded | create_order: mean 2.785 ms
+10,000 orders | run 1 | hybrid_5 | update_item: mean 4.048 ms
+10,000 orders | run 1 | hybrid_5 | get_order: mean 1.066 ms
+10,000 orders | run 1 | hybrid_5 | history10: mean 2.076 ms
+10,000 orders | run 1 | hybrid_5 | write_heavy: mean 3.318 ms
+10,000 orders | run 1 | hybrid_5 | read_heavy: mean 1.634 ms
+10,000 orders | run 1 | hybrid_5 | balanced: mean 2.717 ms
+10,000 orders | run 1 | hybrid_5 | create_order: mean 3.663 ms
+10,000 orders | run 1 | hybrid_20 | update_item: mean 4.237 ms
+10,000 orders | run 1 | hybrid_20 | get_order: mean 0.729 ms
+10,000 orders | run 1 | hybrid_20 | history10: mean 1.833 ms
+10,000 orders | run 1 | hybrid_20 | write_heavy: mean 3.247 ms
+10,000 orders | run 1 | hybrid_20 | read_heavy: mean 1.653 ms
+10,000 orders | run 1 | hybrid_20 | balanced: mean 2.379 ms
+10,000 orders | run 1 | hybrid_20 | create_order: mean 5.594 ms
+10,000 orders | run 2 | hybrid_5 | create_order: mean 7.394 ms
+10,000 orders | run 2 | hybrid_5 | balanced: mean 7.456 ms
+10,000 orders | run 2 | hybrid_5 | read_heavy: mean 2.655 ms
+10,000 orders | run 2 | hybrid_5 | write_heavy: mean 3.644 ms
+10,000 orders | run 2 | hybrid_5 | update_item: mean 4.227 ms
+10,000 orders | run 2 | hybrid_5 | get_order: mean 0.964 ms
+10,000 orders | run 2 | hybrid_5 | history10: mean 2.455 ms
+10,000 orders | run 2 | hybrid_20 | create_order: mean 3.152 ms
+10,000 orders | run 2 | hybrid_20 | balanced: mean 2.540 ms
+10,000 orders | run 2 | hybrid_20 | read_heavy: mean 1.451 ms
+10,000 orders | run 2 | hybrid_20 | write_heavy: mean 3.133 ms
+10,000 orders | run 2 | hybrid_20 | update_item: mean 4.363 ms
+10,000 orders | run 2 | hybrid_20 | get_order: mean 0.753 ms
+10,000 orders | run 2 | hybrid_20 | history10: mean 1.640 ms
+10,000 orders | run 2 | referenced | create_order: mean 5.111 ms
+10,000 orders | run 2 | referenced | balanced: mean 3.166 ms
+10,000 orders | run 2 | referenced | read_heavy: mean 2.416 ms
+10,000 orders | run 2 | referenced | write_heavy: mean 3.786 ms
+10,000 orders | run 2 | referenced | update_item: mean 4.115 ms
+10,000 orders | run 2 | referenced | get_order: mean 0.862 ms
+10,000 orders | run 2 | referenced | history10: mean 2.484 ms
+10,000 orders | run 2 | hybrid_100 | create_order: mean 3.103 ms
+10,000 orders | run 2 | hybrid_100 | balanced: mean 2.549 ms
+10,000 orders | run 2 | hybrid_100 | read_heavy: mean 1.519 ms
+10,000 orders | run 2 | hybrid_100 | write_heavy: mean 3.198 ms
+10,000 orders | run 2 | hybrid_100 | update_item: mean 4.206 ms
+10,000 orders | run 2 | hybrid_100 | get_order: mean 0.461 ms
+10,000 orders | run 2 | hybrid_100 | history10: mean 1.220 ms
+10,000 orders | run 2 | embedded | create_order: mean 2.835 ms
+10,000 orders | run 2 | embedded | balanced: mean 2.311 ms
+10,000 orders | run 2 | embedded | read_heavy: mean 0.880 ms
+10,000 orders | run 2 | embedded | write_heavy: mean 3.087 ms
+10,000 orders | run 2 | embedded | update_item: mean 4.339 ms
+10,000 orders | run 2 | embedded | get_order: mean 0.647 ms
+10,000 orders | run 2 | embedded | history10: mean 0.877 ms
+10,000 orders | run 3 | hybrid_20 | get_order: mean 0.464 ms
+10,000 orders | run 3 | hybrid_20 | balanced: mean 2.522 ms
+10,000 orders | run 3 | hybrid_20 | read_heavy: mean 1.182 ms
+10,000 orders | run 3 | hybrid_20 | update_item: mean 4.296 ms
+10,000 orders | run 3 | hybrid_20 | create_order: mean 3.125 ms
+10,000 orders | run 3 | hybrid_20 | history10: mean 1.449 ms
+10,000 orders | run 3 | hybrid_20 | write_heavy: mean 3.151 ms
+10,000 orders | run 3 | embedded | get_order: mean 0.773 ms
+10,000 orders | run 3 | embedded | balanced: mean 2.299 ms
+10,000 orders | run 3 | embedded | read_heavy: mean 1.160 ms
+10,000 orders | run 3 | embedded | update_item: mean 4.696 ms
+10,000 orders | run 3 | embedded | create_order: mean 2.742 ms
+10,000 orders | run 3 | embedded | history10: mean 1.042 ms
+10,000 orders | run 3 | embedded | write_heavy: mean 2.955 ms
+10,000 orders | run 3 | referenced | get_order: mean 1.354 ms
+10,000 orders | run 3 | referenced | balanced: mean 3.241 ms
+10,000 orders | run 3 | referenced | read_heavy: mean 2.453 ms
+10,000 orders | run 3 | referenced | update_item: mean 3.401 ms
+10,000 orders | run 3 | referenced | create_order: mean 5.220 ms
+10,000 orders | run 3 | referenced | history10: mean 2.556 ms
+10,000 orders | run 3 | referenced | write_heavy: mean 3.928 ms
+10,000 orders | run 3 | hybrid_5 | get_order: mean 1.103 ms
+10,000 orders | run 3 | hybrid_5 | balanced: mean 2.917 ms
+10,000 orders | run 3 | hybrid_5 | read_heavy: mean 2.039 ms
+10,000 orders | run 3 | hybrid_5 | update_item: mean 4.338 ms
+10,000 orders | run 3 | hybrid_5 | create_order: mean 3.910 ms
+10,000 orders | run 3 | hybrid_5 | history10: mean 2.191 ms
+10,000 orders | run 3 | hybrid_5 | write_heavy: mean 3.703 ms
+10,000 orders | run 3 | hybrid_100 | get_order: mean 0.902 ms
+10,000 orders | run 3 | hybrid_100 | balanced: mean 2.395 ms
+10,000 orders | run 3 | hybrid_100 | read_heavy: mean 1.179 ms
+10,000 orders | run 3 | hybrid_100 | update_item: mean 4.331 ms
+10,000 orders | run 3 | hybrid_100 | create_order: mean 3.028 ms
+10,000 orders | run 3 | hybrid_100 | history10: mean 1.590 ms
+10,000 orders | run 3 | hybrid_100 | write_heavy: mean 3.324 ms
+10,000 orders | run 4 | referenced | write_heavy: mean 3.728 ms
+10,000 orders | run 4 | referenced | read_heavy: mean 2.407 ms
+10,000 orders | run 4 | referenced | history10: mean 2.239 ms
+10,000 orders | run 4 | referenced | create_order: mean 4.401 ms
+10,000 orders | run 4 | referenced | balanced: mean 2.643 ms
+10,000 orders | run 4 | referenced | get_order: mean 0.952 ms
+10,000 orders | run 4 | referenced | update_item: mean 3.277 ms
+10,000 orders | run 4 | embedded | write_heavy: mean 3.036 ms
+10,000 orders | run 4 | embedded | read_heavy: mean 1.100 ms
+10,000 orders | run 4 | embedded | history10: mean 0.974 ms
+10,000 orders | run 4 | embedded | create_order: mean 2.888 ms
+10,000 orders | run 4 | embedded | balanced: mean 2.113 ms
+10,000 orders | run 4 | embedded | get_order: mean 0.677 ms
+10,000 orders | run 4 | embedded | update_item: mean 4.285 ms
+10,000 orders | run 4 | hybrid_100 | write_heavy: mean 3.209 ms
+10,000 orders | run 4 | hybrid_100 | read_heavy: mean 1.321 ms
+10,000 orders | run 4 | hybrid_100 | history10: mean 1.515 ms
+10,000 orders | run 4 | hybrid_100 | create_order: mean 3.061 ms
+10,000 orders | run 4 | hybrid_100 | balanced: mean 2.419 ms
+10,000 orders | run 4 | hybrid_100 | get_order: mean 0.454 ms
+10,000 orders | run 4 | hybrid_100 | update_item: mean 4.057 ms
+10,000 orders | run 4 | hybrid_5 | write_heavy: mean 3.429 ms
+10,000 orders | run 4 | hybrid_5 | read_heavy: mean 1.706 ms
+10,000 orders | run 4 | hybrid_5 | history10: mean 1.688 ms
+10,000 orders | run 4 | hybrid_5 | create_order: mean 3.465 ms
+10,000 orders | run 4 | hybrid_5 | balanced: mean 2.564 ms
+10,000 orders | run 4 | hybrid_5 | get_order: mean 0.666 ms
+10,000 orders | run 4 | hybrid_5 | update_item: mean 4.116 ms
+10,000 orders | run 4 | hybrid_20 | write_heavy: mean 7.571 ms
+10,000 orders | run 4 | hybrid_20 | read_heavy: mean 1.367 ms
+10,000 orders | run 4 | hybrid_20 | history10: mean 1.406 ms
+10,000 orders | run 4 | hybrid_20 | create_order: mean 7.040 ms
+10,000 orders | run 4 | hybrid_20 | balanced: mean 3.568 ms
+10,000 orders | run 4 | hybrid_20 | get_order: mean 0.496 ms
+10,000 orders | run 4 | hybrid_20 | update_item: mean 4.154 ms
+10,000 orders | run 5 | referenced | create_order: mean 4.491 ms
+10,000 orders | run 5 | referenced | read_heavy: mean 1.705 ms
+10,000 orders | run 5 | referenced | write_heavy: mean 3.456 ms
+10,000 orders | run 5 | referenced | history10: mean 2.017 ms
+10,000 orders | run 5 | referenced | balanced: mean 2.870 ms
+10,000 orders | run 5 | referenced | update_item: mean 3.277 ms
+10,000 orders | run 5 | referenced | get_order: mean 1.514 ms
+10,000 orders | run 5 | hybrid_100 | create_order: mean 3.244 ms
+10,000 orders | run 5 | hybrid_100 | read_heavy: mean 1.560 ms
+10,000 orders | run 5 | hybrid_100 | write_heavy: mean 3.179 ms
+10,000 orders | run 5 | hybrid_100 | history10: mean 1.760 ms
+10,000 orders | run 5 | hybrid_100 | balanced: mean 2.235 ms
+10,000 orders | run 5 | hybrid_100 | update_item: mean 3.856 ms
+10,000 orders | run 5 | hybrid_100 | get_order: mean 0.463 ms
+10,000 orders | run 5 | hybrid_5 | create_order: mean 3.826 ms
+10,000 orders | run 5 | hybrid_5 | read_heavy: mean 1.625 ms
+10,000 orders | run 5 | hybrid_5 | write_heavy: mean 3.580 ms
+10,000 orders | run 5 | hybrid_5 | history10: mean 2.021 ms
+10,000 orders | run 5 | hybrid_5 | balanced: mean 2.655 ms
+10,000 orders | run 5 | hybrid_5 | update_item: mean 3.864 ms
+10,000 orders | run 5 | hybrid_5 | get_order: mean 1.100 ms
+10,000 orders | run 5 | hybrid_20 | create_order: mean 3.121 ms
+10,000 orders | run 5 | hybrid_20 | read_heavy: mean 1.631 ms
+10,000 orders | run 5 | hybrid_20 | write_heavy: mean 3.236 ms
+10,000 orders | run 5 | hybrid_20 | history10: mean 1.813 ms
+10,000 orders | run 5 | hybrid_20 | balanced: mean 2.473 ms
+10,000 orders | run 5 | hybrid_20 | update_item: mean 4.162 ms
+10,000 orders | run 5 | hybrid_20 | get_order: mean 0.817 ms
+10,000 orders | run 5 | embedded | create_order: mean 2.976 ms
+10,000 orders | run 5 | embedded | read_heavy: mean 1.073 ms
+10,000 orders | run 5 | embedded | write_heavy: mean 3.123 ms
+10,000 orders | run 5 | embedded | history10: mean 0.709 ms
+10,000 orders | run 5 | embedded | balanced: mean 2.169 ms
+10,000 orders | run 5 | embedded | update_item: mean 4.377 ms
+10,000 orders | run 5 | embedded | get_order: mean 0.384 ms
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261220T074430_740620Z_evaluation
+=== standard_holdout finished 2026-12-20T16:25:54+08:00: experiment/results/20261220T074430_740620Z_evaluation
+Held-out selection evaluation saved to experiment/results/selection_evaluation_wsl.json
+=== drift_holdout started 2026-12-20T16:25:54+08:00
+Correctness, integrity and permissions passed for 1,000 orders.
+1,000 orders | run 1 | hybrid_100 | read_heavy: mean 1.858 ms
+1,000 orders | run 1 | hybrid_100 | history10: mean 2.249 ms
+1,000 orders | run 1 | hybrid_100 | write_heavy: mean 3.622 ms
+1,000 orders | run 1 | hybrid_100 | balanced: mean 2.825 ms
+1,000 orders | run 1 | hybrid_100 | get_order: mean 0.733 ms
+1,000 orders | run 1 | hybrid_100 | create_order: mean 3.839 ms
+1,000 orders | run 1 | hybrid_100 | update_item: mean 3.976 ms
+1,000 orders | run 1 | hybrid_5 | read_heavy: mean 2.354 ms
+1,000 orders | run 1 | hybrid_5 | history10: mean 2.642 ms
+1,000 orders | run 1 | hybrid_5 | write_heavy: mean 3.984 ms
+1,000 orders | run 1 | hybrid_5 | balanced: mean 3.211 ms
+1,000 orders | run 1 | hybrid_5 | get_order: mean 1.060 ms
+1,000 orders | run 1 | hybrid_5 | create_order: mean 4.278 ms
+1,000 orders | run 1 | hybrid_5 | update_item: mean 4.104 ms
+1,000 orders | run 1 | referenced | read_heavy: mean 2.384 ms
+1,000 orders | run 1 | referenced | history10: mean 2.989 ms
+1,000 orders | run 1 | referenced | write_heavy: mean 4.082 ms
+1,000 orders | run 1 | referenced | balanced: mean 3.582 ms
+1,000 orders | run 1 | referenced | get_order: mean 1.701 ms
+1,000 orders | run 1 | referenced | create_order: mean 5.250 ms
+1,000 orders | run 1 | referenced | update_item: mean 3.355 ms
+1,000 orders | run 1 | hybrid_20 | read_heavy: mean 1.979 ms
+1,000 orders | run 1 | hybrid_20 | history10: mean 2.981 ms
+1,000 orders | run 1 | hybrid_20 | write_heavy: mean 3.672 ms
+1,000 orders | run 1 | hybrid_20 | balanced: mean 2.864 ms
+1,000 orders | run 1 | hybrid_20 | get_order: mean 0.814 ms
+1,000 orders | run 1 | hybrid_20 | create_order: mean 3.766 ms
+1,000 orders | run 1 | hybrid_20 | update_item: mean 4.361 ms
+1,000 orders | run 1 | embedded | read_heavy: mean 1.361 ms
+1,000 orders | run 1 | embedded | history10: mean 1.069 ms
+1,000 orders | run 1 | embedded | write_heavy: mean 3.457 ms
+1,000 orders | run 1 | embedded | balanced: mean 2.328 ms
+1,000 orders | run 1 | embedded | get_order: mean 0.683 ms
+1,000 orders | run 1 | embedded | create_order: mean 3.023 ms
+1,000 orders | run 1 | embedded | update_item: mean 4.857 ms
+1,000 orders | run 2 | embedded | update_item: mean 4.819 ms
+1,000 orders | run 2 | embedded | create_order: mean 3.067 ms
+1,000 orders | run 2 | embedded | write_heavy: mean 3.450 ms
+1,000 orders | run 2 | embedded | history10: mean 1.020 ms
+1,000 orders | run 2 | embedded | get_order: mean 0.621 ms
+1,000 orders | run 2 | embedded | read_heavy: mean 1.360 ms
+1,000 orders | run 2 | embedded | balanced: mean 2.385 ms
+1,000 orders | run 2 | hybrid_100 | update_item: mean 4.056 ms
+1,000 orders | run 2 | hybrid_100 | create_order: mean 4.255 ms
+1,000 orders | run 2 | hybrid_100 | write_heavy: mean 3.400 ms
+1,000 orders | run 2 | hybrid_100 | history10: mean 2.513 ms
+1,000 orders | run 2 | hybrid_100 | get_order: mean 0.908 ms
+1,000 orders | run 2 | hybrid_100 | read_heavy: mean 2.374 ms
+1,000 orders | run 2 | hybrid_100 | balanced: mean 2.999 ms
+1,000 orders | run 2 | referenced | update_item: mean 3.285 ms
+1,000 orders | run 2 | referenced | create_order: mean 5.504 ms
+1,000 orders | run 2 | referenced | write_heavy: mean 3.520 ms
+1,000 orders | run 2 | referenced | history10: mean 3.332 ms
+1,000 orders | run 2 | referenced | get_order: mean 1.386 ms
+1,000 orders | run 2 | referenced | read_heavy: mean 2.467 ms
+1,000 orders | run 2 | referenced | balanced: mean 3.149 ms
+1,000 orders | run 2 | hybrid_20 | update_item: mean 4.014 ms
+1,000 orders | run 2 | hybrid_20 | create_order: mean 3.829 ms
+1,000 orders | run 2 | hybrid_20 | write_heavy: mean 3.324 ms
+1,000 orders | run 2 | hybrid_20 | history10: mean 2.681 ms
+1,000 orders | run 2 | hybrid_20 | get_order: mean 0.595 ms
+1,000 orders | run 2 | hybrid_20 | read_heavy: mean 2.118 ms
+1,000 orders | run 2 | hybrid_20 | balanced: mean 2.676 ms
+1,000 orders | run 2 | hybrid_5 | update_item: mean 3.902 ms
+1,000 orders | run 2 | hybrid_5 | create_order: mean 4.507 ms
+1,000 orders | run 2 | hybrid_5 | write_heavy: mean 3.679 ms
+1,000 orders | run 2 | hybrid_5 | history10: mean 2.722 ms
+1,000 orders | run 2 | hybrid_5 | get_order: mean 0.911 ms
+1,000 orders | run 2 | hybrid_5 | read_heavy: mean 2.447 ms
+1,000 orders | run 2 | hybrid_5 | balanced: mean 3.040 ms
+1,000 orders | run 3 | hybrid_20 | get_order: mean 0.643 ms
+1,000 orders | run 3 | hybrid_20 | balanced: mean 3.920 ms
+1,000 orders | run 3 | hybrid_20 | read_heavy: mean 2.398 ms
+1,000 orders | run 3 | hybrid_20 | history10: mean 3.114 ms
+1,000 orders | run 3 | hybrid_20 | write_heavy: mean 3.736 ms
+1,000 orders | run 3 | hybrid_20 | create_order: mean 3.809 ms
+1,000 orders | run 3 | hybrid_20 | update_item: mean 4.202 ms
+1,000 orders | run 3 | referenced | get_order: mean 1.419 ms
+1,000 orders | run 3 | referenced | balanced: mean 3.591 ms
+1,000 orders | run 3 | referenced | read_heavy: mean 3.001 ms
+1,000 orders | run 3 | referenced | history10: mean 3.030 ms
+1,000 orders | run 3 | referenced | write_heavy: mean 4.186 ms
+1,000 orders | run 3 | referenced | create_order: mean 5.449 ms
+1,000 orders | run 3 | referenced | update_item: mean 3.229 ms
+1,000 orders | run 3 | embedded | get_order: mean 0.681 ms
+1,000 orders | run 3 | embedded | balanced: mean 2.459 ms
+1,000 orders | run 3 | embedded | read_heavy: mean 1.403 ms
+1,000 orders | run 3 | embedded | history10: mean 1.238 ms
+1,000 orders | run 3 | embedded | write_heavy: mean 3.466 ms
+1,000 orders | run 3 | embedded | create_order: mean 3.110 ms
+1,000 orders | run 3 | embedded | update_item: mean 5.025 ms
+1,000 orders | run 3 | hybrid_5 | get_order: mean 0.767 ms
+1,000 orders | run 3 | hybrid_5 | balanced: mean 3.237 ms
+1,000 orders | run 3 | hybrid_5 | read_heavy: mean 2.439 ms
+1,000 orders | run 3 | hybrid_5 | history10: mean 3.146 ms
+1,000 orders | run 3 | hybrid_5 | write_heavy: mean 3.929 ms
+1,000 orders | run 3 | hybrid_5 | create_order: mean 4.403 ms
+1,000 orders | run 3 | hybrid_5 | update_item: mean 7.286 ms
+1,000 orders | run 3 | hybrid_100 | get_order: mean 0.581 ms
+1,000 orders | run 3 | hybrid_100 | balanced: mean 3.646 ms
+1,000 orders | run 3 | hybrid_100 | read_heavy: mean 2.541 ms
+1,000 orders | run 3 | hybrid_100 | history10: mean 2.857 ms
+1,000 orders | run 3 | hybrid_100 | write_heavy: mean 6.818 ms
+1,000 orders | run 3 | hybrid_100 | create_order: mean 7.102 ms
+1,000 orders | run 3 | hybrid_100 | update_item: mean 4.275 ms
+1,000 orders | run 4 | hybrid_100 | get_order: mean 0.884 ms
+1,000 orders | run 4 | hybrid_100 | create_order: mean 3.748 ms
+1,000 orders | run 4 | hybrid_100 | read_heavy: mean 2.189 ms
+1,000 orders | run 4 | hybrid_100 | write_heavy: mean 3.523 ms
+1,000 orders | run 4 | hybrid_100 | update_item: mean 4.178 ms
+1,000 orders | run 4 | hybrid_100 | balanced: mean 2.834 ms
+1,000 orders | run 4 | hybrid_100 | history10: mean 2.513 ms
+1,000 orders | run 4 | embedded | get_order: mean 0.394 ms
+1,000 orders | run 4 | embedded | create_order: mean 3.065 ms
+1,000 orders | run 4 | embedded | read_heavy: mean 1.332 ms
+1,000 orders | run 4 | embedded | write_heavy: mean 3.408 ms
+1,000 orders | run 4 | embedded | update_item: mean 5.812 ms
+1,000 orders | run 4 | embedded | balanced: mean 2.495 ms
+1,000 orders | run 4 | embedded | history10: mean 1.193 ms
+1,000 orders | run 4 | referenced | get_order: mean 1.454 ms
+1,000 orders | run 4 | referenced | create_order: mean 5.112 ms
+1,000 orders | run 4 | referenced | read_heavy: mean 2.653 ms
+1,000 orders | run 4 | referenced | write_heavy: mean 4.142 ms
+1,000 orders | run 4 | referenced | update_item: mean 3.277 ms
+1,000 orders | run 4 | referenced | balanced: mean 3.521 ms
+1,000 orders | run 4 | referenced | history10: mean 3.205 ms
+1,000 orders | run 4 | hybrid_5 | get_order: mean 0.980 ms
+1,000 orders | run 4 | hybrid_5 | create_order: mean 4.559 ms
+1,000 orders | run 4 | hybrid_5 | read_heavy: mean 2.741 ms
+1,000 orders | run 4 | hybrid_5 | write_heavy: mean 3.913 ms
+1,000 orders | run 4 | hybrid_5 | update_item: mean 4.237 ms
+1,000 orders | run 4 | hybrid_5 | balanced: mean 3.389 ms
+1,000 orders | run 4 | hybrid_5 | history10: mean 3.462 ms
+1,000 orders | run 4 | hybrid_20 | get_order: mean 0.786 ms
+1,000 orders | run 4 | hybrid_20 | create_order: mean 3.987 ms
+1,000 orders | run 4 | hybrid_20 | read_heavy: mean 1.997 ms
+1,000 orders | run 4 | hybrid_20 | write_heavy: mean 3.586 ms
+1,000 orders | run 4 | hybrid_20 | update_item: mean 4.236 ms
+1,000 orders | run 4 | hybrid_20 | balanced: mean 3.248 ms
+1,000 orders | run 4 | hybrid_20 | history10: mean 3.036 ms
+1,000 orders | run 5 | hybrid_100 | update_item: mean 4.192 ms
+1,000 orders | run 5 | hybrid_100 | get_order: mean 0.765 ms
+1,000 orders | run 5 | hybrid_100 | balanced: mean 3.097 ms
+1,000 orders | run 5 | hybrid_100 | create_order: mean 3.759 ms
+1,000 orders | run 5 | hybrid_100 | history10: mean 2.767 ms
+1,000 orders | run 5 | hybrid_100 | read_heavy: mean 2.212 ms
+1,000 orders | run 5 | hybrid_100 | write_heavy: mean 3.487 ms
+1,000 orders | run 5 | hybrid_5 | update_item: mean 4.257 ms
+1,000 orders | run 5 | hybrid_5 | get_order: mean 1.152 ms
+1,000 orders | run 5 | hybrid_5 | balanced: mean 3.188 ms
+1,000 orders | run 5 | hybrid_5 | create_order: mean 4.429 ms
+1,000 orders | run 5 | hybrid_5 | history10: mean 3.235 ms
+1,000 orders | run 5 | hybrid_5 | read_heavy: mean 2.349 ms
+1,000 orders | run 5 | hybrid_5 | write_heavy: mean 3.779 ms
+1,000 orders | run 5 | referenced | update_item: mean 3.281 ms
+1,000 orders | run 5 | referenced | get_order: mean 1.060 ms
+1,000 orders | run 5 | referenced | balanced: mean 3.659 ms
+1,000 orders | run 5 | referenced | create_order: mean 5.002 ms
+1,000 orders | run 5 | referenced | history10: mean 3.223 ms
+1,000 orders | run 5 | referenced | read_heavy: mean 2.692 ms
+1,000 orders | run 5 | referenced | write_heavy: mean 3.693 ms
+1,000 orders | run 5 | hybrid_20 | update_item: mean 4.166 ms
+1,000 orders | run 5 | hybrid_20 | get_order: mean 0.637 ms
+1,000 orders | run 5 | hybrid_20 | balanced: mean 2.984 ms
+1,000 orders | run 5 | hybrid_20 | create_order: mean 3.891 ms
+1,000 orders | run 5 | hybrid_20 | history10: mean 2.760 ms
+1,000 orders | run 5 | hybrid_20 | read_heavy: mean 2.005 ms
+1,000 orders | run 5 | hybrid_20 | write_heavy: mean 3.672 ms
+1,000 orders | run 5 | embedded | update_item: mean 4.857 ms
+1,000 orders | run 5 | embedded | get_order: mean 0.655 ms
+1,000 orders | run 5 | embedded | balanced: mean 2.519 ms
+1,000 orders | run 5 | embedded | create_order: mean 3.098 ms
+1,000 orders | run 5 | embedded | history10: mean 0.983 ms
+1,000 orders | run 5 | embedded | read_heavy: mean 1.232 ms
+1,000 orders | run 5 | embedded | write_heavy: mean 3.429 ms
+Correctness, integrity and permissions passed for 10,000 orders.
+10,000 orders | run 1 | hybrid_100 | read_heavy: mean 2.327 ms
+10,000 orders | run 1 | hybrid_100 | history10: mean 2.683 ms
+10,000 orders | run 1 | hybrid_100 | write_heavy: mean 3.494 ms
+10,000 orders | run 1 | hybrid_100 | balanced: mean 2.952 ms
+10,000 orders | run 1 | hybrid_100 | get_order: mean 0.620 ms
+10,000 orders | run 1 | hybrid_100 | create_order: mean 3.800 ms
+10,000 orders | run 1 | hybrid_100 | update_item: mean 7.273 ms
+10,000 orders | run 1 | hybrid_5 | read_heavy: mean 5.600 ms
+10,000 orders | run 1 | hybrid_5 | history10: mean 3.792 ms
+10,000 orders | run 1 | hybrid_5 | write_heavy: mean 4.224 ms
+10,000 orders | run 1 | hybrid_5 | balanced: mean 3.376 ms
+10,000 orders | run 1 | hybrid_5 | get_order: mean 0.996 ms
+10,000 orders | run 1 | hybrid_5 | create_order: mean 4.367 ms
+10,000 orders | run 1 | hybrid_5 | update_item: mean 4.573 ms
+10,000 orders | run 1 | referenced | read_heavy: mean 2.852 ms
+10,000 orders | run 1 | referenced | history10: mean 3.125 ms
+10,000 orders | run 1 | referenced | write_heavy: mean 3.991 ms
+10,000 orders | run 1 | referenced | balanced: mean 3.281 ms
+10,000 orders | run 1 | referenced | get_order: mean 1.633 ms
+10,000 orders | run 1 | referenced | create_order: mean 5.858 ms
+10,000 orders | run 1 | referenced | update_item: mean 3.793 ms
+10,000 orders | run 1 | hybrid_20 | read_heavy: mean 2.038 ms
+10,000 orders | run 1 | hybrid_20 | history10: mean 2.663 ms
+10,000 orders | run 1 | hybrid_20 | write_heavy: mean 3.909 ms
+10,000 orders | run 1 | hybrid_20 | balanced: mean 3.056 ms
+10,000 orders | run 1 | hybrid_20 | get_order: mean 0.786 ms
+10,000 orders | run 1 | hybrid_20 | create_order: mean 3.953 ms
+10,000 orders | run 1 | hybrid_20 | update_item: mean 4.249 ms
+10,000 orders | run 1 | embedded | read_heavy: mean 1.129 ms
+10,000 orders | run 1 | embedded | history10: mean 1.054 ms
+10,000 orders | run 1 | embedded | write_heavy: mean 3.485 ms
+10,000 orders | run 1 | embedded | balanced: mean 2.574 ms
+10,000 orders | run 1 | embedded | get_order: mean 0.625 ms
+10,000 orders | run 1 | embedded | create_order: mean 3.140 ms
+10,000 orders | run 1 | embedded | update_item: mean 4.849 ms
+10,000 orders | run 2 | embedded | update_item: mean 5.201 ms
+10,000 orders | run 2 | embedded | create_order: mean 3.023 ms
+10,000 orders | run 2 | embedded | write_heavy: mean 3.382 ms
+10,000 orders | run 2 | embedded | history10: mean 0.951 ms
+10,000 orders | run 2 | embedded | get_order: mean 0.550 ms
+10,000 orders | run 2 | embedded | read_heavy: mean 1.126 ms
+10,000 orders | run 2 | embedded | balanced: mean 2.498 ms
+10,000 orders | run 2 | hybrid_100 | update_item: mean 4.312 ms
+10,000 orders | run 2 | hybrid_100 | create_order: mean 3.862 ms
+10,000 orders | run 2 | hybrid_100 | write_heavy: mean 3.536 ms
+10,000 orders | run 2 | hybrid_100 | history10: mean 2.412 ms
+10,000 orders | run 2 | hybrid_100 | get_order: mean 0.677 ms
+10,000 orders | run 2 | hybrid_100 | read_heavy: mean 1.931 ms
+10,000 orders | run 2 | hybrid_100 | balanced: mean 2.795 ms
+10,000 orders | run 2 | referenced | update_item: mean 3.330 ms
+10,000 orders | run 2 | referenced | create_order: mean 5.895 ms
+10,000 orders | run 2 | referenced | write_heavy: mean 3.987 ms
+10,000 orders | run 2 | referenced | history10: mean 3.193 ms
+10,000 orders | run 2 | referenced | get_order: mean 1.057 ms
+10,000 orders | run 2 | referenced | read_heavy: mean 2.487 ms
+10,000 orders | run 2 | referenced | balanced: mean 3.312 ms
+10,000 orders | run 2 | hybrid_20 | update_item: mean 4.284 ms
+10,000 orders | run 2 | hybrid_20 | create_order: mean 3.818 ms
+10,000 orders | run 2 | hybrid_20 | write_heavy: mean 3.547 ms
+10,000 orders | run 2 | hybrid_20 | history10: mean 2.628 ms
+10,000 orders | run 2 | hybrid_20 | get_order: mean 0.663 ms
+10,000 orders | run 2 | hybrid_20 | read_heavy: mean 4.358 ms
+10,000 orders | run 2 | hybrid_20 | balanced: mean 3.072 ms
+10,000 orders | run 2 | hybrid_5 | update_item: mean 4.251 ms
+10,000 orders | run 2 | hybrid_5 | create_order: mean 4.775 ms
+10,000 orders | run 2 | hybrid_5 | write_heavy: mean 3.860 ms
+10,000 orders | run 2 | hybrid_5 | history10: mean 3.357 ms
+10,000 orders | run 2 | hybrid_5 | get_order: mean 0.828 ms
+10,000 orders | run 2 | hybrid_5 | read_heavy: mean 2.765 ms
+10,000 orders | run 2 | hybrid_5 | balanced: mean 3.484 ms
+10,000 orders | run 3 | hybrid_20 | get_order: mean 0.821 ms
+10,000 orders | run 3 | hybrid_20 | balanced: mean 3.092 ms
+10,000 orders | run 3 | hybrid_20 | read_heavy: mean 2.113 ms
+10,000 orders | run 3 | hybrid_20 | history10: mean 2.777 ms
+10,000 orders | run 3 | hybrid_20 | write_heavy: mean 3.686 ms
+10,000 orders | run 3 | hybrid_20 | create_order: mean 4.055 ms
+10,000 orders | run 3 | hybrid_20 | update_item: mean 4.281 ms
+10,000 orders | run 3 | referenced | get_order: mean 1.397 ms
+10,000 orders | run 3 | referenced | balanced: mean 3.820 ms
+10,000 orders | run 3 | referenced | read_heavy: mean 2.568 ms
+10,000 orders | run 3 | referenced | history10: mean 3.738 ms
+10,000 orders | run 3 | referenced | write_heavy: mean 4.080 ms
+10,000 orders | run 3 | referenced | create_order: mean 5.627 ms
+10,000 orders | run 3 | referenced | update_item: mean 3.327 ms
+10,000 orders | run 3 | embedded | get_order: mean 0.409 ms
+10,000 orders | run 3 | embedded | balanced: mean 2.462 ms
+10,000 orders | run 3 | embedded | read_heavy: mean 1.379 ms
+10,000 orders | run 3 | embedded | history10: mean 1.304 ms
+10,000 orders | run 3 | embedded | write_heavy: mean 3.408 ms
+10,000 orders | run 3 | embedded | create_order: mean 2.898 ms
+10,000 orders | run 3 | embedded | update_item: mean 4.894 ms
+10,000 orders | run 3 | hybrid_5 | get_order: mean 1.160 ms
+10,000 orders | run 3 | hybrid_5 | balanced: mean 3.439 ms
+10,000 orders | run 3 | hybrid_5 | read_heavy: mean 2.524 ms
+10,000 orders | run 3 | hybrid_5 | history10: mean 3.464 ms
+10,000 orders | run 3 | hybrid_5 | write_heavy: mean 4.149 ms
+10,000 orders | run 3 | hybrid_5 | create_order: mean 4.377 ms
+10,000 orders | run 3 | hybrid_5 | update_item: mean 4.307 ms
+10,000 orders | run 3 | hybrid_100 | get_order: mean 0.630 ms
+10,000 orders | run 3 | hybrid_100 | balanced: mean 3.161 ms
+10,000 orders | run 3 | hybrid_100 | read_heavy: mean 2.266 ms
+10,000 orders | run 3 | hybrid_100 | history10: mean 2.841 ms
+10,000 orders | run 3 | hybrid_100 | write_heavy: mean 3.680 ms
+10,000 orders | run 3 | hybrid_100 | create_order: mean 3.990 ms
+10,000 orders | run 3 | hybrid_100 | update_item: mean 4.258 ms
+10,000 orders | run 4 | hybrid_100 | get_order: mean 0.591 ms
+10,000 orders | run 4 | hybrid_100 | create_order: mean 3.970 ms
+10,000 orders | run 4 | hybrid_100 | read_heavy: mean 2.356 ms
+10,000 orders | run 4 | hybrid_100 | write_heavy: mean 3.702 ms
+10,000 orders | run 4 | hybrid_100 | update_item: mean 4.377 ms
+10,000 orders | run 4 | hybrid_100 | balanced: mean 2.902 ms
+10,000 orders | run 4 | hybrid_100 | history10: mean 3.232 ms
+10,000 orders | run 4 | embedded | get_order: mean 0.658 ms
+10,000 orders | run 4 | embedded | create_order: mean 3.267 ms
+10,000 orders | run 4 | embedded | read_heavy: mean 1.424 ms
+10,000 orders | run 4 | embedded | write_heavy: mean 3.568 ms
+10,000 orders | run 4 | embedded | update_item: mean 4.936 ms
+10,000 orders | run 4 | embedded | balanced: mean 2.491 ms
+10,000 orders | run 4 | embedded | history10: mean 1.303 ms
+10,000 orders | run 4 | referenced | get_order: mean 1.742 ms
+10,000 orders | run 4 | referenced | create_order: mean 5.705 ms
+10,000 orders | run 4 | referenced | read_heavy: mean 3.093 ms
+10,000 orders | run 4 | referenced | write_heavy: mean 4.212 ms
+10,000 orders | run 4 | referenced | update_item: mean 3.436 ms
+10,000 orders | run 4 | referenced | balanced: mean 3.105 ms
+10,000 orders | run 4 | referenced | history10: mean 3.850 ms
+10,000 orders | run 4 | hybrid_5 | get_order: mean 1.172 ms
+10,000 orders | run 4 | hybrid_5 | create_order: mean 4.408 ms
+10,000 orders | run 4 | hybrid_5 | read_heavy: mean 2.628 ms
+10,000 orders | run 4 | hybrid_5 | write_heavy: mean 4.192 ms
+10,000 orders | run 4 | hybrid_5 | update_item: mean 4.483 ms
+10,000 orders | run 4 | hybrid_5 | balanced: mean 2.999 ms
+10,000 orders | run 4 | hybrid_5 | history10: mean 2.956 ms
+10,000 orders | run 4 | hybrid_20 | get_order: mean 0.741 ms
+10,000 orders | run 4 | hybrid_20 | create_order: mean 3.946 ms
+10,000 orders | run 4 | hybrid_20 | read_heavy: mean 2.438 ms
+10,000 orders | run 4 | hybrid_20 | write_heavy: mean 3.971 ms
+10,000 orders | run 4 | hybrid_20 | update_item: mean 4.149 ms
+10,000 orders | run 4 | hybrid_20 | balanced: mean 2.800 ms
+10,000 orders | run 4 | hybrid_20 | history10: mean 2.575 ms
+10,000 orders | run 5 | hybrid_100 | update_item: mean 4.149 ms
+10,000 orders | run 5 | hybrid_100 | get_order: mean 0.598 ms
+10,000 orders | run 5 | hybrid_100 | balanced: mean 2.839 ms
+10,000 orders | run 5 | hybrid_100 | create_order: mean 3.879 ms
+10,000 orders | run 5 | hybrid_100 | history10: mean 2.543 ms
+10,000 orders | run 5 | hybrid_100 | read_heavy: mean 1.951 ms
+10,000 orders | run 5 | hybrid_100 | write_heavy: mean 3.582 ms
+10,000 orders | run 5 | hybrid_5 | update_item: mean 4.379 ms
+10,000 orders | run 5 | hybrid_5 | get_order: mean 0.875 ms
+10,000 orders | run 5 | hybrid_5 | balanced: mean 3.235 ms
+10,000 orders | run 5 | hybrid_5 | create_order: mean 4.656 ms
+10,000 orders | run 5 | hybrid_5 | history10: mean 3.437 ms
+10,000 orders | run 5 | hybrid_5 | read_heavy: mean 2.742 ms
+10,000 orders | run 5 | hybrid_5 | write_heavy: mean 3.949 ms
+10,000 orders | run 5 | referenced | update_item: mean 3.357 ms
+10,000 orders | run 5 | referenced | get_order: mean 1.459 ms
+10,000 orders | run 5 | referenced | balanced: mean 3.663 ms
+10,000 orders | run 5 | referenced | create_order: mean 5.752 ms
+10,000 orders | run 5 | referenced | history10: mean 3.351 ms
+10,000 orders | run 5 | referenced | read_heavy: mean 3.078 ms
+10,000 orders | run 5 | referenced | write_heavy: mean 4.158 ms
+10,000 orders | run 5 | hybrid_20 | update_item: mean 4.263 ms
+10,000 orders | run 5 | hybrid_20 | get_order: mean 0.598 ms
+10,000 orders | run 5 | hybrid_20 | balanced: mean 3.119 ms
+10,000 orders | run 5 | hybrid_20 | create_order: mean 3.995 ms
+10,000 orders | run 5 | hybrid_20 | history10: mean 3.277 ms
+10,000 orders | run 5 | hybrid_20 | read_heavy: mean 2.297 ms
+10,000 orders | run 5 | hybrid_20 | write_heavy: mean 3.615 ms
+10,000 orders | run 5 | embedded | update_item: mean 4.881 ms
+10,000 orders | run 5 | embedded | get_order: mean 0.675 ms
+10,000 orders | run 5 | embedded | balanced: mean 2.481 ms
+10,000 orders | run 5 | embedded | create_order: mean 2.865 ms
+10,000 orders | run 5 | embedded | history10: mean 1.100 ms
+10,000 orders | run 5 | embedded | read_heavy: mean 1.207 ms
+10,000 orders | run 5 | embedded | write_heavy: mean 3.340 ms
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261220T082555_225809Z_evaluation
+=== drift_holdout finished 2026-12-20T17:33:23+08:00: experiment/results/20261220T082555_225809Z_evaluation
+Held-out selection evaluation saved to experiment/results/selection_evaluation_wsl_drift.json
+=== concurrency started 2026-12-20T17:33:23+08:00
+run 1 | hybrid_5 | balanced | 16 clients: mean 6.041 ms, p95 11.871 ms, 2625 ops/s
+run 1 | hybrid_5 | read_heavy | 16 clients: mean 4.015 ms, p95 11.280 ms, 3876 ops/s
+run 1 | hybrid_5 | write_heavy | 4 clients: mean 4.341 ms, p95 6.850 ms, 911 ops/s
+run 1 | hybrid_5 | balanced | 1 clients: mean 2.480 ms, p95 4.880 ms, 402 ops/s
+run 1 | hybrid_5 | write_heavy | 16 clients: mean 7.587 ms, p95 11.585 ms, 2087 ops/s
+run 1 | hybrid_5 | write_heavy | 1 clients: mean 3.307 ms, p95 5.242 ms, 302 ops/s
+run 1 | hybrid_5 | read_heavy | 1 clients: mean 2.164 ms, p95 5.027 ms, 461 ops/s
+run 1 | hybrid_5 | balanced | 4 clients: mean 3.386 ms, p95 6.603 ms, 1169 ops/s
+run 1 | hybrid_5 | read_heavy | 4 clients: mean 2.293 ms, p95 5.395 ms, 1691 ops/s
+run 1 | embedded | balanced | 4 clients: mean 2.758 ms, p95 6.199 ms, 1436 ops/s
+run 1 | embedded | write_heavy | 1 clients: mean 3.043 ms, p95 5.378 ms, 328 ops/s
+run 1 | embedded | balanced | 16 clients: mean 4.642 ms, p95 10.287 ms, 3415 ops/s
+run 1 | embedded | read_heavy | 4 clients: mean 1.399 ms, p95 4.083 ms, 2823 ops/s
+run 1 | embedded | write_heavy | 16 clients: mean 6.344 ms, p95 10.144 ms, 2499 ops/s
+run 1 | embedded | read_heavy | 1 clients: mean 1.068 ms, p95 3.590 ms, 934 ops/s
+run 1 | embedded | write_heavy | 4 clients: mean 3.645 ms, p95 6.224 ms, 1086 ops/s
+run 1 | embedded | read_heavy | 16 clients: mean 2.286 ms, p95 8.504 ms, 6843 ops/s
+run 1 | embedded | balanced | 1 clients: mean 2.220 ms, p95 5.153 ms, 449 ops/s
+run 1 | hybrid_20 | read_heavy | 4 clients: mean 2.192 ms, p95 5.643 ms, 1808 ops/s
+run 1 | hybrid_20 | write_heavy | 1 clients: mean 2.973 ms, p95 4.895 ms, 336 ops/s
+run 1 | hybrid_20 | write_heavy | 16 clients: mean 7.020 ms, p95 11.070 ms, 2250 ops/s
+run 1 | hybrid_20 | balanced | 16 clients: mean 5.137 ms, p95 10.594 ms, 3067 ops/s
+run 1 | hybrid_20 | read_heavy | 1 clients: mean 1.204 ms, p95 3.761 ms, 829 ops/s
+run 1 | hybrid_20 | balanced | 1 clients: mean 2.159 ms, p95 4.516 ms, 462 ops/s
+run 1 | hybrid_20 | read_heavy | 16 clients: mean 3.029 ms, p95 10.096 ms, 5116 ops/s
+run 1 | hybrid_20 | write_heavy | 4 clients: mean 3.857 ms, p95 6.185 ms, 1020 ops/s
+run 1 | hybrid_20 | balanced | 4 clients: mean 2.998 ms, p95 6.007 ms, 1324 ops/s
+run 1 | hybrid_100 | balanced | 1 clients: mean 2.427 ms, p95 4.921 ms, 411 ops/s
+run 1 | hybrid_100 | write_heavy | 1 clients: mean 3.231 ms, p95 5.313 ms, 309 ops/s
+run 1 | hybrid_100 | read_heavy | 16 clients: mean 2.935 ms, p95 9.974 ms, 5297 ops/s
+run 1 | hybrid_100 | read_heavy | 4 clients: mean 1.666 ms, p95 4.999 ms, 2240 ops/s
+run 1 | hybrid_100 | balanced | 4 clients: mean 2.927 ms, p95 5.952 ms, 1346 ops/s
+run 1 | hybrid_100 | write_heavy | 4 clients: mean 4.718 ms, p95 12.416 ms, 837 ops/s
+run 1 | hybrid_100 | read_heavy | 1 clients: mean 1.240 ms, p95 3.918 ms, 804 ops/s
+run 1 | hybrid_100 | balanced | 16 clients: mean 8.712 ms, p95 17.585 ms, 1821 ops/s
+run 1 | hybrid_100 | write_heavy | 16 clients: mean 14.880 ms, p95 24.672 ms, 1066 ops/s
+run 1 | referenced | read_heavy | 4 clients: mean 3.276 ms, p95 8.144 ms, 1205 ops/s
+run 1 | referenced | read_heavy | 1 clients: mean 2.169 ms, p95 4.753 ms, 460 ops/s
+run 1 | referenced | read_heavy | 16 clients: mean 6.180 ms, p95 14.923 ms, 2545 ops/s
+run 1 | referenced | write_heavy | 1 clients: mean 3.476 ms, p95 5.504 ms, 287 ops/s
+run 1 | referenced | balanced | 4 clients: mean 3.705 ms, p95 6.999 ms, 1075 ops/s
+run 1 | referenced | write_heavy | 16 clients: mean 8.825 ms, p95 13.515 ms, 1792 ops/s
+run 1 | referenced | balanced | 1 clients: mean 2.757 ms, p95 5.217 ms, 362 ops/s
+run 1 | referenced | balanced | 16 clients: mean 6.523 ms, p95 12.583 ms, 2423 ops/s
+run 1 | referenced | write_heavy | 4 clients: mean 4.529 ms, p95 7.252 ms, 876 ops/s
+run 2 | embedded | write_heavy | 1 clients: mean 3.275 ms, p95 5.922 ms, 305 ops/s
+run 2 | embedded | balanced | 4 clients: mean 2.629 ms, p95 5.807 ms, 1512 ops/s
+run 2 | embedded | balanced | 16 clients: mean 4.715 ms, p95 10.474 ms, 3362 ops/s
+run 2 | embedded | write_heavy | 16 clients: mean 6.361 ms, p95 10.272 ms, 2492 ops/s
+run 2 | embedded | write_heavy | 4 clients: mean 4.727 ms, p95 12.083 ms, 838 ops/s
+run 2 | embedded | balanced | 1 clients: mean 2.364 ms, p95 6.201 ms, 422 ops/s
+run 2 | embedded | read_heavy | 1 clients: mean 1.189 ms, p95 3.354 ms, 839 ops/s
+run 2 | embedded | read_heavy | 4 clients: mean 1.442 ms, p95 4.346 ms, 2692 ops/s
+run 2 | embedded | read_heavy | 16 clients: mean 1.974 ms, p95 7.338 ms, 7923 ops/s
+run 2 | hybrid_100 | write_heavy | 1 clients: mean 2.830 ms, p95 4.839 ms, 353 ops/s
+run 2 | hybrid_100 | balanced | 16 clients: mean 4.561 ms, p95 9.376 ms, 3454 ops/s
+run 2 | hybrid_100 | write_heavy | 4 clients: mean 3.760 ms, p95 5.989 ms, 1046 ops/s
+run 2 | hybrid_100 | write_heavy | 16 clients: mean 6.445 ms, p95 10.084 ms, 2454 ops/s
+run 2 | hybrid_100 | balanced | 4 clients: mean 3.067 ms, p95 6.194 ms, 1299 ops/s
+run 2 | hybrid_100 | read_heavy | 4 clients: mean 1.740 ms, p95 5.114 ms, 2255 ops/s
+run 2 | hybrid_100 | balanced | 1 clients: mean 2.296 ms, p95 4.771 ms, 435 ops/s
+run 2 | hybrid_100 | read_heavy | 1 clients: mean 1.462 ms, p95 4.321 ms, 683 ops/s
+run 2 | hybrid_100 | read_heavy | 16 clients: mean 2.888 ms, p95 10.040 ms, 5402 ops/s
+run 2 | hybrid_20 | balanced | 4 clients: mean 3.849 ms, p95 6.767 ms, 1030 ops/s
+run 2 | hybrid_20 | read_heavy | 4 clients: mean 1.877 ms, p95 5.238 ms, 2066 ops/s
+run 2 | hybrid_20 | write_heavy | 16 clients: mean 6.648 ms, p95 10.501 ms, 2374 ops/s
+run 2 | hybrid_20 | write_heavy | 1 clients: mean 3.136 ms, p95 5.369 ms, 318 ops/s
+run 2 | hybrid_20 | balanced | 16 clients: mean 5.154 ms, p95 10.588 ms, 3052 ops/s
+run 2 | hybrid_20 | balanced | 1 clients: mean 2.378 ms, p95 5.100 ms, 420 ops/s
+run 2 | hybrid_20 | write_heavy | 4 clients: mean 3.995 ms, p95 6.456 ms, 989 ops/s
+run 2 | hybrid_20 | read_heavy | 16 clients: mean 2.969 ms, p95 9.719 ms, 5186 ops/s
+run 2 | hybrid_20 | read_heavy | 1 clients: mean 1.596 ms, p95 4.461 ms, 624 ops/s
+run 2 | referenced | balanced | 1 clients: mean 2.796 ms, p95 5.258 ms, 357 ops/s
+run 2 | referenced | read_heavy | 1 clients: mean 2.170 ms, p95 4.916 ms, 460 ops/s
+run 2 | referenced | write_heavy | 1 clients: mean 3.479 ms, p95 5.338 ms, 287 ops/s
+run 2 | referenced | read_heavy | 16 clients: mean 4.333 ms, p95 10.947 ms, 3624 ops/s
+run 2 | referenced | balanced | 4 clients: mean 3.464 ms, p95 6.387 ms, 1145 ops/s
+run 2 | referenced | write_heavy | 16 clients: mean 7.930 ms, p95 11.965 ms, 1997 ops/s
+run 2 | referenced | balanced | 16 clients: mean 7.587 ms, p95 12.281 ms, 2084 ops/s
+run 2 | referenced | write_heavy | 4 clients: mean 4.437 ms, p95 7.002 ms, 889 ops/s
+run 2 | referenced | read_heavy | 4 clients: mean 2.525 ms, p95 5.454 ms, 1557 ops/s
+run 2 | hybrid_5 | read_heavy | 4 clients: mean 2.254 ms, p95 5.336 ms, 1749 ops/s
+run 2 | hybrid_5 | read_heavy | 1 clients: mean 1.481 ms, p95 3.752 ms, 674 ops/s
+run 2 | hybrid_5 | balanced | 1 clients: mean 2.704 ms, p95 5.269 ms, 369 ops/s
+run 2 | hybrid_5 | write_heavy | 4 clients: mean 4.307 ms, p95 6.805 ms, 919 ops/s
+run 2 | hybrid_5 | write_heavy | 1 clients: mean 3.416 ms, p95 5.580 ms, 292 ops/s
+run 2 | hybrid_5 | write_heavy | 16 clients: mean 7.521 ms, p95 11.448 ms, 2108 ops/s
+run 2 | hybrid_5 | read_heavy | 16 clients: mean 3.898 ms, p95 10.713 ms, 3989 ops/s
+run 2 | hybrid_5 | balanced | 16 clients: mean 7.051 ms, p95 15.160 ms, 2243 ops/s
+run 2 | hybrid_5 | balanced | 4 clients: mean 3.342 ms, p95 6.402 ms, 1182 ops/s
+run 3 | referenced | balanced | 16 clients: mean 6.247 ms, p95 12.000 ms, 2532 ops/s
+run 3 | referenced | read_heavy | 4 clients: mean 2.698 ms, p95 5.936 ms, 1470 ops/s
+run 3 | referenced | balanced | 1 clients: mean 2.956 ms, p95 5.552 ms, 338 ops/s
+run 3 | referenced | write_heavy | 4 clients: mean 4.405 ms, p95 6.913 ms, 900 ops/s
+run 3 | referenced | balanced | 4 clients: mean 3.573 ms, p95 6.567 ms, 1107 ops/s
+run 3 | referenced | read_heavy | 1 clients: mean 1.761 ms, p95 4.134 ms, 566 ops/s
+run 3 | referenced | read_heavy | 16 clients: mean 4.906 ms, p95 11.372 ms, 3202 ops/s
+run 3 | referenced | write_heavy | 1 clients: mean 4.420 ms, p95 9.556 ms, 226 ops/s
+run 3 | referenced | write_heavy | 16 clients: mean 7.752 ms, p95 11.803 ms, 2041 ops/s
+run 3 | hybrid_100 | write_heavy | 1 clients: mean 2.877 ms, p95 4.834 ms, 347 ops/s
+run 3 | hybrid_100 | read_heavy | 4 clients: mean 1.732 ms, p95 5.176 ms, 2269 ops/s
+run 3 | hybrid_100 | balanced | 4 clients: mean 2.990 ms, p95 6.075 ms, 1329 ops/s
+run 3 | hybrid_100 | read_heavy | 1 clients: mean 1.210 ms, p95 3.853 ms, 824 ops/s
+run 3 | hybrid_100 | balanced | 1 clients: mean 2.313 ms, p95 4.919 ms, 431 ops/s
+run 3 | hybrid_100 | write_heavy | 16 clients: mean 6.810 ms, p95 10.800 ms, 2323 ops/s
+run 3 | hybrid_100 | read_heavy | 16 clients: mean 2.936 ms, p95 10.007 ms, 5248 ops/s
+run 3 | hybrid_100 | write_heavy | 4 clients: mean 4.049 ms, p95 6.459 ms, 985 ops/s
+run 3 | hybrid_100 | balanced | 16 clients: mean 5.128 ms, p95 10.609 ms, 3067 ops/s
+run 3 | embedded | read_heavy | 1 clients: mean 1.216 ms, p95 3.461 ms, 820 ops/s
+run 3 | embedded | read_heavy | 16 clients: mean 2.332 ms, p95 8.573 ms, 6707 ops/s
+run 3 | embedded | balanced | 16 clients: mean 4.691 ms, p95 10.268 ms, 3376 ops/s
+run 3 | embedded | balanced | 1 clients: mean 2.274 ms, p95 5.113 ms, 439 ops/s
+run 3 | embedded | write_heavy | 4 clients: mean 5.071 ms, p95 6.226 ms, 782 ops/s
+run 3 | embedded | balanced | 4 clients: mean 2.707 ms, p95 6.015 ms, 1470 ops/s
+run 3 | embedded | read_heavy | 4 clients: mean 1.333 ms, p95 4.067 ms, 2915 ops/s
+run 3 | embedded | write_heavy | 1 clients: mean 3.048 ms, p95 5.431 ms, 327 ops/s
+run 3 | embedded | write_heavy | 16 clients: mean 6.260 ms, p95 10.144 ms, 2530 ops/s
+run 3 | hybrid_20 | write_heavy | 16 clients: mean 6.778 ms, p95 10.705 ms, 2337 ops/s
+run 3 | hybrid_20 | balanced | 1 clients: mean 2.332 ms, p95 4.696 ms, 428 ops/s
+run 3 | hybrid_20 | read_heavy | 4 clients: mean 1.859 ms, p95 5.279 ms, 2111 ops/s
+run 3 | hybrid_20 | read_heavy | 16 clients: mean 2.960 ms, p95 9.681 ms, 5184 ops/s
+run 3 | hybrid_20 | read_heavy | 1 clients: mean 1.283 ms, p95 4.115 ms, 777 ops/s
+run 3 | hybrid_20 | balanced | 4 clients: mean 3.017 ms, p95 6.160 ms, 1312 ops/s
+run 3 | hybrid_20 | balanced | 16 clients: mean 5.180 ms, p95 10.670 ms, 3054 ops/s
+run 3 | hybrid_20 | write_heavy | 4 clients: mean 4.017 ms, p95 6.539 ms, 972 ops/s
+run 3 | hybrid_20 | write_heavy | 1 clients: mean 3.064 ms, p95 5.264 ms, 326 ops/s
+run 3 | hybrid_5 | read_heavy | 1 clients: mean 1.497 ms, p95 3.911 ms, 666 ops/s
+run 3 | hybrid_5 | read_heavy | 16 clients: mean 3.715 ms, p95 10.171 ms, 4203 ops/s
+run 3 | hybrid_5 | write_heavy | 4 clients: mean 5.550 ms, p95 12.789 ms, 710 ops/s
+run 3 | hybrid_5 | write_heavy | 16 clients: mean 7.428 ms, p95 11.521 ms, 2133 ops/s
+run 3 | hybrid_5 | balanced | 4 clients: mean 3.428 ms, p95 6.565 ms, 1157 ops/s
+run 3 | hybrid_5 | write_heavy | 1 clients: mean 3.496 ms, p95 5.729 ms, 286 ops/s
+run 3 | hybrid_5 | balanced | 1 clients: mean 2.533 ms, p95 4.937 ms, 394 ops/s
+run 3 | hybrid_5 | balanced | 16 clients: mean 5.894 ms, p95 11.655 ms, 2675 ops/s
+run 3 | hybrid_5 | read_heavy | 4 clients: mean 2.322 ms, p95 5.650 ms, 1691 ops/s
+run 4 | referenced | balanced | 16 clients: mean 6.539 ms, p95 12.647 ms, 2415 ops/s
+run 4 | referenced | write_heavy | 16 clients: mean 7.818 ms, p95 12.029 ms, 2026 ops/s
+run 4 | referenced | balanced | 4 clients: mean 3.665 ms, p95 6.815 ms, 1075 ops/s
+run 4 | referenced | balanced | 1 clients: mean 2.913 ms, p95 5.314 ms, 343 ops/s
+run 4 | referenced | read_heavy | 4 clients: mean 2.413 ms, p95 5.306 ms, 1634 ops/s
+run 4 | referenced | read_heavy | 16 clients: mean 4.228 ms, p95 10.353 ms, 3683 ops/s
+run 4 | referenced | write_heavy | 1 clients: mean 3.464 ms, p95 5.482 ms, 288 ops/s
+run 4 | referenced | write_heavy | 4 clients: mean 4.324 ms, p95 6.957 ms, 912 ops/s
+run 4 | referenced | read_heavy | 1 clients: mean 2.802 ms, p95 6.305 ms, 356 ops/s
+run 4 | hybrid_20 | write_heavy | 4 clients: mean 3.992 ms, p95 6.460 ms, 994 ops/s
+run 4 | hybrid_20 | read_heavy | 4 clients: mean 1.801 ms, p95 5.211 ms, 2180 ops/s
+run 4 | hybrid_20 | balanced | 1 clients: mean 2.421 ms, p95 4.954 ms, 412 ops/s
+run 4 | hybrid_20 | balanced | 16 clients: mean 5.067 ms, p95 10.527 ms, 3114 ops/s
+run 4 | hybrid_20 | read_heavy | 16 clients: mean 3.036 ms, p95 9.993 ms, 5104 ops/s
+run 4 | hybrid_20 | write_heavy | 16 clients: mean 7.643 ms, p95 16.131 ms, 2067 ops/s
+run 4 | hybrid_20 | balanced | 4 clients: mean 5.503 ms, p95 13.449 ms, 718 ops/s
+run 4 | hybrid_20 | read_heavy | 1 clients: mean 1.468 ms, p95 4.797 ms, 679 ops/s
+run 4 | hybrid_20 | write_heavy | 1 clients: mean 9.127 ms, p95 12.104 ms, 110 ops/s
+run 4 | hybrid_100 | read_heavy | 16 clients: mean 3.288 ms, p95 13.058 ms, 4756 ops/s
+run 4 | hybrid_100 | write_heavy | 16 clients: mean 29.569 ms, p95 52.080 ms, 539 ops/s
+run 4 | hybrid_100 | write_heavy | 4 clients: mean 13.204 ms, p95 25.160 ms, 303 ops/s
+run 4 | hybrid_100 | balanced | 4 clients: mean 3.055 ms, p95 6.293 ms, 1257 ops/s
+run 4 | hybrid_100 | read_heavy | 1 clients: mean 1.678 ms, p95 5.179 ms, 594 ops/s
+run 4 | hybrid_100 | write_heavy | 1 clients: mean 3.215 ms, p95 5.101 ms, 310 ops/s
+run 4 | hybrid_100 | read_heavy | 4 clients: mean 1.783 ms, p95 5.179 ms, 2216 ops/s
+run 4 | hybrid_100 | balanced | 1 clients: mean 2.490 ms, p95 4.903 ms, 401 ops/s
+run 4 | hybrid_100 | balanced | 16 clients: mean 6.845 ms, p95 10.631 ms, 2311 ops/s
+run 4 | embedded | balanced | 16 clients: mean 4.590 ms, p95 10.022 ms, 3447 ops/s
+run 4 | embedded | read_heavy | 1 clients: mean 1.017 ms, p95 3.578 ms, 979 ops/s
+run 4 | embedded | balanced | 1 clients: mean 2.212 ms, p95 5.084 ms, 451 ops/s
+run 4 | embedded | read_heavy | 4 clients: mean 1.350 ms, p95 4.174 ms, 2918 ops/s
+run 4 | embedded | write_heavy | 1 clients: mean 3.076 ms, p95 5.589 ms, 324 ops/s
+run 4 | embedded | balanced | 4 clients: mean 2.659 ms, p95 5.852 ms, 1463 ops/s
+run 4 | embedded | read_heavy | 16 clients: mean 2.313 ms, p95 8.566 ms, 6752 ops/s
+run 4 | embedded | write_heavy | 4 clients: mean 3.688 ms, p95 6.283 ms, 1076 ops/s
+run 4 | embedded | write_heavy | 16 clients: mean 6.227 ms, p95 10.102 ms, 2544 ops/s
+run 4 | hybrid_5 | balanced | 16 clients: mean 6.434 ms, p95 14.225 ms, 2437 ops/s
+run 4 | hybrid_5 | read_heavy | 4 clients: mean 2.224 ms, p95 5.319 ms, 1767 ops/s
+run 4 | hybrid_5 | balanced | 4 clients: mean 3.411 ms, p95 6.455 ms, 1152 ops/s
+run 4 | hybrid_5 | write_heavy | 1 clients: mean 3.379 ms, p95 5.303 ms, 296 ops/s
+run 4 | hybrid_5 | balanced | 1 clients: mean 2.772 ms, p95 5.377 ms, 360 ops/s
+run 4 | hybrid_5 | read_heavy | 16 clients: mean 3.860 ms, p95 10.616 ms, 4046 ops/s
+run 4 | hybrid_5 | read_heavy | 1 clients: mean 2.018 ms, p95 4.985 ms, 495 ops/s
+run 4 | hybrid_5 | write_heavy | 4 clients: mean 4.328 ms, p95 6.742 ms, 908 ops/s
+run 4 | hybrid_5 | write_heavy | 16 clients: mean 7.466 ms, p95 11.666 ms, 2111 ops/s
+run 5 | hybrid_20 | write_heavy | 4 clients: mean 4.062 ms, p95 6.456 ms, 973 ops/s
+run 5 | hybrid_20 | balanced | 4 clients: mean 3.037 ms, p95 6.056 ms, 1306 ops/s
+run 5 | hybrid_20 | read_heavy | 16 clients: mean 3.128 ms, p95 10.207 ms, 4963 ops/s
+run 5 | hybrid_20 | read_heavy | 1 clients: mean 1.572 ms, p95 4.759 ms, 634 ops/s
+run 5 | hybrid_20 | write_heavy | 16 clients: mean 6.815 ms, p95 10.754 ms, 2323 ops/s
+run 5 | hybrid_20 | balanced | 1 clients: mean 2.247 ms, p95 4.661 ms, 444 ops/s
+run 5 | hybrid_20 | read_heavy | 4 clients: mean 1.878 ms, p95 5.208 ms, 2075 ops/s
+run 5 | hybrid_20 | balanced | 16 clients: mean 5.315 ms, p95 10.867 ms, 2972 ops/s
+run 5 | hybrid_20 | write_heavy | 1 clients: mean 3.141 ms, p95 5.102 ms, 318 ops/s
+run 5 | referenced | read_heavy | 4 clients: mean 2.590 ms, p95 5.675 ms, 1519 ops/s
+run 5 | referenced | balanced | 1 clients: mean 2.715 ms, p95 4.960 ms, 368 ops/s
+run 5 | referenced | write_heavy | 16 clients: mean 7.927 ms, p95 12.097 ms, 1990 ops/s
+run 5 | referenced | balanced | 16 clients: mean 6.434 ms, p95 12.366 ms, 2455 ops/s
+run 5 | referenced | read_heavy | 16 clients: mean 4.458 ms, p95 11.046 ms, 3521 ops/s
+run 5 | referenced | write_heavy | 1 clients: mean 3.403 ms, p95 5.406 ms, 293 ops/s
+run 5 | referenced | balanced | 4 clients: mean 3.601 ms, p95 6.765 ms, 1103 ops/s
+run 5 | referenced | read_heavy | 1 clients: mean 2.316 ms, p95 5.119 ms, 431 ops/s
+run 5 | referenced | write_heavy | 4 clients: mean 4.572 ms, p95 7.362 ms, 867 ops/s
+run 5 | hybrid_100 | write_heavy | 1 clients: mean 3.036 ms, p95 5.259 ms, 329 ops/s
+run 5 | hybrid_100 | read_heavy | 1 clients: mean 1.276 ms, p95 4.375 ms, 781 ops/s
+run 5 | hybrid_100 | balanced | 16 clients: mean 5.112 ms, p95 10.601 ms, 3086 ops/s
+run 5 | hybrid_100 | balanced | 1 clients: mean 2.378 ms, p95 4.843 ms, 420 ops/s
+run 5 | hybrid_100 | write_heavy | 4 clients: mean 4.126 ms, p95 6.570 ms, 961 ops/s
+run 5 | hybrid_100 | write_heavy | 16 clients: mean 6.847 ms, p95 10.719 ms, 2307 ops/s
+run 5 | hybrid_100 | read_heavy | 16 clients: mean 2.984 ms, p95 10.079 ms, 5161 ops/s
+run 5 | hybrid_100 | read_heavy | 4 clients: mean 1.749 ms, p95 5.126 ms, 2208 ops/s
+run 5 | hybrid_100 | balanced | 4 clients: mean 2.969 ms, p95 5.893 ms, 1337 ops/s
+run 5 | hybrid_5 | read_heavy | 4 clients: mean 2.275 ms, p95 5.526 ms, 1701 ops/s
+run 5 | hybrid_5 | balanced | 1 clients: mean 3.092 ms, p95 6.761 ms, 323 ops/s
+run 5 | hybrid_5 | read_heavy | 1 clients: mean 1.899 ms, p95 4.966 ms, 525 ops/s
+run 5 | hybrid_5 | balanced | 4 clients: mean 4.268 ms, p95 11.780 ms, 919 ops/s
+run 5 | hybrid_5 | read_heavy | 16 clients: mean 3.798 ms, p95 10.468 ms, 4091 ops/s
+run 5 | hybrid_5 | balanced | 16 clients: mean 6.122 ms, p95 12.269 ms, 2575 ops/s
+run 5 | hybrid_5 | write_heavy | 4 clients: mean 4.430 ms, p95 7.059 ms, 893 ops/s
+run 5 | hybrid_5 | write_heavy | 1 clients: mean 3.436 ms, p95 5.406 ms, 291 ops/s
+run 5 | hybrid_5 | write_heavy | 16 clients: mean 7.533 ms, p95 11.787 ms, 2098 ops/s
+run 5 | embedded | write_heavy | 1 clients: mean 3.112 ms, p95 5.516 ms, 321 ops/s
+run 5 | embedded | write_heavy | 16 clients: mean 6.303 ms, p95 10.141 ms, 2514 ops/s
+run 5 | embedded | write_heavy | 4 clients: mean 3.844 ms, p95 6.561 ms, 1025 ops/s
+run 5 | embedded | balanced | 16 clients: mean 5.760 ms, p95 15.558 ms, 2743 ops/s
+run 5 | embedded | balanced | 1 clients: mean 2.344 ms, p95 5.216 ms, 425 ops/s
+run 5 | embedded | balanced | 4 clients: mean 2.664 ms, p95 5.866 ms, 1478 ops/s
+run 5 | embedded | read_heavy | 4 clients: mean 1.315 ms, p95 3.881 ms, 2994 ops/s
+run 5 | embedded | read_heavy | 1 clients: mean 1.073 ms, p95 3.347 ms, 929 ops/s
+run 5 | embedded | read_heavy | 16 clients: mean 2.304 ms, p95 8.386 ms, 6784 ops/s
+Finished. Evidence directory: /home/user/seg2102/experiment/results/20261220T093324_175722Z_concurrency
+=== concurrency finished 2026-12-20T18:00:37+08:00: experiment/results/20261220T093324_175722Z_concurrency
+=== Summary
+tee: analysis/extension/summary.txt: No such file or directory
+
+STANDARD HOLDOUT  |  seed 9303  |  item distribution standard
+ Orders Mix         Pick  Fastest   vs H20    Gap  Pick<H20 runs Full p95/lim    Hist p95/lim    
+  1,000 read_heavy  E     E         -34.4%   0.0%  5/5           0.786/1.570    1.347/5.239
+  1,000 balanced    E     E         -11.4%   0.0%  5/5           0.901/1.370    1.516/5.045
+  1,000 write_heavy H20   E          +0.0%  29.0%  0/5           1.228/1.350    4.902/5.392
+ 10,000 read_heavy  E     E         -25.4%   0.0%  5/5           0.933/1.312    1.549/5.212
+ 10,000 balanced    E     E         -17.3%   0.0%  5/5           0.983/1.430    1.560/4.847
+ 10,000 write_heavy H100  E         -20.5%   5.8%  2/5           1.062/1.246    5.063/5.276
+
+DRIFT HOLDOUT  |  seed 9313  |  item distribution drift
+ Orders Mix         Pick  Fastest   vs H20    Gap  Pick<H20 runs Full p95/lim    Hist p95/lim    
+  1,000 read_heavy  E     E         -36.3%   0.0%  5/5           1.220/3.751    2.088/7.955
+  1,000 balanced    E     E         -22.3%   0.0%  5/5           1.170/3.570    2.331/8.129
+  1,000 write_heavy H20   E          +0.0%   4.5%  0/5           2.662/2.928    7.173/7.890
+ 10,000 read_heavy  E     E         -52.7%   0.0%  5/5           1.158/3.208    2.281/8.889
+ 10,000 balanced    E     E         -17.4%   0.0%  5/5           1.153/3.308    2.264/8.955
+ 10,000 write_heavy H100  E          -3.9%   4.7%  5/5           3.653/4.733    7.666/8.792
+
+CONCURRENCY  |  10,000 orders  |  5 runs  |  1000 requests per client  |  16 CPUs
+Mix          Clients       E ops/s     R ops/s    H5 ops/s   H20 ops/s  H100 ops/s
+read_heavy         1           900         455         564         709         737
+read_heavy         4          2868        1477        1720        2048        2238
+read_heavy        16          7002        3315        4041        5111        5173
+balanced           1           437         353         370         433         420
+balanced           4          1472        1101        1116        1138        1313
+balanced          16          3268        2382        2511        3052        2748
+write_heavy        1           321         276         293         281         330
+write_heavy        4           961         889         868         990         826
+write_heavy       16          2516        1969        2107        2270        1738
+Full means, p95s and standard deviations are in concurrency.csv.
+
+CSV files written to analysis/extension
+=== SEG2102 full run started 2026-12-20T18:19:16+08:00 on 16 CPUs, 11Gi RAM
+--- calibration already done: experiment/results/20261220T070139_311972Z_calibration
+--- standard_holdout already done: experiment/results/20261220T074430_740620Z_evaluation
+--- drift_holdout already done: experiment/results/20261220T082555_225809Z_evaluation
+--- concurrency already done: experiment/results/20261220T093324_175722Z_concurrency
+=== Summary
+
+STANDARD HOLDOUT  |  seed 9303  |  item distribution standard
+ Orders Mix         Pick  Fastest   vs H20    Gap  Pick<H20 runs Full p95/lim    Hist p95/lim    
+  1,000 read_heavy  E     E         -34.4%   0.0%  5/5           0.786/1.570    1.347/5.239
+  1,000 balanced    E     E         -11.4%   0.0%  5/5           0.901/1.370    1.516/5.045
+  1,000 write_heavy H20   E          +0.0%  29.0%  0/5           1.228/1.350    4.902/5.392
+ 10,000 read_heavy  E     E         -25.4%   0.0%  5/5           0.933/1.312    1.549/5.212
+ 10,000 balanced    E     E         -17.3%   0.0%  5/5           0.983/1.430    1.560/4.847
+ 10,000 write_heavy H100  E         -20.5%   5.8%  2/5           1.062/1.246    5.063/5.276
+
+DRIFT HOLDOUT  |  seed 9313  |  item distribution drift
+ Orders Mix         Pick  Fastest   vs H20    Gap  Pick<H20 runs Full p95/lim    Hist p95/lim    
+  1,000 read_heavy  E     E         -36.3%   0.0%  5/5           1.220/3.751    2.088/7.955
+  1,000 balanced    E     E         -22.3%   0.0%  5/5           1.170/3.570    2.331/8.129
+  1,000 write_heavy H20   E          +0.0%   4.5%  0/5           2.662/2.928    7.173/7.890
+ 10,000 read_heavy  E     E         -52.7%   0.0%  5/5           1.158/3.208    2.281/8.889
+ 10,000 balanced    E     E         -17.4%   0.0%  5/5           1.153/3.308    2.264/8.955
+ 10,000 write_heavy H100  E          -3.9%   4.7%  5/5           3.653/4.733    7.666/8.792
+
+CONCURRENCY  |  10,000 orders  |  5 runs  |  1000 requests per client  |  16 CPUs
+Mix          Clients       E ops/s     R ops/s    H5 ops/s   H20 ops/s  H100 ops/s
+read_heavy         1           900         455         564         709         737
+read_heavy         4          2868        1477        1720        2048        2238
+read_heavy        16          7002        3315        4041        5111        5173
+balanced           1           437         353         370         433         420
+balanced           4          1472        1101        1116        1138        1313
+balanced          16          3268        2382        2511        3052        2748
+write_heavy        1           321         276         293         281         330
+write_heavy        4           961         889         868         990         826
+write_heavy       16          2516        1969        2107        2270        1738
+Full means, p95s and standard deviations are in concurrency.csv.
+
+CSV files written to analysis/extension

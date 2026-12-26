@@ -1,0 +1,1052 @@
+[
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.5089891703000005,
+    "sd_of_run_means_ms": 0.4223962844270056,
+    "run_p95_ms": [
+      5.3681056,
+      5.47947155,
+      6.36463265,
+      5.3438868,
+      5.52223825
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.2289221508,
+    "sd_of_run_means_ms": 0.20315400006878667,
+    "run_p95_ms": [
+      4.24944765,
+      4.97606345,
+      4.9507821,
+      4.55682835,
+      4.4067775
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.1329669777,
+    "sd_of_run_means_ms": 0.4859910215049972,
+    "run_p95_ms": [
+      7.324911599999999,
+      8.199554149999999,
+      7.325509149999998,
+      6.222463599999998,
+      6.64744715
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.7891996218,
+    "sd_of_run_means_ms": 0.37679178489935766,
+    "run_p95_ms": [
+      5.230434199999999,
+      4.2500808999999995,
+      5.127765049999999,
+      4.01313445,
+      3.7046098499999998
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.8708179195,
+    "sd_of_run_means_ms": 0.25985966991341825,
+    "run_p95_ms": [
+      1.4600247499999999,
+      1.713417,
+      2.5037924999999994,
+      2.049911,
+      1.12661975
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.9309639187,
+    "sd_of_run_means_ms": 0.8379134213053258,
+    "run_p95_ms": [
+      5.2226538499999995,
+      6.2366176499999995,
+      8.183816899999998,
+      5.8153261,
+      5.372811499999999
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_5",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.1498086035,
+    "sd_of_run_means_ms": 0.42925691096919355,
+    "run_p95_ms": [
+      5.3670336,
+      5.3529442,
+      5.880411349999999,
+      5.2672067,
+      5.2546964
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.7648446893,
+    "sd_of_run_means_ms": 0.7373116723942352,
+    "run_p95_ms": [
+      5.222390099999999,
+      5.72683195,
+      4.5763366,
+      4.3629045500000005,
+      4.568157
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.4941938162,
+    "sd_of_run_means_ms": 0.4368171589083628,
+    "run_p95_ms": [
+      5.3744807,
+      6.0780293499999996,
+      4.5201819,
+      4.8250715,
+      4.6680819
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.9126090013,
+    "sd_of_run_means_ms": 0.45080806765527526,
+    "run_p95_ms": [
+      7.17110195,
+      8.113628,
+      7.69812945,
+      6.5317922,
+      6.5589169
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.9610721802,
+    "sd_of_run_means_ms": 6.522767225845986,
+    "run_p95_ms": [
+      4.5301528,
+      6.8511596,
+      4.937689499999999,
+      4.57853095,
+      4.446466799999999
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.4021796547,
+    "sd_of_run_means_ms": 0.23562547101123202,
+    "run_p95_ms": [
+      2.196644,
+      2.6181650499999995,
+      2.15359285,
+      1.9368971999999993,
+      1.563714
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.680523066,
+    "sd_of_run_means_ms": 1.8586002935173873,
+    "run_p95_ms": [
+      6.441368,
+      11.692253549999997,
+      6.448152449999999,
+      5.6439525999999995,
+      5.9630753499999996
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "referenced",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.2363785645,
+    "sd_of_run_means_ms": 0.4656398843811407,
+    "run_p95_ms": [
+      8.222722499999998,
+      6.232480999999999,
+      5.85543865,
+      5.234531849999999,
+      5.1251181500000005
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.7723312384,
+    "sd_of_run_means_ms": 1.099577588995717,
+    "run_p95_ms": [
+      9.080699,
+      8.9569856,
+      6.15488455,
+      5.41186925,
+      5.2678594
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.680367729,
+    "sd_of_run_means_ms": 0.2995613385044687,
+    "run_p95_ms": [
+      4.5385579499999995,
+      5.21864465,
+      5.369441149999999,
+      4.41296365,
+      3.882928949999999
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.5875141837999998,
+    "sd_of_run_means_ms": 0.6284262500506731,
+    "run_p95_ms": [
+      6.712756199999999,
+      8.208889049999996,
+      7.19281284999999,
+      5.5196334999999985,
+      5.42002575
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.5055606546,
+    "sd_of_run_means_ms": 0.23122855861845246,
+    "run_p95_ms": [
+      4.3554559,
+      4.58788035,
+      5.183359899999999,
+      4.369179749999999,
+      3.8071145499999997
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.7168209348,
+    "sd_of_run_means_ms": 0.08013638742225147,
+    "run_p95_ms": [
+      1.3879511,
+      1.3336392,
+      1.4117144999999998,
+      1.7064958999999997,
+      1.0677642999999997
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.2542736147999998,
+    "sd_of_run_means_ms": 0.24876533829892875,
+    "run_p95_ms": [
+      5.241971549999998,
+      6.159354399999999,
+      5.55906095,
+      4.99872905,
+      5.358074599999999
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_20",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.8523572909,
+    "sd_of_run_means_ms": 0.829769471164769,
+    "run_p95_ms": [
+      6.005697599999999,
+      5.29177585,
+      5.248524499999999,
+      5.001271449999999,
+      4.764343099999999
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.5253241642,
+    "sd_of_run_means_ms": 0.5603259533117124,
+    "run_p95_ms": [
+      5.5512177,
+      6.5608814,
+      5.82105905,
+      5.409442950000001,
+      5.5322739499999996
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.473503111,
+    "sd_of_run_means_ms": 0.19911520007007635,
+    "run_p95_ms": [
+      4.548835499999999,
+      4.8278189,
+      4.5381652,
+      4.6436838499999995,
+      3.76911485
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.6630565558,
+    "sd_of_run_means_ms": 0.8482068920188697,
+    "run_p95_ms": [
+      8.724937549999996,
+      7.626161349999997,
+      4.87203405,
+      4.846088549999999,
+      4.6030204
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.4382980054,
+    "sd_of_run_means_ms": 0.17970463744129522,
+    "run_p95_ms": [
+      4.054326899999999,
+      4.73188715,
+      4.7014922,
+      4.4595641,
+      4.0840776
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.6130882005,
+    "sd_of_run_means_ms": 0.1630513617739892,
+    "run_p95_ms": [
+      0.7885037999999999,
+      1.1303927999999996,
+      1.01966605,
+      0.9824675999999998,
+      0.5654302999999996
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.9289449687999998,
+    "sd_of_run_means_ms": 1.2490816523307064,
+    "run_p95_ms": [
+      5.4189333,
+      5.541198499999999,
+      5.7357552,
+      5.23007825,
+      18.13486145
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "hybrid_100",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.923001742,
+    "sd_of_run_means_ms": 0.7648341603221409,
+    "run_p95_ms": [
+      4.9133021,
+      7.8677135,
+      5.069546399999999,
+      5.114423799999999,
+      13.102495049999993
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.8295572978,
+    "sd_of_run_means_ms": 0.8035288561085558,
+    "run_p95_ms": [
+      6.195033549999999,
+      6.3757091,
+      9.2305136,
+      5.98297695,
+      12.970975399999995
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.8634100489,
+    "sd_of_run_means_ms": 0.2083911337382507,
+    "run_p95_ms": [
+      1.5064416499999997,
+      1.6048378,
+      1.59827505,
+      1.21266185,
+      1.04373855
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.0370578437999995,
+    "sd_of_run_means_ms": 1.4947642254445583,
+    "run_p95_ms": [
+      4.5458617,
+      8.56095395,
+      4.8302685,
+      4.13895565,
+      16.331181899999997
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.1095918971,
+    "sd_of_run_means_ms": 0.12579394234116875,
+    "run_p95_ms": [
+      3.63878085,
+      3.4393727,
+      3.7236941499999996,
+      3.137161749999995,
+      3.7961938999999996
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.4765574091,
+    "sd_of_run_means_ms": 0.11980314980933426,
+    "run_p95_ms": [
+      0.90470005,
+      0.7450782499999999,
+      0.7925577500000001,
+      0.49376875,
+      0.4753636
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.4816328100000002,
+    "sd_of_run_means_ms": 0.6232323517377806,
+    "run_p95_ms": [
+      5.4203791,
+      6.2164306,
+      5.81568075,
+      5.2985041,
+      11.51393355
+    ]
+  },
+  {
+    "dataset_orders": 1000,
+    "model": "embedded",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.3419531633,
+    "sd_of_run_means_ms": 0.2528405685306965,
+    "run_p95_ms": [
+      5.12265415,
+      5.186962149999999,
+      5.11656915,
+      5.07336575,
+      8.315220449999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.240080795,
+    "sd_of_run_means_ms": 0.3239748595654406,
+    "run_p95_ms": [
+      5.5260882,
+      5.477287,
+      5.59455785,
+      5.371471049999999,
+      6.05436235
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.8322218754,
+    "sd_of_run_means_ms": 0.12213677093530798,
+    "run_p95_ms": [
+      4.2657395,
+      4.280592399999999,
+      4.7538447,
+      4.83736905,
+      4.438829999999999
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.7512731068,
+    "sd_of_run_means_ms": 0.15074224880014941,
+    "run_p95_ms": [
+      6.4546186999999975,
+      6.228084249999998,
+      6.50034055,
+      6.624628649999998,
+      7.001325699999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.6614198499,
+    "sd_of_run_means_ms": 0.15858186018329234,
+    "run_p95_ms": [
+      4.35056405,
+      3.96117675,
+      4.6409423499999995,
+      4.268405349999998,
+      4.5722259
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.8312113421,
+    "sd_of_run_means_ms": 0.20396716134636386,
+    "run_p95_ms": [
+      1.5054397499999996,
+      1.096557049999999,
+      1.9450323999999999,
+      1.7746693499999995,
+      1.5827457999999992
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.5073368004,
+    "sd_of_run_means_ms": 0.17555956543801038,
+    "run_p95_ms": [
+      5.6515089,
+      5.374400999999999,
+      5.751404649999999,
+      5.8954415,
+      5.4775558
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_5",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.6002212436,
+    "sd_of_run_means_ms": 0.09617207790100245,
+    "run_p95_ms": [
+      5.207870549999999,
+      5.237467949999998,
+      5.099627,
+      5.461585550000001,
+      5.0532170999999995
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.5158636363,
+    "sd_of_run_means_ms": 0.36824013036721504,
+    "run_p95_ms": [
+      4.3540287,
+      4.103094499999999,
+      4.671028549999999,
+      4.588362249999999,
+      4.81397105
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.3364925897,
+    "sd_of_run_means_ms": 0.33126675364678093,
+    "run_p95_ms": [
+      5.45128565,
+      5.12824885,
+      5.818852449999999,
+      4.339918249999999,
+      5.016074949999999
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.5364228738,
+    "sd_of_run_means_ms": 0.19427898950147426,
+    "run_p95_ms": [
+      6.917597899999999,
+      6.242681149999996,
+      6.625454949999999,
+      6.844540699999999,
+      6.841925999999999
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.9973321844,
+    "sd_of_run_means_ms": 0.16613205130999686,
+    "run_p95_ms": [
+      4.6233454499999995,
+      4.376801199999999,
+      5.1614556,
+      4.17068655,
+      4.839160499999999
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.2510986984,
+    "sd_of_run_means_ms": 0.24055029342556708,
+    "run_p95_ms": [
+      1.6463485,
+      1.7574152999999997,
+      1.9885001999999994,
+      1.9794070999999993,
+      1.6445134499999996
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.4952998211,
+    "sd_of_run_means_ms": 0.15112364811264126,
+    "run_p95_ms": [
+      5.785431599999999,
+      5.237796899999999,
+      5.26852125,
+      5.52498475,
+      6.020726649999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "referenced",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.2399800585,
+    "sd_of_run_means_ms": 0.5951046850494064,
+    "run_p95_ms": [
+      5.53620575,
+      16.03088695,
+      5.412709799999999,
+      5.484862349999999,
+      5.603072249999999
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.7669172333,
+    "sd_of_run_means_ms": 1.259645870007179,
+    "run_p95_ms": [
+      5.52566825,
+      12.1139808,
+      5.3683213,
+      5.62264635,
+      5.9616501
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.5181238165,
+    "sd_of_run_means_ms": 0.2405349534618815,
+    "run_p95_ms": [
+      4.05190895,
+      4.0671390999999995,
+      5.1816001,
+      5.077734999999999,
+      4.639913249999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.2103677739,
+    "sd_of_run_means_ms": 2.024216709900875,
+    "run_p95_ms": [
+      5.771934149999997,
+      16.1343782,
+      5.3782132,
+      5.468972649999998,
+      10.512862949999997
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.2762515312,
+    "sd_of_run_means_ms": 0.1412470250827134,
+    "run_p95_ms": [
+      3.7356380999999987,
+      4.03996845,
+      3.9599541,
+      3.994525449999999,
+      4.3826546
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.5032044531,
+    "sd_of_run_means_ms": 0.08171565006019046,
+    "run_p95_ms": [
+      1.1042077,
+      0.9735847999999996,
+      1.3783156499999991,
+      0.9466791499999992,
+      0.9007928999999996
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.4747668602,
+    "sd_of_run_means_ms": 0.9333724868299675,
+    "run_p95_ms": [
+      5.3461355,
+      5.034515999999999,
+      5.1586950499999995,
+      12.10726495,
+      5.60135795
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_20",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.434983204,
+    "sd_of_run_means_ms": 0.3544739558823758,
+    "run_p95_ms": [
+      4.961783949999999,
+      4.978523699999998,
+      4.776468499999999,
+      8.81432725,
+      5.170121799999999
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 4.1524407578,
+    "sd_of_run_means_ms": 0.0399220979198206,
+    "run_p95_ms": [
+      5.32332975,
+      5.4880771500000005,
+      5.53011465,
+      5.32001115,
+      5.8346248
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.3617489893999999,
+    "sd_of_run_means_ms": 0.15802245857186129,
+    "run_p95_ms": [
+      4.317598799999998,
+      3.981655799999999,
+      4.41487735,
+      4.465710149999999,
+      4.55725715
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.1236246511,
+    "sd_of_run_means_ms": 0.15089963374074483,
+    "run_p95_ms": [
+      4.359782199999999,
+      4.724782349999999,
+      4.48017405,
+      4.65827265,
+      4.94287495
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 1.2944213135,
+    "sd_of_run_means_ms": 0.15500182781447636,
+    "run_p95_ms": [
+      4.1556387,
+      3.7693666499999994,
+      4.448581599999999,
+      3.9401371999999997,
+      4.56028275
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.5469488382,
+    "sd_of_run_means_ms": 0.1268549657561614,
+    "run_p95_ms": [
+      0.6201103499999998,
+      0.9473321999999998,
+      0.9233621499999994,
+      0.7679900999999999,
+      0.93994305
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.1797726263,
+    "sd_of_run_means_ms": 0.16585710580805427,
+    "run_p95_ms": [
+      5.41398565,
+      5.161832799999999,
+      5.4245681,
+      5.4596756,
+      6.276596499999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "hybrid_100",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.3624910129,
+    "sd_of_run_means_ms": 0.11632753144605171,
+    "run_p95_ms": [
+      5.210221199999999,
+      5.046325999999999,
+      4.68032665,
+      4.7895543,
+      5.272935499999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "update_item",
+    "runs": 5,
+    "mean_of_run_means_ms": 5.6185614982,
+    "sd_of_run_means_ms": 2.6017580148992394,
+    "run_p95_ms": [
+      8.731185499999999,
+      6.03446515,
+      6.20542945,
+      17.96613925,
+      6.113921700000001
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "history10",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.7936400048,
+    "sd_of_run_means_ms": 0.14118223544838787,
+    "run_p95_ms": [
+      1.2812790999999997,
+      1.4929665499999996,
+      1.205484,
+      1.4230114,
+      1.5202679
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "create_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.9605423016,
+    "sd_of_run_means_ms": 0.32080563511388666,
+    "run_p95_ms": [
+      4.08253425,
+      4.11599685,
+      4.14148505,
+      6.964278649999984,
+      4.6820641
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "read_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.9785781687,
+    "sd_of_run_means_ms": 0.09941288019449185,
+    "run_p95_ms": [
+      3.115370649999999,
+      2.8644125999999983,
+      3.32796455,
+      3.3350917,
+      3.0708806999999996
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "get_order",
+    "runs": 5,
+    "mean_of_run_means_ms": 0.4298293052,
+    "sd_of_run_means_ms": 0.07680086082018149,
+    "run_p95_ms": [
+      0.5819835999999999,
+      0.5299485999999999,
+      0.6750161,
+      0.6961298499999999,
+      0.76137115
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "write_heavy",
+    "runs": 5,
+    "mean_of_run_means_ms": 3.2217542397,
+    "sd_of_run_means_ms": 0.3595623137921373,
+    "run_p95_ms": [
+      5.70205575,
+      5.283325,
+      5.343283,
+      5.35162605,
+      5.748162199999998
+    ]
+  },
+  {
+    "dataset_orders": 10000,
+    "model": "embedded",
+    "workload": "balanced",
+    "runs": 5,
+    "mean_of_run_means_ms": 2.1414111888,
+    "sd_of_run_means_ms": 0.11175226552684012,
+    "run_p95_ms": [
+      4.9460580499999995,
+      5.128192949999999,
+      5.3455788,
+      5.360803099999999,
+      5.142200099999999
+    ]
+  }
+]
