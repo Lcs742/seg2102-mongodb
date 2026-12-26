@@ -5,7 +5,7 @@ This is a second experiment, separate from the one recorded on 4 December. It ad
 - **Drift:** a layout is chosen on the usual order sizes, then tested on orders with more large purchases.
 - **Concurrent clients:** the same layouts are timed with 1, 4 and 16 clients sending requests at once.
 
-A group member ran it on their own laptop from 15:01 to 18:00 Malaysia time (07:01 to 10:00 UTC). The scripts in `code/` and this README were prepared with AI assistance.
+Ching Kai Yuan ran the experiment on his laptop and collected the measurements. AI assistance was used to prepare the scripts and this README. The run lasted from 15:01 to 18:00 Malaysia time (07:01 to 10:00 UTC).
 
 **Do not compare these times with the 4 December times.** The two experiments used different machines. This one has its own calibration, so its results are only compared with each other.
 
