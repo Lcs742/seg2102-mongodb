@@ -5,6 +5,22 @@
 
 A shop may need to open a whole order or update just one item. We compared keeping items inside an order document, storing them separately and switching between those layouts according to order size. We chose one layout per workload on a first dataset, saved the choices, then tested them on new orders.
 
+## Run the Jupyter notebooks
+
+Download or clone the full repository. Use a Python 3.12 environment with JupyterLab. From the repository root, run the following commands in that environment.
+
+```sh
+python -m pip install jupyterlab
+python -m jupyterlab
+```
+
+Open either notebook at the repository root, select the Python 3.12 kernel and choose **Restart Kernel and Run All Cells**. Each notebook runs independently. Both include outputs from checking the archived data on Windows.
+
+- [4 December study and 10 December verification pilot](01_December_04.ipynb) runs the eight unit tests, demonstrates the H20 boundary, verifies the 1,402,100 original requests and 230 checks, and compares the selection rule with all five fixed layouts. The later pilot is checked separately. Allow about 114 MB for restored CSVs and use a writable checkout for the derived replay files.
+- [20 December laptop experiment](02_December_20.ipynb) reads the four compressed logs, checks 3,675,000 recorded requests and rebuilds the holdout and throughput tables in a temporary directory. It checks the five paired runs behind the write-heavy comparison.
+
+The notebooks analyse existing measurements. They do not start MongoDB. For fresh database runs, follow the [Windows instructions](windows/README.md), [Linux instructions](linux/README.md) or [laptop study instructions](extension_20_december/README.md). Keep the two machines’ timings separate.
+
 ## What happened?
 
 At 10,000 orders, reading a full order took **0.317 ms** on average with embedded items and **0.718 ms** with separate items. For a single item update, separate items were faster at **2.086 ms** compared with **2.813 ms** for embedding. These figures come from the isolated tasks in Fig. 3.
